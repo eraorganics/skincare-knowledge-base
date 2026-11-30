@@ -175,7 +175,7 @@ See the full [Era Organics Hypochlorous Acid Spray](/products/hypochlorous-acid-
     "@context": "https://schema.org",
     "@type": "VideoObject",
     "name": "POV: you bought HOCl for one thing and now you use it",
-    "description": "HOCl is basically the \"keep this in your bag at all times\" product. Gentle, simple, and ridiculously",
+    "description": "The Avatara Skin collagen hydrogel mask is revolutionizing skincare routines with its unique texture and",
     "url": "https://www.tiktok.com/@eraorganics/video/7688037868945575181"
   }
 ]

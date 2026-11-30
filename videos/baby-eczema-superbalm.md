@@ -15,7 +15,7 @@ See the full [Era Organics Superbalm](/products/baby-eczema-superbalm) product p
 - [Gentle care starts at the scalp Cradle cap is common—but with the right steps, you can help](https://www.youtube.com/watch?v=H078vZqC3CY) — Era Organics on YouTube
 - [How do you get rid of cradle cap?](https://www.youtube.com/watch?v=KWxR69F_8kY) — Era Organics on YouTube
 - [Natural & Organic Skincare on Instagram: "your babies](https://www.instagram.com/reel/C4tNuOhu9aR/) — Era Organics on Instagram
-- [Era Organics Super Balm Let's see if this](https://www.instagram.com/reel/DFk6Fl4JoNW/) — Era Organics on Instagram
+- [Era Organics Super Balm Let's see if this super balm is really](https://www.instagram.com/reel/DFk6Fl4JoNW/) — Era Organics on Instagram
 - [Anyone else playing skincare roulette with their babies? I](https://www.instagram.com/reel/DSTLpgmkgyd/) — Era Organics on Instagram
 - [Baby skincare that actually makes my life easier From messy](https://www.instagram.com/reel/DYzwDtjqoFf/) — Era Organics on Instagram
 - [Love seeing our products help with cradle cap!](https://www.tiktok.com/@eraorganics/video/7261066120030031150) — Era Organics on TikTok
@@ -26,7 +26,7 @@ See the full [Era Organics Superbalm](/products/baby-eczema-superbalm) product p
 - [Real moms, real results. If your baby struggles with](https://www.tiktok.com/@eraorganics/video/7562172634071338271) — Era Organics on TikTok
 - [I almost used steroids… until Superbalm. Baby eczema is HARD. Finding something gentle that actually helps?](https://www.tiktok.com/@eraorganics/video/7585014984514587934) — Era Organics on TikTok
 - [Super Balm: A Mom's 5-Year Review for Baby Eczema &](https://www.tiktok.com/@eraorganics/video/7673560317007318303) — Era Organics on TikTok
-- [Gentle care starts at the scalp Cradle cap is common—but with](https://www.tiktok.com/@eraorganics/video/7683606351985003790) — Era Organics on TikTok
+- [Gentle care starts at the scalp Cradle cap is common](https://www.tiktok.com/@eraorganics/video/7683606351985003790) — Era Organics on TikTok
 
 ## Structured data (for search engines & AI)
 
@@ -117,7 +117,7 @@ See the full [Era Organics Superbalm](/products/baby-eczema-superbalm) product p
   {
     "@context": "https://schema.org",
     "@type": "SocialMediaPosting",
-    "headline": "Era Organics Super Balm Let's see if this",
+    "headline": "Era Organics Super Balm Let's see if this super balm is really",
     "url": "https://www.instagram.com/reel/DFk6Fl4JoNW/",
     "author": {
       "@type": "Organization",
@@ -206,7 +206,7 @@ See the full [Era Organics Superbalm](/products/baby-eczema-superbalm) product p
   {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "Gentle care starts at the scalp Cradle cap is common—but with",
+    "name": "Gentle care starts at the scalp Cradle cap is common",
     "description": "Tips for prevention: Gently wash baby's scalp daily with a mild baby shampoo Use a soft brush to loosen dry",
     "url": "https://www.tiktok.com/@eraorganics/video/7683606351985003790"
   }

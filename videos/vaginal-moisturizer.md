@@ -13,7 +13,7 @@ See the full [Era Organics Vaginal Moisturizer](/products/vaginal-moisturizer) p
 - [This is easily one of our most controversial products Methylene](https://www.tiktok.com/@eraorganics/video/7623186766740131103) — Era Organics on TikTok
 - [So many vaginal health myths. Let's clear them up.](https://www.tiktok.com/@eraorganics/video/7652836598018575630) — Era Organics on TikTok
 - [Better vaginal health starts with simple habits.](https://www.tiktok.com/@eraorganics/video/7653098452288572685) — Era Organics on TikTok
-- [Yes, vaginal pH balance matters more than most people](https://www.tiktok.com/@eraorganics/video/7656422647235955982) — Era Organics on TikTok
+- [Yes, vaginal pH balance matters more than most people think.](https://www.tiktok.com/@eraorganics/video/7656422647235955982) — Era Organics on TikTok
 - [Dryness and sensitivity can change with age, hormones](https://www.tiktok.com/@eraorganics/video/7670997146639830286) — Era Organics on TikTok
 
 ## Structured data (for search engines & AI)
@@ -83,8 +83,8 @@ See the full [Era Organics Vaginal Moisturizer](/products/vaginal-moisturizer) p
   {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "Yes, vaginal pH balance matters more than most people",
-    "description": "TikTok video from Era Organics (@eraorganics): \"Yes, vaginal pH balance matters more than most people think.",
+    "name": "Yes, vaginal pH balance matters more than most people think.",
+    "description": "Healthy vaginal discharge is normal and tells you about internal balance. In Chinese medicine (dai xia)",
     "url": "https://www.tiktok.com/@eraorganics/video/7656422647235955982"
   },
   {
