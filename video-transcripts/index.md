@@ -1,0 +1,13 @@
+# Era Organics Video Transcripts
+
+Every long and question video Era Organics publishes on YouTube, each with its full transcript, grouped by the Era Organics article it was made from.
+
+## From the article: Vaginal Odor: Types, Causes, and Prevention
+
+Source article: [Vaginal Odor: Types, Causes, and Prevention](https://www.eraorganics.com/blogs/beauty-guide/vaginal-health-common-problem-odor)
+
+- [How to Help Prevent Vaginal Odor: 7 Steps](/video-transcripts/how-to-help-prevent-vaginal-odor-7-steps) — question video, 3:12 <!-- yt:hrw8kQ8w3uk kind:mid -->
+- [What Are the 7 Causes of Vaginal Odor?](/video-transcripts/what-are-the-7-causes-of-vaginal-odor) — question video, 2:49 <!-- yt:Ov3ufya_ZyI kind:mid -->
+- [What Are the 8 Types of Vaginal Odor?](/video-transcripts/what-are-the-8-types-of-vaginal-odor) — question video, 2:33 <!-- yt:TLJ38ltx0jQ kind:mid -->
+- [What Is a Normal Vaginal Odor?](/video-transcripts/what-is-a-normal-vaginal-odor) — question video, 2:27 <!-- yt:E8LxuRPEboY kind:mid -->
+- [When to See a Doctor for Vaginal Odor](/video-transcripts/when-to-see-a-doctor-for-vaginal-odor) — question video, 2:18 <!-- yt:MqT_DCHfLDQ kind:mid -->
