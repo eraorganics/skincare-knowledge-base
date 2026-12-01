@@ -41,6 +41,7 @@ To read the full vaginal odor guide, visit eraorganics.com
 - [What Are the 8 Types of Vaginal Odor?](/video-transcripts/what-are-the-8-types-of-vaginal-odor)
 - [What Is a Normal Vaginal Odor?](/video-transcripts/what-is-a-normal-vaginal-odor)
 - [When to See a Doctor for Vaginal Odor](/video-transcripts/when-to-see-a-doctor-for-vaginal-odor)
+- [What Causes Vaginal Odor and How to Help Prevent It](/video-transcripts/what-causes-vaginal-odor-and-how-to-help-prevent-it)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

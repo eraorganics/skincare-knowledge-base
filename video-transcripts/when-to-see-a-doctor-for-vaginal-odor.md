@@ -31,6 +31,7 @@ Talk to your healthcare provider about any symptoms. To read the full vaginal od
 - [What Are the 7 Causes of Vaginal Odor?](/video-transcripts/what-are-the-7-causes-of-vaginal-odor)
 - [What Are the 8 Types of Vaginal Odor?](/video-transcripts/what-are-the-8-types-of-vaginal-odor)
 - [What Is a Normal Vaginal Odor?](/video-transcripts/what-is-a-normal-vaginal-odor)
+- [What Causes Vaginal Odor and How to Help Prevent It](/video-transcripts/what-causes-vaginal-odor-and-how-to-help-prevent-it)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
