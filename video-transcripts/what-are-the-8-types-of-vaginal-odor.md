@@ -37,6 +37,7 @@ com
 - [What Are the 7 Causes of Vaginal Odor?](/video-transcripts/what-are-the-7-causes-of-vaginal-odor)
 - [What Is a Normal Vaginal Odor?](/video-transcripts/what-is-a-normal-vaginal-odor)
 - [When to See a Doctor for Vaginal Odor](/video-transcripts/when-to-see-a-doctor-for-vaginal-odor)
+- [What Causes Vaginal Odor and How to Help Prevent It](/video-transcripts/what-causes-vaginal-odor-and-how-to-help-prevent-it)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
