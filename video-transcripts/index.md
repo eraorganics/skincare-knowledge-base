@@ -12,3 +12,9 @@ Source article: [Vaginal Odor: Types, Causes, and Prevention](https://www.eraorg
 - [What Is a Normal Vaginal Odor?](/video-transcripts/what-is-a-normal-vaginal-odor) — question video, 2:27 <!-- yt:E8LxuRPEboY kind:mid -->
 - [When to See a Doctor for Vaginal Odor](/video-transcripts/when-to-see-a-doctor-for-vaginal-odor) — question video, 2:18 <!-- yt:MqT_DCHfLDQ kind:mid -->
 - [What Causes Vaginal Odor and How to Help Prevent It](/video-transcripts/what-causes-vaginal-odor-and-how-to-help-prevent-it) — full video, 9:58 <!-- yt:ah1bXa7Thpc kind:long -->
+
+## From the article: Vaginal Discharge: Types, Causes, and Treatment
+
+Source article: [Vaginal Discharge: Types, Causes, and Treatment](https://www.eraorganics.com/blogs/beauty-guide/vaginal-health-common-problem-discharge)
+
+- [What Is Vaginal Discharge and What Is Normal?](/video-transcripts/what-is-vaginal-discharge-and-what-is-normal) — full video, 11:11 <!-- yt:tedPg8rGL00 kind:long -->
