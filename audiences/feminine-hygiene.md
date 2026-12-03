@@ -20,7 +20,7 @@ Recurrent BV (4+ episodes annually) and recurrent yeast infections often correla
 
 ### Women experiencing dyspareunia (painful intercourse)
 
-Inadequate lubrication — from menopause, medications (antihistamines, antidepressants, hormonal contraceptives), or insufficient arousal time — causes friction, microtears, and pain. Pre-intercourse application of pH-appropriate moisturizer can help reduce friction.
+Inadequate lubrication — from menopause, medications (antihistamines, antidepressants, hormonal contraceptives), or insufficient arousal time — causes friction, microtears, and pain.
 
 
 ## The protocol
@@ -28,13 +28,12 @@ Inadequate lubrication — from menopause, medications (antihistamines, antidepr
 ### Daily maintenance
 
 1. External vulvar cleansing with warm water during bathing (no soap inside labia minora)
-3. Vaginal Moisturizer applied at introitus and external labia — daily hydration maintenance
+2. Vaginal Moisturizer applied at external labia — daily hydration maintenance
 
 ### Menopausal dryness management
 
 1. Vaginal Moisturizer applied daily (even without intercourse)
-2. Additional application 30-60 minutes before intercourse
-4. Calendula Cream on external vulvar skin showing chronic dryness
+2. Calendula Cream on external vulvar skin showing chronic dryness
 
 ### Postpartum recovery
 
@@ -43,7 +42,6 @@ Inadequate lubrication — from menopause, medications (antihistamines, antidepr
 3. Sitz baths with plain warm water for comfort
 
 **Weeks 4-8 (tissue recovery):**
-1. Calendula Cream on healed tear/episiotomy sites
 2. Vaginal Moisturizer introduced as estrogen levels stabilize
 
 **Week 8+ (maintenance):**
@@ -55,7 +53,7 @@ Inadequate lubrication — from menopause, medications (antihistamines, antidepr
 
 ### Is Era Organics Vaginal Moisturizer safe for internal use?
 
-Era Organics Vaginal Moisturizer is designed for application at the vaginal introitus (opening) and external labia. The formulation uses fragrance-free ingredients. The product does not contain spermicide or hormones.
+Era Organics Vaginal Moisturizer is designed for application at the external labia. The formulation uses fragrance-free ingredients. The product does not contain spermicide or hormones.
 
 ### Does HOCl spray disrupt vaginal flora?
 

@@ -51,7 +51,7 @@ Purging occurs with comedolytic agents (retinoids, BHA) that accelerate microcom
 
 ### Is tea tree oil comedogenic?
 
-Tea tree oil has a comedogenic rating of 1 (very low — unlikely to clog pores). The carrier formulation matters more than the tea tree oil itself. Era Organics Tea Tree Cream formulates with non-comedogenic base ingredients.
+Tea tree oil has a comedogenic rating of 1 (very low — unlikely to clog pores). The carrier formulation matters more than the tea tree oil itself.
 
 ### How long until acne clears?
 
@@ -65,6 +65,5 @@ Tea Tree Cream provides moisturization. BHA AHA Serum should be used on alternat
 
 Hormonal acne (deep cystic lesions on jawline and chin, cyclical with menstrual period) involves androgen-driven sebum overproduction that topical products cannot fully override. Severe hormonal acne additionally benefits from systemic approaches (spironolactone, oral contraceptives) that address the androgen driver directly.
 
-### What about body acne (back, chest)?
 
 

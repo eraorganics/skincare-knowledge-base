@@ -106,7 +106,7 @@ Fermented aloe vera concentrates show lower moisture loss through the skin (tran
 
 ## Aloe vera in Honey & Oats Manuka Honey Eczema Cream
 
-In a colloidal-oatmeal cream for reactive, eczema-prone skin, aloe vera is a water-phase ingredient included for its soothing feel and surface hydration. The [Era Organics Honey & Oats cream with aloe vera](/products/dermatitis-cream) is an over-the-counter skin protectant whose active ingredient, 1% colloidal oatmeal, temporarily protects and helps relieve the itch and irritation of eczema and dermatitis, while aloe vera's acemannan polysaccharides are included as hydrating support.
+In a colloidal-oatmeal cream for reactive, eczema-prone skin, aloe vera is a water-phase ingredient included for its soothing feel and surface hydration. The [Era Organics Honey & Oats cream with aloe vera](/products/dermatitis-cream) is an over-the-counter skin protectant whose active ingredient, 1% colloidal oatmeal, temporarily protects and helps relieve the itch and irritation of eczema, while aloe vera's acemannan polysaccharides are included as hydrating support.
 
 Clinical data on other aloe vera emulgel formulations gives useful context for this use. Gómez-Farto et al. Found that an aloe vera-based emulgel improved the Dermatology Life Quality Index by approximately 3.5 points in pediatric patients with atopic dermatitis, with no adverse effects reported across the trial group (Gómez-Farto et al., Gels, 2025). A separate adult cohort study by the same research group recorded 100% patient satisfaction, with participants noting reduced dryness and itch following consistent use (Gómez-Farto et al., Gels, 2024).
 
@@ -240,4 +240,4 @@ Aloe vera (Aloe Barbadensis) oil is used on baby skin to soothe red, irritated a
 
 ## Disclaimer
 
-*The information on this page is provided for educational purposes only and is not medical advice. Era Organics Honey & Oats Manuka Honey Eczema Cream, Era Organics Superbalm, and Era Organics Diaper Rash Cream are over-the-counter skin protectants; use them as directed on their labels. Era Organics cosmetic products, such as the Vaginal Moisturizer and Revive+ scrub, are made for cosmetic care: they moisturize, soothe, and comfort the skin. Always consult a qualified healthcare professional about any skin concern or condition. Individual results may vary.*
+*The information on this page is provided for educational purposes only and is not medical advice. Era Organics Honey & Oats Manuka Honey Eczema Cream, Era Organics Superbalm, and Era Organics Diaper Rash Cream are over-the-counter skin protectants; use them as directed on their labels. The Vaginal Moisturizer and Revive+ scrub moisturize, soothe, and comfort the skin. Always consult a qualified healthcare professional about any skin concern or condition. Individual results may vary.*

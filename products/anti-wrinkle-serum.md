@@ -1,7 +1,7 @@
 # Era Organics Anti-Wrinkle Serum
 
 
-## Era Organics anti-wrinkle serum targets fine lines, wrinkles, and loss of firmness.
+## Era Organics anti-wrinkle serum can help target fine lines, wrinkles, and loss of firmness.
 
 Chronological aging and photoaging share a common endpoint: degraded collagen, fragmented elastin, and depleted fibroblast activity.
 
@@ -18,11 +18,7 @@ Matrixyl 3000 is a patented peptide complex that mimics collagen breakdown fragm
 
 
 
-### Plant stem cells (apple stem cell extract — Malus domestica)
 
-PhytoCellTec Malus Domestica derives from a rare Swiss apple variety (Uttwiler Spätlauber) cultivated for exceptional longevity. The extract contains epigenetic factors that protect human skin stem cells from senescence — the point at which cells stop dividing.
-
-**Mechanism:** Human dermal stem cells gradually lose replicative capacity with age (Hayflick limit). Apple stem cell extract delays this senescence by upregulating telomere-protective genes and increasing expression of the longevity gene klotho in dermal stem cells. Protected stem cells continue producing new fibroblasts, maintaining the skin's capacity for self-repair.
 
 
 
@@ -44,11 +40,7 @@ Sodium ascorbyl phosphate (SAP) is a stable, non-irritating form of vitamin C th
 
 
 
-### Jojoba oil
 
-Jojoba is technically a liquid wax ester, not an oil. Its molecular structure mirrors human sebum, allowing integration into the lipid barrier without comedogenic effects.
-
-**Mechanism:** Jojoba wax esters fill intercellular spaces in the stratum corneum, reducing transepidermal water loss. The wax structure also serves as a penetration enhancer — lipid-soluble active ingredients (peptides with palmitoyl chains) dissolve into jojoba and transfer more efficiently across the stratum corneum.
 
 
 

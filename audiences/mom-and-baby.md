@@ -6,11 +6,9 @@ Infant skin is 30% thinner than adult skin. The stratum corneum (protective oute
 Despite this biological reality, mainstream baby skincare brands formulate with the same petroleum derivatives, synthetic preservatives, and fragrances used in adult products.
 
 
-## What Era Organics offers parents
 
 
 
-### The baby product stack
 
 
 
@@ -26,5 +24,4 @@ Despite this biological reality, mainstream baby skincare brands formulate with 
 | **Parent company** | — | J&J / Kenvue ($85B) | Beiersdorf ($9B) | Clorox ($7B) |
 | **Formaldehyde releasers** | — | In select products | No | No |
 | **Petroleum derivatives** | — | Primary ingredient | Primary ingredient | No |
-| **FDA warnings on ingredients** | — | — | None | None |
 

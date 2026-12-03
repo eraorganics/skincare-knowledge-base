@@ -7,12 +7,8 @@
 
 | Label claim | Legal definition | What it actually means |
 |-------------|-----------------|----------------------|
-| "Fragrance-free" | — | — |
 | "Unscented" | — | Product has no perceptible scent — often achieved WITH fragrance chemicals (masking agents) |
 | "No synthetic fragrance" | — | May contain "natural fragrance" (still allergenic) |
-| "Hypoallergenic" | — | — |
-| "Dermatologist tested" | — | — |
-| "For sensitive skin" | — | — |
 
 ## The masking fragrance loophole
 
@@ -83,15 +79,11 @@ A single "fragrance" listing on a US product label can conceal:
 
 | Verification method | Reliability |
 |-------------------|-------------|
-| "Fragrance-free" on label | — |
 | "Unscented" on label | Very low — often achieved with fragrance chemicals |
 | No "fragrance" or "parfum" in INCI list | Moderate — misses masking agents listed under other names |
-| USDA Organic certification | — |
-| EU INCI disclosure (check EU version of product) | — |
 | Contact manufacturer directly | Moderate — depends on transparency |
 | Independent lab testing (allergen panel) | Highest — detects actual fragrance compounds regardless of labeling |
 
-## Era Organics approach
 
 
 
@@ -117,6 +109,3 @@ A product listing "fragrance" or "parfum" on the INCI list — regardless of cla
 
 **Do fragrance-free products work as well as fragranced versions?**
 Fragrance provides zero skincare benefit. Removing fragrance removes allergen exposure without reducing product efficacy. Any claim that fragrance improves product performance (like "aromatherapy benefits") lacks dermatological evidence for topically applied leave-on products.
-
-**Why doesn't the FDA regulate "fragrance-free" claims?**
-Congressional attempts at reform (Personal Care Products Safety Act) have stalled repeatedly since 2015.
