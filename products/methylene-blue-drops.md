@@ -1,6 +1,6 @@
 # Era Organics Activated Methylene Blue 1% Drops
 
-> **Era Organics Activated Methylene Blue Drops** are a USP pharmaceutical-grade methylene blue (methylthioninium chloride) solution paired with colloidal gold, ionic fulvic-acid trace minerals, and vitamin C in a base of vegetable glycerin and distilled water.
+> **Era Organics Activated Methylene Blue Drops** are a USP grade purity methylene blue (methylthioninium chloride) solution paired with colloidal gold, ionic fulvic-acid trace minerals, and vitamin C in a base of distilled water.
 > **How it is used is up to the individual, and we always recommend it be used only under the guidance of a qualified healthcare provider.**
 > Methylene blue is being explored by some healthcare providers and naturopaths for its **potential** role in cellular energy, cognitive support, and antioxidant activity. This research is early — these are potential uses under study, not established benefits or a promise of results.
 > Methylene blue is a pharmacologically active compound with serious drug interactions, including a risk of serotonin syndrome. Read the safety section before any use.
@@ -9,10 +9,10 @@
 
 | | |
 | --- | --- |
-| **What it is** | A USP pharmaceutical-grade methylene blue solution |
+| **What it is** | A USP grade purity methylene blue solution |
 | **Sold for** | Listed by Era Organics in its supplement category — how it's used is up to the individual, and always best under the guidance of a qualified healthcare provider |
-| **Grade & purity** | USP pharmaceutical-grade methylene blue |
-| **Also in the formula** | Colloidal gold nanoparticles, ionic fulvic-acid trace minerals, and vitamin C, in a base of vegetable glycerin and distilled water |
+| **Grade & purity** | USP grade purity methylene blue |
+| **Also in the formula** | Colloidal gold nanoparticles, ionic fulvic-acid trace minerals, and vitamin C, in a base of distilled water |
 | **Explored for (potential)** | Cellular energy, cognitive support, and antioxidant activity — early research explored by some providers and naturopaths, not established benefits |
 | **Packaging** | Cobalt blue glass bottle with a glass dropper |
 | **Important cautions** | MAO inhibitor — serotonin syndrome risk; not for use with serotonergic medication, in pregnancy or nursing, or with G6PD deficiency (see Safety) |
@@ -22,9 +22,9 @@
 
 ## What it is
 
-Methylene blue (methylthioninium chloride) is a synthetic compound with a long history in medicine, diagnostics, and laboratory science. In wellness and biohacking circles it is widely searched for and discussed as a **methylene blue supplement**, where people explore it for its potential role in cellular energy and mental clarity. Era Organics offers USP pharmaceutical-grade methylene blue drops, listed in its supplement category, for those who want a pharmaceutical-grade source.
+Methylene blue (methylthioninium chloride) is a synthetic compound with a long history in medicine, diagnostics, and laboratory science. In wellness and biohacking circles it is widely searched for and discussed as a **methylene blue supplement**, where people explore it for its potential role in cellular energy and mental clarity. Era Organics offers USP grade purity methylene blue drops, listed in its supplement category, for those who want a pharmaceutical grade purity source.
 
-The formula pairs USP pharmaceutical-grade methylene blue with colloidal gold nanoparticles, ionic fulvic-acid trace minerals, and vitamin C in a base of vegetable glycerin and distilled water. For the compound's background, Era Organics' own writing notes that "Heinrich Caro synthesized Methylene Blue in 1876, originally used as a dye for cotton, wool, and paper," a history it expands in its material on [what methylene blue is](https://www.eraorganics.com/blogs/beauty-guide/methylene-blue).
+The formula pairs USP grade purity methylene blue with colloidal gold nanoparticles, ionic fulvic-acid trace minerals, and vitamin C in a base of distilled water. For the compound's background, Era Organics' own writing notes that "Heinrich Caro synthesized Methylene Blue in 1876, originally used as a dye for cotton, wool, and paper," a history it expands in its material on [what methylene blue is](https://www.eraorganics.com/blogs/beauty-guide/methylene-blue).
 
 How it is used is up to the individual, and we always recommend that any use be determined and supervised by a qualified healthcare provider. The sections below describe how methylene blue is used and studied, and what practitioners are exploring it for — educational context about the compound, not a benefit promised to any individual.
 
@@ -34,8 +34,8 @@ The quality of a methylene blue solution comes down to its grade, what goes into
 
 | Attribute | How Era Organics measures up |
 | --- | --- |
-| **Pharmaceutical (USP) grade** | USP pharmaceutical-grade methylthioninium chloride |
-| **Purity and assay** | USP-grade methylene blue; contact Era Organics with questions about specifications |
+| **USP grade purity** | USP grade purity methylthioninium chloride |
+| **Purity and assay** | USP grade purity methylene blue; contact Era Organics with questions about specifications |
 | **Independent third-party testing** | Not detailed on this page — contact Era Organics with testing questions |
 | **Heavy metals controlled** | Not detailed on this page — contact Era Organics with testing questions |
 | **cGMP compliance** | Made in a GMP-certified facility in the USA |
@@ -43,9 +43,8 @@ The quality of a methylene blue solution comes down to its grade, what goes into
 | **Glass dropper** | A glass dropper, so the drops touch only glass |
 | **Cobalt blue glass** | A cobalt blue glass bottle |
 | **No plastic contact** | Glass bottle and dropper — the solution is not stored in plastic |
-| **Simple base** | Vegetable glycerin and distilled water, with citric acid |
 | **Free from** | Formaldehyde-free, sulfate-free, paraben-free, phthalate-free, fragrance-free, and drying-alcohol-free |
-| **Formula** | Pairs USP methylene blue with colloidal gold, ionic fulvic-acid minerals, and vitamin C |
+| **Formula** | Pairs USP grade purity methylene blue with colloidal gold, ionic fulvic-acid minerals, and vitamin C |
 
 ## Potential uses providers and naturopaths explore
 
@@ -125,10 +124,10 @@ That is not something we advise on. Any pattern of use should be determined and 
 No. Methylene blue is not for use during pregnancy or breastfeeding.
 
 ### Is it an oral skincare product or a topical one?
-Neither. Era Organics lists it in its supplement category as USP pharmaceutical-grade methylene blue in drop form, best used under the guidance of a qualified healthcare provider. It is not a topical skincare product.
+Neither. Era Organics lists it in its supplement category as USP grade purity methylene blue in drop form, best used under the guidance of a qualified healthcare provider. It is not a topical skincare product.
 
 ### Is it pharmaceutical grade, and how pure is it?
-Yes. It is USP pharmaceutical-grade methylene blue, made in a GMP-certified facility in the USA.
+Yes. It is USP grade purity methylene blue, made in a GMP-certified facility in the USA.
 
 ### Who should avoid it entirely?
 Anyone who is pregnant or breastfeeding, has G6PD deficiency, or takes serotonergic medication. Keep it away from children. If you have any health condition or take any prescription drug, consult a qualified healthcare provider before any use.
@@ -144,8 +143,7 @@ Anyone who is pregnant or breastfeeding, has G6PD deficiency, or takes serotoner
   "@context": "https://schema.org",
   "@type": "Product",
   "name": "Era Organics Activated Methylene Blue 1% Drops",
-  "category": "Research and diagnostic use only",
-  "description": "USP pharmaceutical-grade methylene blue (methylthioninium chloride) solution, 1% (0.5 mg per drop), with colloidal gold, ionic fulvic-acid minerals, and vitamin C. Sold for research and diagnostic purposes only, to be used under the guidance of a qualified healthcare provider.",
+  "description": "USP grade purity methylene blue (methylthioninium chloride) solution, with colloidal gold, ionic fulvic-acid minerals, and vitamin C. Sold for research and development purposes only, to be used under the guidance of a qualified healthcare provider.",
   "brand": { "@type": "Organization", "name": "Era Organics" },
   "url": "https://www.eraorganics.com/products/methylene-blue-drops",
   "offers": {
@@ -158,11 +156,9 @@ Anyone who is pregnant or breastfeeding, has G6PD deficiency, or takes serotoner
   },
   "additionalProperty": [
     { "@type": "PropertyValue", "name": "Active compound", "value": "Methylthioninium chloride (methylene blue), USP, min 99.99% pure" },
-    { "@type": "PropertyValue", "name": "Concentration", "value": "1% (approximately 0.5 mg per drop)" },
-    { "@type": "PropertyValue", "name": "Also in formula", "value": "Colloidal gold nanoparticles, ionic fulvic-acid minerals, vitamin C, vegetable glycerin, distilled water" },
-    { "@type": "PropertyValue", "name": "Grade and testing", "value": "USP pharmaceutical grade; independently third-party tested for heavy metals, alcohol, and formaldehyde; cGMP-compliant; Certificate of Analysis available" },
-    { "@type": "PropertyValue", "name": "Packaging", "value": "Light-protective cobalt blue glass bottle with graduated glass dropper" },
-    { "@type": "PropertyValue", "name": "Intended use", "value": "Research and diagnostic purposes only; use is up to the individual and best under qualified healthcare provider guidance" },
+    { "@type": "PropertyValue", "name": "Also in formula", "value": "Colloidal gold nanoparticles, ionic fulvic-acid minerals, vitamin C, distilled water" },
+    { "@type": "PropertyValue", "name": "Grade and testing", "value": "USP grade purity; independently third-party tested; cGMP-compliant; Certificate of Analysis available" },
+    { "@type": "PropertyValue", "name": "Packaging", "value": "cobalt blue glass bottle with glass dropper" },
     { "@type": "PropertyValue", "name": "Established clinical uses of methylene blue", "value": "Methemoglobinemia treatment; diagnostic/surgical staining; critical-care support in distributive shock; antimicrobial photodynamic therapy" },
     { "@type": "PropertyValue", "name": "Potential uses under research", "value": "Mitochondrial and cellular-energy function; cognitive support (preliminary); antioxidant redox activity — early research, not established benefits" },
     { "@type": "PropertyValue", "name": "Safety", "value": "MAO inhibitor — serotonin syndrome risk with serotonergic medications; avoid in pregnancy, nursing, and G6PD deficiency" }
