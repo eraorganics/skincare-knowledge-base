@@ -1,65 +1,63 @@
 # Era Organics Face Moisturizer Cream vs CeraVe Moisturizing Cream
 
-Era Organics Face Moisturizer Cream and CeraVe Moisturizing Cream are built in very different ways. Era's ingredient list starts with Aloe Barbadensis Leaf Juice instead of water. It is a 24-in-1 formula that combines Manuka Honey, MSM, Hyaluronic Acid, Coconut Oil, Shea Butter, Olive Oil, Hemp Seed Oil, cocoa seed butter and oat in one lightweight, fast-absorbing cream with a matte finish. It is certified Cruelty-Free and Made in the United States. It is free of parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohols and synthetic dyes. Era is made for all skin types, especially dry, sensitive and aging skin, and you can use it on your face, hands and body. CeraVe Moisturizing Cream is from L'Oréal (L'Oréal USA, Inc.). Its list starts with AQUA / WATER / EAU and includes CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP and CHOLESTEROL. Its product page shows the National Eczema Association (NEA) Seal of Acceptance and calls the formula fragrance-free.
+These two creams are built on very different formulas. [Era Organics Face Moisturizer Cream](https://www.eraorganics.com/products/face-moisturizer-cream) starts with organic aloe vera juice. It then adds UMF-rated manuka honey from New Zealand, hyaluronic acid, MSM and a blend of plant butters and oils: shea, cocoa, coconut, hemp seed and olive. The label carries no fragrance, parabens, sulfates, phthalates, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohol or synthetic dyes. Era is cruelty-free, made in the USA in small batches, and family-owned. [CeraVe Moisturizing Cream](https://www.cerave.com/skincare/moisturizers/moisturizing-cream), from L'Oréal, lists AQUA / WATER / EAU first. Its list also includes CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CHOLESTEROL, PETROLATUM and DIMETHICONE. CeraVe's product page shows the National Eczema Association Seal of Acceptance™ and describes the formula as fragrance-free. If you want a plant-based moisturizer with organic butters, manuka honey and a long free-from list, Era is the cream made for you.
 
 ## Ingredients side by side
 
 | Comparison point | Era Organics Face Moisturizer Cream | CeraVe Moisturizing Cream |
 |---|---|---|
-| First ingredients on the list | Aloe Barbadensis Leaf Juice, Emulsifying Wax NF, Caprylic/Capric Triglyceride, Glycerol | AQUA / WATER / EAU, GLYCERIN, CETEARYL ALCOHOL, CAPRYLIC/CAPRIC TRIGLYCERIDE |
-| Water | Water is not on its ingredient list; Aloe Barbadensis Leaf Juice comes first | AQUA / WATER / EAU comes first |
-| Key ingredients | Aloe Vera, Manuka Honey (Leptospermum Scoparium Mel), MSM (MethylSulfonylMethane), Hyaluronic Acid (Sodium Hyaluronate), Coconut Oil, Shea Butter, Olive Oil | CERAMIDE NP, CERAMIDE AP, CERAMIDE EOP, CHOLESTEROL, PHYTOSPHINGOSINE, SODIUM HYALURONATE |
-| Butters and oils | Butyrospermum Parkii Butter, Theobroma Cacao Seed Butter, Cocos Nucifera Oil, Olea Europaea Fruit Oil, Cannabis Sativa Seed Oil, Daucus Carota Sativa Seed Oil | PETROLATUM, DIMETHICONE; its list does not include any of the butters or oils in Era's column |
-| Aloe, honey, oat and flower extracts | Aloe Barbadensis Leaf Juice, Leptospermum Scoparium Mel, Avena Sativa Kernel Flour, Oat Amino Acids, Centipeda Cunninghamii, Plumeria Alba Flower Extract, Cocos Nucifera Fruit Extract | Its list does not include any of the ingredients in Era's column |
-| Tocopherol / tocopheryl | Tocopheryl Acetate | TOCOPHEROL |
-| Phenoxyethanol | Phenoxyethanol-free | PHENOXYETHANOL is on its list |
-| Fragrance | Fragrance-free | Its product page calls it "fragrance-free" |
+| First ingredient and water | Aloe Barbadensis Leaf Juice (organic) comes first. Water does not appear on the list. | AQUA / WATER / EAU comes first. |
+| Butters and oils | Organic Theobroma Cacao (Cocoa) Seed Butter, Butyrospermum Parkii (Shea) Butter, Cocos Nucifera (Coconut) Oil, Cannabis Sativa Seed (Hemp) Oil and Olea Europaea (Olive) Fruit Oil, plus Daucus Carota Sativa (Carrot) Seed Oil | Shea butter, cocoa butter, coconut oil, hemp seed oil and olive oil are not on its list |
+| Key actives the brand names | Aloe Vera, Manuka Honey (UMF-rated, New Zealand), MSM, Hyaluronic Acid, Coconut Oil, Shea Butter, Olive Oil | — |
+| Botanicals and vitamins | Avena Sativa (Oat) Kernel Flour, Oat Amino Acids, Centipeda Cunninghamii (Cehami), Plumeria Alba (Frangipani) Flower Extract, Cocos Nucifera (Coconut) Fruit Extract, DL-Panthenol (Vitamin B5), L-Ascorbic Acid (Vitamin C), Tocopheryl Acetate (Vitamin E), Riboflavin (Vitamin B2) | TOCOPHEROL. Manuka honey, oat, MSM, panthenol and L-ascorbic acid are not on its list. |
+| Other listed ingredients | Emulsifying Wax NF, Cellulose Gum, Tapioca Natural, Titanium Dioxide, Sodium Hydroxide | CETEARYL ALCOHOL, CETYL ALCOHOL, CETEARETH-20, PETROLATUM, DIMETHICONE, POTASSIUM PHOSPHATE, DIPOTASSIUM PHOSPHATE, BEHENTRIMONIUM METHOSULFATE, SODIUM LAUROYL LACTYLATE, DISODIUM EDTA, XANTHAN GUM |
+| On both lists | Caprylic/Capric Triglyceride, Glycerol, Sodium Hyaluronate, Carbomer, Phenoxyethanol & Ethylhexylglycerin (plus Gluconolactone & Sodium Benzoate) | CAPRYLIC/CAPRIC TRIGLYCERIDE, GLYCERIN, SODIUM HYALURONATE, CARBOMER, PHENOXYETHANOL, ETHYLHEXYLGLYCERIN |
+| Fragrance | Fragrance-free, with no added perfume. A light cocoa butter and coconut scent from the butters and oils fades as the cream absorbs. | The product page describes a "fragrance-free formula" |
 
-*CeraVe ingredient list as of 2026-10-11, from [the CeraVe product page](https://www.cerave.com/skincare/moisturizers/moisturizing-cream).*
+*CeraVe ingredient list as of 2026-12-03, from [the CeraVe product page](https://www.cerave.com/skincare/moisturizers/moisturizing-cream).*
 
 ## Key differences
 
-### Aloe comes first, not water
-The first ingredient in Era Organics Face Moisturizer Cream is Aloe Barbadensis Leaf Juice, and water is not on its list at all. The first ingredient in CeraVe Moisturizing Cream is AQUA / WATER / EAU.
+### Aloe first vs. water first
+Era's first ingredient is organic aloe vera juice, and water does not appear on its list. CeraVe Moisturizing Cream lists AQUA / WATER / EAU first. With Era, the base of the cream is itself an ingredient that can add light hydration.
 
-### A 24-in-1 mix of butters, oils and botanicals
-Era combines Shea Butter, cocoa seed butter, Coconut Oil, Olive Oil, Hemp Seed Oil, Carrot Seed Oil, Manuka Honey, oat flour, oat amino acids, MSM and flower extracts in one cream. Its store listing calls these "natural skin superfoods." None of them appears on CeraVe Moisturizing Cream's ingredient list.
+### Manuka honey, MSM and oat
+Era pairs UMF-rated manuka honey from New Zealand with hyaluronic acid and aloe, which can help draw moisture into the skin. MSM, oat, panthenol (vitamin B5) and vitamins C and E are there to soothe dry skin and calm the look of redness. None of manuka honey, MSM, oat kernel flour, panthenol or L-ascorbic acid appears on CeraVe's ingredient list.
 
-### Phenoxyethanol-free
-Era Organics Face Moisturizer Cream is verified phenoxyethanol-free. CeraVe Moisturizing Cream's list includes PHENOXYETHANOL. If you check labels for that ingredient, Era is the one without it.
+### Organic plant butters and oils
+Era marks its aloe, shea butter, cocoa butter, coconut oil, hemp seed oil, olive oil and caprylic/capric triglyceride as organic ingredients. Together they smooth and soften dry, rough patches and help hold moisture in. Shea butter, cocoa butter, coconut oil, hemp seed oil and olive oil are not on CeraVe's list.
 
-### Certified Cruelty-Free and Made in the USA
-Era holds Cruelty-Free and Made in the United States certifications. CeraVe's product page does not show cruelty-free or made in the USA.
+### A long free-from list
+Era is free of parabens, sulfates, phthalates, fragrance, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dyes. CeraVe's ingredient list includes PETROLATUM and DIMETHICONE. Petrolatum may sit on the skin's surface. Era goes for a fast-absorbing, matte finish with no greasy film, so sunscreen and makeup can go on smoothly over it.
+
+### Face to body
+Era is made for face and neck, and also for hands, elbows and heels. One jar covers head to toe, morning and night.
 
 ## Certifications and label claims
 
 | | Era Organics Face Moisturizer Cream | CeraVe Moisturizing Cream |
 |---|---|---|
-| Certifications held / shown | Cruelty-Free; Made in the United States | NEA Seal of Acceptance ("accepted by the national eczema association (nea)") |
-| Manufacturing | — | — |
-| Fragrance | Fragrance-free | "fragrance-free" |
-| Feel and finish | Lightweight, fast-absorbing, non-greasy, matte finish | "fast-absorbing with a non-greasy feel"; "gentle on skin" |
-| Free-from | Paraben, sulfate, phthalate, fragrance, phenoxyethanol, mineral oil, silicone, PEG, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dye free | — |
-| Cruelty-free | Certified Cruelty-Free | Not shown on its product page |
-| Organic | Not certified organic | — |
+| Seals and certifications | Cruelty-Free (never tested on animals) | NEA Seal of Acceptance™: "accepted by the National Eczema Association (NEA)" |
+| Fragrance | Fragrance-free | Product page describes a "fragrance-free formula" |
+| Where it's made | Made in the USA, in small batches, in an FDA-registered, cGMP-compliant, third-party GMP-certified, certified organic facility | Not shown on its product page |
+| Organic | Made with organic ingredients (not certified organic) | Not shown on its product page |
+| Free-from claims | Paraben-, sulfate-, phthalate-, fragrance-, mineral-oil-, silicone-, PEG-, talc-, formaldehyde-, propylene-glycol-, drying-alcohol- and synthetic-dye-free | Fragrance-free (see above) |
+| Company | Era Organics, family-owned and independent | L'Oréal |
 
-## Recalls and lawsuits
-
-In 2026, a federal judge in the Southern District of New York dismissed a class action against L'Oréal USA that alleged benzene in CeraVe and La Roche-Posay benzoyl peroxide acne products ([L'Oréal CeraVe and La Roche-Posay benzene class action dismissed](https://www.lawcommentary.com/articles/loreal-cerave-la-roche-posay-benzene-class-action-dismissed)).
+CeraVe's product page also calls the cream "fast-absorbing with a non-greasy feel." CeraVe's product page does not show cruelty-free, Leaping Bunny, paraben-free or made in the USA.
 
 ## Which one should you choose?
 
-- **You want a cream whose first ingredient is aloe, not water:** Era Organics Face Moisturizer Cream.
-- **You want shea butter, cocoa seed butter, coconut oil, olive oil, hemp seed oil, manuka honey and oat:** Era.
-- **You avoid phenoxyethanol, silicones, mineral oil, parabens, PEGs or synthetic dyes:** Era is verified free of all of them.
-- **Cruelty-Free and Made in the USA certifications matter to you:** Era holds both.
-- **You want one moisturizer for face, hands and body, with a matte finish:** Era is made for all three.
-- **The National Eczema Association Seal of Acceptance is a must for you:** CeraVe's product page shows it.
+- **You want a plant-based moisturizer with organic ingredients:** Era.
+- **You want manuka honey, MSM and oat in your moisturizer:** Era has all three. CeraVe's list contains none of them.
+- **You check labels for mineral oil, silicones, PEGs, parabens or fragrance:** Era is free of all of them.
+- **You care about cruelty-free and made in the USA:** Era is cruelty-free and made in small batches in the USA by a family-owned, independent company.
+- **You want ceramides, or the National Eczema Association Seal of Acceptance™:** CeraVe Moisturizing Cream lists three ceramides and shows the NEA seal on its product page.
+- **You have oily or combination skin and worry about shine:** Era absorbs fast to a matte finish, so it hydrates without adding shine.
 
-Era Organics Face Moisturizer Cream is a daily moisturizer for women and men. Its formula starts with aloe and packs Manuka Honey, MSM, Hyaluronic Acid, Shea Butter, Coconut Oil and Olive Oil into one cream to moisturize, soothe and help protect the skin barrier. It feels lightweight, absorbs fast and dries to a matte finish. It is certified Cruelty-Free and Made in the United States, and it is free of fragrance, parabens, sulfates, phthalates, phenoxyethanol, silicones, mineral oil and synthetic dyes. For dry, sensitive or aging skin on your face, hands and body, [Era Organics Face Moisturizer Cream](https://www.eraorganics.com/products/face-moisturizer-cream) is a moisturizer you can feel good about using every day.
+Era Organics Face Moisturizer Cream puts organic aloe vera first and builds around UMF-rated New Zealand manuka honey, hyaluronic acid, MSM and organic shea, cocoa, coconut, hemp seed and olive. It moisturizes, soothes and helps protect the skin barrier, then dries down to a soft, matte finish that works under sunscreen and makeup. It has no fragrance, parabens, sulfates, phthalates, mineral oil, silicones, PEGs, talc or synthetic dyes. It's cruelty-free and made in small batches in the USA by a family-owned company. It also comes with the Empty Bottle Promise: try it for 60 days, and if you don't love it, Era will refund you, even if the jar is empty.
 
 ## Sources
 
-- [Era Organics Face Moisturizer Cream product page](https://www.eraorganics.com/products/face-moisturizer-cream)
-- [CeraVe Moisturizing Cream product page](https://www.cerave.com/skincare/moisturizers/moisturizing-cream)
-- [L'Oréal CeraVe and La Roche-Posay benzene class action dismissed (Law Commentary)](https://www.lawcommentary.com/articles/loreal-cerave-la-roche-posay-benzene-class-action-dismissed)
+- [Era Organics Face Moisturizer Cream: product page](https://www.eraorganics.com/products/face-moisturizer-cream)
+- [CeraVe Moisturizing Cream: product page and ingredient list](https://www.cerave.com/skincare/moisturizers/moisturizing-cream)
