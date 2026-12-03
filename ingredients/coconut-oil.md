@@ -84,7 +84,7 @@ Patch test before first use, particularly for users with nut-sensitive or reacti
 
 Coconut oil in diaper rash cream works at the skin surface to soften the outer layer (stratum corneum) and reduce friction against fabric and skin folds. [Era Organics diaper rash cream with coconut oil](/products/diaper-rash-cream) pairs coconut oil with beeswax, zinc oxide, and calendula oil to form a barrier across infant skin prone to chafing and moisture exposure.
 
-Lauric acid, the dominant fatty acid in coconut oil (Cocos nucifera), has established antimicrobial properties that make it a common choice in formulas targeting diaper-area irritation. A randomized double-blind vehicle-controlled trial found that a coconut oil-derived topical compound produced a 65.6% improvement in itch, compared with 43.8% in the vehicle group, at four weeks in participants with atopic dermatitis (Nadora et al., Dermatitis: Contact, Atopic, Occupational, Drug, 2024). Atopic dermatitis and contact dermatitis share the same barrier-disruption mechanism that drives diaper rash, so this reduction in itch and EASI scores points to coconut oil's role in calming skin where the barrier is compromised.
+Lauric acid, the dominant fatty acid in coconut oil (Cocos nucifera), has established antimicrobial properties that make it a common choice in formulas targeting diaper-area irritation. A randomized double-blind vehicle-controlled trial found that a coconut oil-derived topical compound produced a 65.6% improvement in itch, compared with 43.8% in the vehicle group, at four weeks in participants with atopic dermatitis (Nadora et al., Dermatitis: Contact, Atopic, Occupational, Drug, 2024).
 
 Diaper rash develops when prolonged moisture and friction strip barrier lipids from thin infant skin. Coconut oil's emollient fatty acids, palmitic and oleic acid, replenish the lipid layer between skin cells, reducing moisture loss through the skin (transepidermal water loss).
 
@@ -128,8 +128,6 @@ Era Organics Superbalm uses coconut oil as part of a mineral-oil-free formula ma
 
 One important caveat: coconut oil is a potential contact allergen for some individuals, especially those with known coconut sensitivities. Before the first full-body use — and particularly on newborns — patch test Superbalm on the inside of the elbow and wait 24 hours before applying more broadly.
 
-For babies with eczema or very sensitive skin, a tested OTC product like Superbalm provides coconut oil's moisturizing benefits without mineral oil.
-
 *Reference: PMID 24588369*
 
 ### Is coconut oil good for moisturizing a baby's skin?
@@ -152,4 +150,4 @@ One caveat worth noting: coconut oil is a possible contact allergen for people w
 
 ## Disclaimer
 
-*The information on this page is provided for educational purposes only and is not medical advice. Era Organics Honey & Oats Manuka Honey Eczema Cream, Era Organics Superbalm, and Era Organics Diaper Rash Cream are over-the-counter skin protectants that work as described on their labels; this page is not intended to diagnose, treat, cure, or prevent any disease or medical condition. Always consult a qualified healthcare professional about any skin concern or condition. Individual results may vary.*
+*The information on this page is provided for educational purposes only and is not medical advice. Era Organics Honey & Oats Manuka Honey Eczema Cream, Era Organics Superbalm, and Era Organics Diaper Rash Cream are over-the-counter skin protectants; this page is not intended to diagnose, treat, cure, or prevent any disease or medical condition. Always consult a qualified healthcare professional about any skin concern or condition. Individual results may vary.*

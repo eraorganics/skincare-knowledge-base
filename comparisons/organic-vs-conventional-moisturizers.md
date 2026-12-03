@@ -7,28 +7,11 @@ This comparison defines terms before making claims. "Organic" and "conventional"
 
 | Term | Legal meaning | Practical meaning |
 |------|--------------|-------------------|
-| "USDA Organic" (cosmetic) | — | Entire supply chain verified organic from farm to finished product |
-| "Made with organic ingredients" | — | Some organic, some conventional, less verification |
-| "Natural" | — | — |
-| "Clean" | — | — |
-| "Conventional" | — | — |
-| "Dermatologist recommended" | — | — |
+| "Made with organic ingredients" | — | Some organic, some conventional |
 
 ## USDA Organic standards for cosmetics
 
-USDA Organic certification for personal care products requires:
-
-**Ingredient sourcing:** 95% or more of ingredients (by weight, excluding water and salt) must be certified organic.
-
-**Prohibited substances:** Petroleum derivatives, synthetic preservatives (parabens, phenoxyethanol), synthetic fragrances, and formaldehyde releasers are all prohibited.
-
-**Annual inspection:** USDA-accredited certifying agent conducts physical facility inspection annually. Unannounced inspections permitted.
-
-**Supply chain documentation:** Every ingredient can require chain-of-custody documentation from farm through each processing step to final product.
-
-**Processing standards:** Manufacturing facility must prevent contamination from non-organic substances. Shared equipment requires documented cleaning protocols.
-
-**Label compliance:** The USDA Organic seal appears only on products passing all requirements.
+**Supply chain documentation:** Ingredients can require documentation.
 
 ## Ingredient quality differences
 
@@ -47,13 +30,9 @@ USDA Organic certification for personal care products requires:
 
 Certification provides:
 
-**Supply chain verification:** Independent auditors confirm organic sourcing — not the brand's marketing department.
+**Supply chain verification:** Independent auditors can help confirm organic sourcing — not the brand's marketing department.
 
-**Banned substance enforcement:** Annual testing can help confirm absence of prohibited substances.
-
-**Accountability structure:** Certificate revocation, USDA enforcement action, and federal penalties for non-compliance.
-
-**Consumer verification:** Consumers can verify any organic certification through the USDA Organic Integrity Database.
+**Banned substance enforcement:** Testing can help confirm absence of prohibited substances.
 
 ## Efficacy comparison
 
@@ -71,12 +50,10 @@ Certification provides:
 | Factor | Organic | Conventional |
 |--------|---------|-------------|
 | Raw ingredient cost | 10-50x higher (certified organic shea butter vs refined commercial) | Petroleum derivatives cost pennies per kg |
-| Certification cost | $5,000-25,000 annually (facility audit + documentation) | Zero |
-| Supply chain complexity | Each supplier must hold organic certification | — |
-| Manufacturing constraints | Dedicated equipment or validated cleaning | Standard shared manufacturing |
+| Manufacturing constraints | — | Standard shared manufacturing |
 | Shelf life (replacement frequency) | 12-24 months | 36-60 months |
 | Cost per oz (typical) | $3-8/oz | $0.50-2/oz |
-| Cost per effective application | Comparable — organic products require less volume due to higher active concentration | Lower per application but less therapeutic value per application |
+| Cost per effective application | Comparable — organic products require less volume due to higher active concentration | Lower per application but less value per application |
 
 ## The "organic premium" calculation
 
@@ -84,28 +61,26 @@ Surface-level price comparison favors conventional products: $15 for 16oz CeraVe
 
 **Concentration:** Organic moisturizers use concentrated plant actives. Conventional products dilute actives in petroleum/water base. Less product required per application.
 
-**Multi-functionality:** Organic formulations with anti-inflammatory, antimicrobial, and antioxidant properties replace multiple conventional products (moisturizer + treatment + serum).
+**Multi-functionality:** Organic formulations with anti-inflammatory, antimicrobial, and antioxidant properties can replace multiple conventional products (moisturizer + treatment + serum).
 
-**Reduced healthcare costs:** Effective moisturization reduces eczema flares, dermatologist visits, and prescription topical costs. The American Academy of Dermatology estimates annual eczema treatment costs of $600-3,800 per patient.
-
-**Cumulative exposure reduction:** Eliminating synthetic preservatives, fragrances, and petroleum derivatives reduces long-term sensitization risk — preventing future allergic contact dermatitis development.
+**Cumulative exposure reduction:** Eliminating synthetic preservatives, fragrances, and petroleum derivatives can reduce long-term sensitization risk.
 
 ## Frequently asked questions
 
 **Does "organic" mean the product works better?**
-Organic certification verifies ingredient sourcing and purity — not efficacy claims. A poorly formulated organic product underperforms a well-formulated conventional one. The advantage: organic ingredients retain more of their natural therapeutic compounds (intact vitamins, antioxidants, and fatty acids) compared to refined conventional equivalents.
+A poorly formulated organic product underperforms a well-formulated conventional one. The advantage: organic ingredients can retain more of their natural compounds (intact vitamins, antioxidants, and fatty acids) compared to refined conventional equivalents.
 
 **Can conventional moisturizers be safe?**
 The question is cumulative lifetime exposure to synthetic preservatives, fragrances, and petroleum derivatives applied daily for decades.
 
 **Why don't more brands get USDA Organic certification?**
-Cost and complexity. Organic certification requires organic-grade ingredients (expensive), supply chain documentation (administrative burden), annual audits (time and money), and manufacturing controls (operational constraints). Most brands find it cheaper to use unverified "natural" or "clean" marketing claims.
+Cost and complexity. Organic certification can require organic-grade ingredients (expensive), supply chain documentation (administrative burden), annual audits (time and money), and manufacturing controls (operational constraints). Most brands find it cheaper to use unverified "natural" or "clean" marketing claims.
 
 **Is "made with organic ingredients" good enough?**
-The product gains marketing benefit from "organic" association without full supply chain verification. Meaningful improvement over fully conventional, but not equivalent to USDA Organic.
+It can mean some organic and some conventional ingredients.
 
 **How do I verify a brand's organic certification?**
-Search the USDA Organic Integrity Database (ams.usda.gov/integrity-database). Enter the brand or company name. Certified operations appear with their certifying agent, certificate number, and certification scope. Absence from this database means the product is not USDA Organic — regardless of packaging claims.
+Search the USDA Organic Integrity Database (ams.usda.gov/integrity-database). Enter the brand or company name. Certified operations can appear with their certifying agent, certificate number, and certification scope.
 
 **Do organic moisturizers expire too quickly?**
 Natural preservation systems (rosemary extract, vitamin E) maintain product integrity for 12-24 months. Conventional products last 36-60 months using synthetic preservatives. The trade-off: shorter shelf life in exchange for zero synthetic preservative exposure. Purchase sizes matched to usage rate eliminate waste.

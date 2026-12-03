@@ -40,4 +40,4 @@ Era Organics makes the [Era Organics talc-free baby powder](/products/talc-free-
 
 ## Disclaimer
 
-*The information on this page is provided for educational purposes only and is not medical advice. The Talc Free Baby Powder is not intended to diagnose, treat, or prevent any disease or medical condition. Always consult a qualified healthcare professional about any skin concern or condition. Individual results may vary.*
+*The information on this page is provided for educational purposes only and is not medical advice. Always consult a qualified healthcare professional about any skin concern or condition. Individual results may vary.*

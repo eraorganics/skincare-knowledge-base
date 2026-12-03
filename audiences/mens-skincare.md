@@ -1,18 +1,15 @@
 
 ## Men need skincare that works in 3 steps or fewer
 
-Male skin differs from female skin physiologically: 25% thicker dermis, 20% higher collagen density, larger pores, higher sebum production, and daily mechanical trauma from shaving. Despite these differences, most "men's skincare" products are repackaged women's formulas with blue packaging, added fragrance, and higher price tags.
+Male skin differs from female skin physiologically: 25% thicker dermis, 20% higher collagen density, larger pores, higher sebum production, and daily mechanical trauma from shaving. 
 
 
 ## What mainstream men's brands offer
 
 | Brand | Products | Problem |
 |---|---|---|
-| **Dove Men+Care** | Face wash, moisturizer, body wash | Contains fragrance, stearic acid (can clog pores), owned by Unilever |
-| **Jack Black** | 15+ products | Overwhelms with options, contains fragrance in most items, premium pricing ($25-50/item) |
-| **Bulldog** | "Natural" men's skincare | Contains fragrance (labeled as "natural fragrance" — still an irritant), PEG compounds |
-| **Kiehl's** | 20+ facial products | L'Oreal-owned, $30-60 per product, fragrance in most formulas |
-| **Harry's** | Razors + 5-step routine | Fragrance in face wash and moisturizer, markets complexity for higher AOV |
+| **Dove Men+Care** | Face wash, moisturizer, body wash | — |
+| **Bulldog** | "Natural" men's skincare | — |
 
 
 ## Male skin concerns addressed
@@ -41,8 +38,6 @@ Men wanting to address specific concerns beyond basic maintenance:
 | Concern | Add to routine | When to apply |
 |---|---|---|
 | **Anti-aging** | Vitamin C Cream + Anti-Wrinkle Serum | Vitamin C AM, Serum PM |
-| **Severe acne** | — | — |
-| **Dark circles/eye bags** | Eye Cream Balm | AM and PM, after moisturizer |
+| **Dark circles/eye bags** | Eye Cream Balm | Use it at night. |
 | **Body acne (back/chest)** | — | After shower |
-| **Dandruff/scalp issues** | — | Before shower, 10 min leave-in |
 

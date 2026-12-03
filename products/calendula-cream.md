@@ -8,11 +8,11 @@ Calendula officinalis (pot marigold) is a botanical long used in skin care.
 
 ## Ingredients chosen and their mechanisms
 
-### Organic calendula oil
+### Calendula oil
 
 Calendula is reported to contain triterpenoid saponins (faradiol, arnidiol, calenduladiol), flavonoids (quercetin, isorhamnetin, kaempferol), and carotenoids.
 
-**Role in formula:** Soothing. Era Organics describes the cream as extra soothing for sensitive, dry, itchy, red, or irritated skin.
+**Role in formula:** Soothing.
 
 ### Organic aloe vera (Aloe barbadensis)
 
@@ -22,7 +22,7 @@ Aloe vera contributes acemannan polysaccharides, vitamins A/C/E, and salicylic a
 
 **Role in formula:** Hydration.
 
-### Organic shea butter (Vitellaria paradoxa)
+### Shea butter (Vitellaria paradoxa)
 
 Shea butter provides allantoin, cinnamic acid esters, vitamins A and E, and essential fatty acids.
 
@@ -32,7 +32,7 @@ Shea butter provides allantoin, cinnamic acid esters, vitamins A and E, and esse
 
 ### Organic coconut oil (Cocos nucifera)
 
-Virgin coconut oil delivers lauric acid (antimicrobial), medium-chain triglycerides (rapid absorption), and vitamin E.
+Coconut oil delivers lauric acid, medium-chain triglycerides (rapid absorption), and vitamin E.
 
 **Mechanism:** Medium-chain triglycerides absorb quickly, so the oil may moisturize without a heavy, greasy feel.
 
@@ -51,28 +51,22 @@ Virgin coconut oil delivers lauric acid (antimicrobial), medium-chain triglyceri
 
 | Excluded Ingredient | Common In | Why Excluded |
 |---|---|---|
-| **Petroleum/petrolatum** | Aquaphor (41% petrolatum), Vaseline | Zero bioactive compounds. Seals the surface — only prevents drying |
-| **Mineral oil** | Eucerin, CeraVe Healing Ointment | Petroleum derivative. No vitamins or antioxidants. Coats without nourishing |
-| **Lanolin** | Many "healing" ointments | 1.7-6.9% contact allergy rate. Can trigger dermatitis on sensitive skin |
+| **Petroleum/petrolatum** | — | Zero bioactive compounds. Seals the surface — only prevents drying |
+| **Mineral oil** | — | Petroleum derivative. No vitamins or antioxidants. Coats without nourishing |
+| **Lanolin** | Many "healing" ointments | Can trigger dermatitis on sensitive skin |
 | **Synthetic fragrance** | Scented healing creams | Contact allergen on sensitive skin |
-| **Neomycin/bacitracin** | Neosporin, triple antibiotic ointments | Neomycin allergy affects 6-8% of population. Antibiotic resistance concerns. |
+| **Neomycin/bacitracin** | — | Antibiotic resistance concerns. |
 | **Parabens** | Preserved healing creams | Endocrine disruption concerns. |
 
-**Brands that use what Era Organics excluded:**
-- **Aquaphor Healing Ointment** (Beiersdorf) — 41% petrolatum, mineral oil, ceresin (petroleum wax), lanolin alcohol
-- **Eucerin Original Healing Cream** (Beiersdorf) — mineral oil, petrolatum, lanolin alcohol. Occlusive without regenerative compounds
-- **CeraVe Healing Ointment** (L'Oreal) — petrolatum (46%), mineral oil, dimethicone. Ceramides included but in petroleum base
-- **Generic calendula products** — many contain minimal calendula concentration in petroleum or mineral oil bases
 
 
 ## How to use
 
 ### For dry, cracked skin (hands, heels, elbows)
 
-1. **Apply after hand washing** or bathing — within 3 minutes of water exposure
+1. **Apply after hand washing** or bathing
 2. **Massage into dry areas** until absorbed
-3. **For severe cracks** — apply thick layer at bedtime, cover with cotton gloves (hands) or socks (feet)
-4. **Daily maintenance** — apply morning and evening
+3. **Daily maintenance** — Use it daily, as often as skin feels dry.
 
 ### For general moisturizing and skin maintenance
 

@@ -76,7 +76,7 @@ Shea butter in skincare products takes four distinct roles: an occlusive base th
 
 Shea butter in a vaginal moisturizer addresses one of the driest, most friction-prone zones on the body: the vulvar skin. [Era Organics Vaginal Moisturizer with shea butter](/products/vaginal-moisturizer) pairs Butyrospermum parkii with sodium hyaluronate.
 
-Shea butter's unsaponifiable fraction, the portion that does not convert to soap during processing, locks in the fatty acids that resist breakdown on contact with moisture. In HaCaT skin cells (keratinocytes), shea butter-based nanostructured lipid carriers increased cell proliferation up to 137% and wound repopulation up to 96% compared with standard emulsions (Costa A et al., AAPS PharmSciTech, 2026).
+Shea butter's unsaponifiable fraction, the portion that does not convert to soap during processing, locks in the fatty acids that resist breakdown on contact with moisture.
 
 Diaper-zone skin shares anatomy and stress conditions with vulvar skin: constant friction, occlusion, and repeated exposure to moisture. Shea butter-based emollient in a diaper context mitigated skin redness (erythema) as effectively as petroleum-based emollient and was well-tolerated in that study population (O'Connor R et al., Pediatric Dermatology, 2025; industry-funded). The parallel holds for adult vulvar care, where shea butter's stearic and oleic acids form a flexible occlusive film over chafed, cracked skin without the tackiness of heavier petrolatum formulas.
 
@@ -96,8 +96,6 @@ Chafing and diaper rash share the same pathophysiology as contact dermatitis, me
 
 The diaper zone concentrates moisture, friction, and waste-derived irritants against already-thin skin. Shea butter's stearic acid and oleic acid fill intercellular lipid gaps in the outer skin layer (stratum corneum), reducing moisture loss through the skin (transepidermal water loss) at the site.
 
-A botanical anti-inflammatory moisturizer produced a highly statistically significant improvement (P < 0.001) in investigator-assessed skin redness (erythema), dryness, and overall skin appearance after 2 weeks of use, with a 79% reduction in itching recorded across participants (Draelos, Journal of Cosmetic Dermatology, 2016).
-
 Consistent barrier coverage matters more than any single application.
 
 ## Frequently Asked Questions
@@ -112,7 +110,7 @@ Yes — shea butter is well suited to external vulvar skin, which is thinner and
 
 ### Is shea butter good or bad for eczema?
 
-Good for most eczema-prone skin. Shea butter (Butyrospermum Parkii) is a lipid-rich fat whose stearic and oleic acids form an occlusive layer that slows moisture loss through the skin, the primary driver of the dryness and flaking seen in eczema-prone skin. Era Organics Honey & Oats Manuka Honey Eczema Cream includes shea butter alongside cocoa butter, sunflower seed oil, and glycerin, so occlusion, emolliency, and humectancy work together to soften rough, tight skin and help relieve the itching and irritation of eczema and dermatitis. Because shea comes from a tree-nut source, patch test before first use if you have known nut sensitivities.
+Good for most eczema-prone skin. Shea butter (Butyrospermum Parkii) is a lipid-rich fat whose stearic and oleic acids form an occlusive layer that slows moisture loss through the skin, the primary driver of the dryness and flaking seen in eczema-prone skin. Era Organics Honey & Oats Manuka Honey Eczema Cream includes shea butter alongside cocoa butter, sunflower seed oil, and glycerin, so occlusion, emolliency, and humectancy work together to soften rough, tight skin. Because shea comes from a tree-nut source, patch test before first use if you have known nut sensitivities.
 
 *Reference: [Skin Condition Eczema](https://www.eraorganics.com/blogs/beauty-guide/skin-condition-eczema)*
 
@@ -126,4 +124,4 @@ Shea butter (Butyrospermum Parkii) comes from the nut of the African shea tree, 
 
 ## Disclaimer
 
-*The information on this page is provided for educational purposes only and is not medical advice. Some Era Organics products are over-the-counter skin protectants; other Era Organics products are not intended to diagnose, treat, cure, or prevent any disease or medical condition. Always consult a qualified healthcare professional about any skin concern or condition. Individual results may vary.*
+*The information on this page is provided for educational purposes only and is not medical advice. Some Era Organics products are not intended to diagnose, treat, cure, or prevent any disease or medical condition. Always consult a qualified healthcare professional about any skin concern or condition. Individual results may vary.*

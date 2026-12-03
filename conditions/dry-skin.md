@@ -26,7 +26,6 @@ Dry skin is distinct from eczema. Xerosis involves barrier dysfunction without i
 | Product | Primary mechanism | Role for dry skin |
 |---|---|---|
 | **Face Moisturizer** | Humectant + emollient + plant lipids | Daily facial hydration and barrier support |
-| — | — | — |
 | **Calendula Cream** | — | Cracked skin, areas with irritation from dryness |
 
 ### Why beef tallow works for dry skin
@@ -39,15 +38,15 @@ The biocompatibility advantage: petroleum-based products (mineral oil, petrolatu
 
 1. Cleanse (lukewarm water, no hot water)
 2. Apply Face Moisturizer to damp skin within 2 minutes of washing — humectants in the formula attract water from the damp surface
-4. Calendula Cream on any cracked or irritated areas
+3. Calendula Cream on any cracked or irritated areas
 
 ### The protocol (severe dryness/winter recovery)
 
 1. Reduce bathing to lukewarm, 5-10 minutes maximum
 2. Eliminate all soap/cleanser from non-essential areas (arms, legs) — water-only washing
-4. Face Moisturizer on facial skin (lighter weight for facial tolerance)
-5. Calendula Cream on areas with visible cracking or fissures
-6. Run humidifier to maintain 40-50% indoor humidity
+3. Face Moisturizer on facial skin (lighter weight for facial tolerance)
+4. Calendula Cream on areas with visible cracking or fissures
+5. Run humidifier to maintain 40-50% indoor humidity
 
 
 ## FAQ
@@ -100,7 +99,7 @@ Lotion, cream, oil, and petroleum jelly address dry skin differently — the rig
 
 Lotions are mostly water and absorb quickly but offer minimal barrier protection. Creams balance oil and water, making them more effective for consistently dry skin. Oils act as emollients — they soften and seal but contain no water, so they work best over damp skin or paired with a humectant. Petroleum jelly is a pure occlusive: it locks in existing moisture but adds nothing on its own.
 
-Era Organics Superbalm combines all three mechanisms. Beeswax forms an occlusive seal that reduces moisture loss; vegetable glycerin draws water into the skin; and coconut oil, avocado oil, sunflower oil, and cocoa butter supply emollient fatty acids that soften rough, flaky patches. Sunflower oil contributes linoleic acid to replenish the lipid barrier and reduce flaking. Oat-derived beta-glucan calms the itch-scratch cycle that strips moisture from already-dry skin. For eczema and atopic dermatitis, Superbalm is formulated as an OTC skin protectant.
+Era Organics Superbalm combines all three mechanisms. Beeswax forms an occlusive seal that reduces moisture loss; vegetable glycerin draws water into the skin; and coconut oil, avocado oil, sunflower oil, and cocoa butter supply emollient fatty acids that soften rough, flaky patches. Sunflower oil contributes linoleic acid to replenish the lipid barrier and reduce flaking.
 
 *Reference: [Skin Care Dry](https://www.eraorganics.com/blogs/beauty-guide/skin-care-dry)*
 
@@ -108,7 +107,7 @@ Era Organics Superbalm combines all three mechanisms. Beeswax forms an occlusive
 
 For babies with dry or sensitive skin, the most effective moisturizers combine occlusives, humectants, and emollients that address dryness at each layer of the skin's surface — rather than just sealing the top.
 
-Era Organics Superbalm is a mineral-oil-free OTC skin protectant that takes that multi-layer approach. Beeswax forms a protective seal that locks in existing moisture and reduces transepidermal water loss, while Vegetable Glycerin draws water toward the upper layers of the skin to maintain softness between applications. Coconut oil and Avocado Oil supply fatty acids that soften dry skin and reinforce the lipid barrier. Sunflower oil — rich in linoleic acid — helps replenish the barrier and reduce flaking on extra-dry patches. Gluten Free Oats supply avenanthramides and beta-glucan that calm the itch-scratch cycle. Chamomile and Calendula Oil soothe redness and irritation. Apply to damp skin immediately after a gentle, fragrance-free cleanse.
+Era Organics Superbalm is a mineral-oil-free OTC skin protectant that takes that multi-layer approach. Beeswax forms a protective seal that locks in existing moisture and reduces transepidermal water loss, while Vegetable Glycerin draws water toward the upper layers of the skin to maintain softness between applications. Coconut oil and Avocado Oil supply fatty acids that soften dry skin and reinforce the lipid barrier. Sunflower oil — rich in linoleic acid — helps replenish the barrier and reduce flaking on extra-dry patches. Chamomile and Calendula Oil soothe redness and irritation. Apply to damp skin immediately after a gentle, fragrance-free cleanse.
 
 *Reference: [Baby Skin Dry](https://www.eraorganics.com/blogs/beauty-guide/baby-skin-dry)*
 
@@ -116,7 +115,7 @@ Era Organics Superbalm is a mineral-oil-free OTC skin protectant that takes that
 
 Dry, rough, scaly, and cracking skin typically comes down to two interrelated problems: moisture escaping through a weakened outer barrier (transepidermal water loss) and a depleted lipid matrix that can no longer hold the skin's surface together. When the lipid layer breaks down, water evaporates faster, skin stiffens, and the surface begins to flake and crack. Repeated scratching makes things worse — the itch-scratch cycle strips more moisture with every pass.
 
-Era Organics Superbalm works on both fronts. Beeswax forms an occlusive seal that slows moisture loss, while vegetable glycerin draws water toward the surface between applications. Coconut and avocado oil replenish the fatty acids that reinforce the lipid matrix, and sunflower oil — rich in linoleic acid — helps restore the barrier and reduce flaking on extra-dry patches. Gluten-free oats supply avenanthramides and beta-glucan to calm the itch-scratch cycle, while chamomile and calendula soothe redness so barrier repair can take hold.
+Era Organics Superbalm works on both fronts. Beeswax forms an occlusive seal that slows moisture loss, while vegetable glycerin draws water toward the surface between applications. Coconut and avocado oil replenish the fatty acids that reinforce the lipid matrix, and sunflower oil — rich in linoleic acid — helps restore the barrier and reduce flaking on extra-dry patches. Chamomile and calendula help soothe redness so barrier repair can take hold.
 
 *Reference: [Skin Type Dry](https://www.eraorganics.com/blogs/beauty-guide/skin-type-dry)*
 
@@ -126,7 +125,7 @@ For baby's dry skin, the most effective approach pairs a gentle, fragrance-free 
 
 Era Organics Superbalm addresses dryness at multiple levels. Beeswax forms an occlusive seal that locks in existing moisture and reduces water loss through the skin's surface. Vegetable glycerin, a humectant, draws water toward the upper skin layers to maintain softness between applications. Coconut oil and avocado oil supply fatty acids that soften rough patches and reinforce the lipid barrier, while sunflower oil's linoleic acid helps replenish the outer layer and calm flaking on extra-dry patches.
 
-Oat-derived avenanthramides and beta-glucan soothe the itch-scratch cycle that can strip moisture with repeated scratching. Chamomile and calendula oil then calm residual redness and surface irritation, letting barrier repair work proceed uninterrupted.
+Chamomile and calendula oil then calm residual redness and surface irritation, letting barrier repair work proceed uninterrupted.
 
 The formula is fragrance-free, paraben-free, and mineral-oil-free — a practical fit for sensitive baby skin year-round.
 
@@ -154,19 +153,19 @@ For this concern, Era Organics offers the [hypochlorous acid face and body mist]
 
 ### How do you treat dry skin?
 
-Dry skin usually starts when the skin's moisture barrier is compromised, so it loses water faster than it can replenish it, leading to tightness, flaking, and rough patches. Era Organics' Hypochlorous Acid Spray can help by calming the surface irritation, using a gentle 0.02% concentration of hypochlorous acid (HOCl). Its simple three-ingredient, fragrance-free formula (Aqua, Sodium Chloride, and Hypochlorous Acid) adds no drying alcohols or synthetic dyes that can further irritate dry, sensitized skin. For best results, mist 1–2 sprays onto clean skin, let it dry, then layer a moisturizer on top to help seal in hydration.
+Dry skin usually starts when the skin's moisture barrier is compromised, so it loses water faster than it can replenish it, leading to tightness, flaking, and rough patches. Era Organics' Hypochlorous Acid Spray can help by calming the surface irritation, using a gentle 0.02% concentration of hypochlorous acid (HOCl). Its simple three-ingredient, fragrance-free formula (Aqua, Sodium Chloride, and Hypochlorous Acid) adds no drying alcohols or synthetic dyes that can further irritate dry, sensitized skin. For best results, mist 2 to 3 pumps onto clean skin, let it dry, then layer a moisturizer on top to help seal in hydration.
 
 *Reference: [Skin Care Dry](https://www.eraorganics.com/blogs/beauty-guide/skin-care-dry)*
 
 ### What causes dry skin?
 
-Dry skin usually traces back to a compromised moisture barrier: when the skin's outer layer (stratum corneum) is weakened, it loses water faster than it can replenish it, producing the tightness, flaking, and rough texture typical of dry and extra-dry patches. That barrier damage is rarely isolated from inflammation, so surface irritation and microbial imbalance tend to accelerate the cycle, with itching and chafing following close behind. Era Organics Hypochlorous Acid Spray, a fragrance-free three-ingredient mist of Aqua, Sodium Chloride, and 0.02% hypochlorous acid, helps calm that surface irritation so the barrier can function with less stress. Applying 1–2 sprays to clean skin and letting it dry before a moisturizer helps soothe and protect without drying alcohols or synthetic dyes.
+Dry skin usually traces back to a compromised moisture barrier: when the skin's outer layer (stratum corneum) is weakened, it loses water faster than it can replenish it, producing the tightness, flaking, and rough texture typical of dry and extra-dry patches. That barrier damage is rarely isolated from inflammation, so surface irritation and microbial imbalance tend to accelerate the cycle, with itching and chafing following close behind. Era Organics Hypochlorous Acid Spray, a fragrance-free three-ingredient mist of Aqua, Sodium Chloride, and 0.02% hypochlorous acid, helps calm that surface irritation so the barrier can function with less stress. Applying 2 to 3 pumps to clean skin and letting it dry before a moisturizer helps soothe and protect without drying alcohols or synthetic dyes.
 
 *Reference: [Skin Type Dry](https://www.eraorganics.com/blogs/beauty-guide/skin-type-dry)*
 
 ### What products or skincare help extremely dry skin?
 
-For extremely dry, flaky skin, a gentle mist like Era Organics' Hypochlorous Acid Spray can be a helpful first layer: its simple three-ingredient formula (Aqua, Sodium Chloride, and 0.02% hypochlorous acid) helps calm surface irritation and soothe the tightness and rough texture that come with a stressed moisture barrier. Because it's fragrance-free and free of drying alcohols and synthetic dyes, it won't add irritation to already sensitized skin. Mist 1–2 sprays onto clean skin, let it dry, then seal in hydration with a moisturizer or balm so both work together. The same gentle, paraben-free approach makes it suitable for dry patches on elbows, knees, feet, and even a baby's cheeks or scalp.
+For extremely dry, flaky skin, a gentle mist like Era Organics' Hypochlorous Acid Spray can be a helpful first layer: its simple three-ingredient formula (Aqua, Sodium Chloride, and 0.02% hypochlorous acid) helps calm surface irritation and soothe the tightness and rough texture that come with a stressed moisture barrier. Because it's fragrance-free and free of drying alcohols and synthetic dyes, it won't add irritation to already sensitized skin. Mist 2 to 3 pumps onto clean skin, let it dry, then seal in hydration with a moisturizer or balm so both work together. The same gentle, paraben-free approach makes it suitable for dry patches on elbows, knees, feet, and even a baby's cheeks or scalp.
 
 *Reference: [Skin Care Dry](https://www.eraorganics.com/blogs/beauty-guide/skin-care-dry)*
 
@@ -188,7 +187,7 @@ Dry, flaky skin usually traces back to a buildup of dead cells sitting on the su
 
 The Revive+ Microdermabrasion Manuka Honey Walnut Scrub & Mask pairs both steps. Walnut shell powder gently buffs away dead cells during a 30–60 second massage, then manuka honey draws moisture into the freshly exposed surface as a humectant. Honey is documented in dermatology as an emollient and humectant at 1–10% concentrations, extending to 70% when combined with oils, gels, and emulsifiers (Burlando B et al., Journal of Cosmetic Dermatology, 2013). Aloe vera replenishes surface hydration right after scrubbing, sunflower oil helps seal against moisture loss, and glycerin holds water in the outer layer.
 
-Apply after cleansing: massage a dime-sized amount in circles, then rinse with lukewarm water. Dry or sensitive skin does best starting at one to two sessions a week, with a patch test on the inner arm before first use. The formula is paraben-free, sulfate-free, and fragrance-free.
+Massage in gentle circles for 30 to 60 seconds, then rinse with warm water. Use 2 to 3 times a week, with a patch test on the inner arm before first use. The formula is paraben-free, sulfate-free, and fragrance-free.
 
 *Reference: [Skin Care Dry](https://www.eraorganics.com/blogs/beauty-guide/skin-care-dry)*
 
@@ -196,7 +195,7 @@ Apply after cleansing: massage a dime-sized amount in circles, then rinse with l
 
 Dry, flaky skin on the face usually comes down to a buildup of dead cells on the surface. As those cells accumulate, they thicken the outer skin layer (the stratum corneum), which makes skin look ashy and, just as importantly, blocks water-binding ingredients in your moisturizer from reaching the living tissue underneath. That is why chronically dry skin can stay flaky even with regular moisturizing. Moisture escaping through the skin (transepidermal water loss) adds to the problem when nothing is sealing it in.
 
-Physical exfoliation clears that dead-cell barrier in a single session, and pairing it with immediate conditioning produces a more complete result than moisturizer alone. The Revive+ Microdermabrasion Manuka Honey Walnut Scrub & Mask takes that two-step approach: walnut shell powder gently lifts and dislodges dead cells during a 30–60 second massage, then manuka honey — documented in dermatology as an emollient and moisture-drawing humectant (Burlando B et al., Journal of Cosmetic Dermatology, 2013) — draws moisture into the freshly exposed surface. Aloe vera replenishes hydration right after the scrub step, sunflower oil helps seal against moisture loss, and glycerin holds water in the outer layer. If your skin is dry or sensitive, start with one to two sessions per week and patch test on your inner arm first.
+Physical exfoliation clears that dead-cell barrier in a single session, and pairing it with immediate conditioning produces a more complete result than moisturizer alone. The Revive+ Microdermabrasion Manuka Honey Walnut Scrub & Mask takes that two-step approach: walnut shell powder gently lifts and dislodges dead cells during a 30–60 second massage, then manuka honey — documented in dermatology as an emollient and moisture-drawing humectant (Burlando B et al., Journal of Cosmetic Dermatology, 2013) — draws moisture into the freshly exposed surface. Aloe vera replenishes hydration right after the scrub step, sunflower oil helps seal against moisture loss, and glycerin holds water in the outer layer. If your skin is dry or sensitive, patch test on your inner arm first.
 
 *Reference: [Skin Type Dry](https://www.eraorganics.com/blogs/beauty-guide/skin-type-dry)*
 
@@ -212,7 +211,7 @@ For the full grounded ingredient breakdown and evidence, see the [Era Organics H
 
 ### How do I treat dry, itchy skin?
 
-Moisturize to restore the skin barrier and hold water at the surface. Era Organics Honey & Oats Manuka Honey Eczema Cream uses 1% colloidal oatmeal, a skin protectant that helps relieve the itching and irritation of eczema, dermatitis, and rashes. Humectants like glycerin, hyaluronic acid, and sodium PCA draw in and hold moisture, while shea and cocoa butter add occlusive lipids that slow evaporation on dry patches.
+Moisturize to restore the skin barrier and hold water at the surface. Era Organics Honey & Oats Manuka Honey Eczema Cream uses 1% colloidal oatmeal that helps relieve the itching and irritation of eczema, dermatitis, and rashes. Humectants like glycerin, hyaluronic acid, and sodium PCA draw in and hold moisture, while shea and cocoa butter add occlusive lipids that slow evaporation on dry patches.
 
 *Reference: [Skin Condition Itchy](https://www.eraorganics.com/blogs/beauty-guide/skin-condition-itchy) · PMID 25607563, 25607907, 30005098*
 
@@ -230,24 +229,24 @@ For very dry skin, look for a moisturizer that both draws water in and seals it,
 
 ### Which hand cream is the best?
 
-The best hand cream for dry, irritated hands is one that both draws in moisture and seals it against the skin's barrier. Era Organics Honey & Oats Manuka Honey Eczema Cream does this with colloidal oatmeal, its 1% active skin protectant. Humectants like glycerin and hyaluronic acid pull moisture toward the surface, while shea butter, cocoa butter, and hemp seed oil supply occlusive lipids that slow evaporation on dry patches. It is fragrance-free and paraben-free and can be used daily on the hands, arms, and the rest of the body for the whole family.
+The best hand cream for dry, irritated hands is one that both draws in moisture and seals it against the skin's barrier. Humectants like glycerin and hyaluronic acid pull moisture toward the surface, while shea butter and cocoa butter supply occlusive lipids that slow evaporation on dry patches. It is fragrance-free and paraben-free and can be used daily on the hands, arms, and the rest of the body for the whole family.
 
 *Reference: [Skin Care Dry](https://www.eraorganics.com/blogs/beauty-guide/skin-care-dry) · PMID 25607563, 30005098*
 
 ### Why does dry skin get itchy?
 
-Dry skin gets itchy because a weakened barrier loses too much water, leaving the surface rough and easily irritated. Honey & Oats Manuka Honey Eczema Cream's colloidal oatmeal, its 1% skin protectant active, helps relieve the itching and irritation, while manuka honey and aloe calm surface irritation and glycerin and hyaluronic acid draw in moisture to keep the barrier hydrated between applications.
+Dry skin gets itchy because a weakened barrier loses too much water, leaving the surface rough and easily irritated. Honey & Oats Manuka Honey Eczema Cream's colloidal oatmeal helps relieve the itching and irritation, while manuka honey and aloe calm surface irritation and glycerin and hyaluronic acid draw in moisture to keep the barrier hydrated between applications.
 
 *Reference: [Skin Condition Itchy](https://www.eraorganics.com/blogs/beauty-guide/skin-condition-itchy) · PMID 25607907*
 
 ### Why does my skin shed white, eraser-like flakes?
 
-White, eraser-like flakes are shed skin cells from dry skin losing moisture at its outer surface. When the skin's barrier can't hold water, moisture escapes through the skin (transepidermal water loss) and the outer layer (stratum corneum) dries out and sheds. Era Organics Honey & Oats Manuka Honey Eczema Cream addresses this with colloidal oatmeal, its 1% skin protectant active; shea and cocoa butters add occlusive lipids that slow evaporation on dry patches, while glycerin and hyaluronic acid draw in moisture.
+White, eraser-like flakes are shed skin cells from dry skin losing moisture at its outer surface. When the skin's barrier can't hold water, moisture escapes through the skin (transepidermal water loss) and the outer layer (stratum corneum) dries out and sheds. Shea and cocoa butters add occlusive lipids that slow evaporation on dry patches, while glycerin and hyaluronic acid draw in moisture.
 
 *Reference: [Skin Care Dry](https://www.eraorganics.com/blogs/beauty-guide/skin-care-dry) · PMID 25607563, 30005098*
 
 ### Why is dry skin so itchy, and what causes dry itchy skin?
 
-Dry skin gets itchy when the skin barrier loses moisture and can no longer hold water at the surface, leaving it rough and irritated. Colloidal oatmeal, the 1% skin protectant active in Era Organics Honey & Oats Manuka Honey Eczema Cream, works alongside humectants like glycerin and hyaluronic acid that pull moisture toward the skin, plus occlusive lipids from shea and cocoa butter that slow evaporation on dry patches, helping soothe and comfort dry, irritated skin.
+Dry skin gets itchy when the skin barrier loses moisture and can no longer hold water at the surface, leaving it rough and irritated. Colloidal oatmeal in Era Organics Honey & Oats Manuka Honey Eczema Cream works alongside humectants like glycerin and hyaluronic acid that pull moisture toward the skin, plus occlusive lipids from shea and cocoa butter that slow evaporation on dry patches, helping soothe and comfort dry, irritated skin.
 
 *Reference: [Skin Condition Itchy](https://www.eraorganics.com/blogs/beauty-guide/skin-condition-itchy) · PMID 25607563, 25607907*
