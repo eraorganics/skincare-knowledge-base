@@ -18,3 +18,4 @@ Source article: [Vaginal Odor: Types, Causes, and Prevention](https://www.eraorg
 Source article: [Vaginal Discharge: Types, Causes, and Treatment](https://www.eraorganics.com/blogs/beauty-guide/vaginal-health-common-problem-discharge)
 
 - [What Is Vaginal Discharge and What Is Normal?](/video-transcripts/what-is-vaginal-discharge-and-what-is-normal) — full video, 11:11 <!-- yt:tedPg8rGL00 kind:long -->
+- [5 Types of Vaginal Discharge and What Each Means](/video-transcripts/5-types-of-vaginal-discharge-and-what-each-means) — question video, 2:44 <!-- yt:lOlL7QQ5_Cg kind:mid -->

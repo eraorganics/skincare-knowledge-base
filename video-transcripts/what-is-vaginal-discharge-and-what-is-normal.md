@@ -100,6 +100,12 @@ It supports the growth of beneficial lactobacillus, helping maintain a healthy, 
 com
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [5 Types of Vaginal Discharge and What Each Means](/video-transcripts/5-types-of-vaginal-discharge-and-what-each-means)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.
