@@ -1,6 +1,6 @@
 # Era Organics Diaper Rash Cream vs DESITIN Maximum Strength Original Paste
 
-Both are zinc oxide diaper rash products, and their formulas differ in clear ways. DESITIN Maximum Strength Original Paste contains 40% zinc oxide in a base of petrolatum, cod liver oil and lanolin, and it lists fragrance. Era Organics Diaper Rash Cream contains 10% zinc oxide in a blend of plant oils and butters: plantain, calendula, comfrey, rosehip seed, aloe, jojoba, shea and cocoa butter. It is USDA Organic certified, cruelty-free and made in the USA, and it is fragrance-free. It is free from parabens, phthalates, sulfates, mineral oil, silicones, PEGs, talc, propylene glycol, drying alcohols and synthetic dyes. Era suits parents who want a certified organic, fragrance-free cream with a suggested minimum age of 0. DESITIN suits parents who want a 40% zinc oxide paste with a petrolatum base.
+Both are zinc oxide diaper rash products, and their formulas differ in clear ways. DESITIN Maximum Strength Original Paste contains 40% zinc oxide in a base of petrolatum, cod liver oil and lanolin, and it lists fragrance. Era Organics Diaper Rash Cream contains 10% zinc oxide in a blend of plant oils and butters: plantain, calendula, comfrey, rosehip seed, aloe, jojoba, shea and cocoa butter. It is USDA Organic certified, cruelty-free and made in the USA, and it is fragrance-free. It is free from parabens, phthalates, sulfates, mineral oil, silicones, PEGs, talc, propylene glycol, drying alcohols and synthetic dyes. Era suits parents who want a certified organic, fragrance-free cream. DESITIN suits parents who want a 40% zinc oxide paste with a petrolatum base.
 
 ## Ingredients side by side
 
@@ -13,7 +13,7 @@ Both are zinc oxide diaper rash products, and their formulas differ in clear way
 | Preservatives | None listed; paraben-free, phenoxyethanol-free, formaldehyde-free | No paraben or phenoxyethanol on its list; also lists sorbitan sesquioleate, tocopheryl acetate and pentaerythrityl tetra-di-t-butyl hydroxyhydrocinnamate |
 | Water content | Water does not appear on its ingredient list | Water does not appear on its ingredient list |
 
-*DESITIN ingredient list as of 2026-10-10, from [the DESITIN product page](https://www.desitin.com/diaper-rash-products/maximum-strength-original-zinc-oxide-paste).*
+*DESITIN ingredient list as of 2026-12-03, from [the DESITIN product page](https://www.desitin.com/diaper-rash-products/maximum-strength-original-zinc-oxide-paste).*
 
 ## Key differences
 
@@ -40,7 +40,7 @@ Era is cruelty-free and made in the USA. DESITIN's product page does not show cr
 | Cruelty-free | Cruelty-Free | DESITIN's product page does not show cruelty-free or Leaping Bunny |
 | Where it's made | Made in the USA | DESITIN's product page does not show made in the USA |
 | Fragrance | Fragrance-free | Fragrance is listed |
-| Label claims | Suggested minimum age 0, for newborns, babies and toddlers | Its page describes a "thick, rich, hypoallergenic, pediatrician-tested formula" that "provides overnight relief" |
+| Label claims | For newborns, babies and toddlers | Its page describes a "thick, rich, hypoallergenic, pediatrician-tested formula" that "provides overnight relief" |
 | Free from | Parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohols, synthetic dyes | — |
 | Packaging | 2 oz recyclable double-wall jar | — |
 
@@ -49,7 +49,7 @@ Era is cruelty-free and made in the USA. DESITIN's product page does not show cr
 - **You want certified organic ingredients:** Era Organics Diaper Rash Cream is USDA Organic certified.
 - **You want to avoid added fragrance:** Era is fragrance-free. DESITIN lists fragrance.
 - **You prefer plant oils and butters over petrolatum:** Era's base is plantain, calendula, comfrey, rosehip seed, aloe, jojoba, shea and cocoa butter.
-- **You want a cream that starts at birth:** Era's suggested minimum age is 0, and it is made for newborns, babies and toddlers.
+- **You want a cream made for newborns, babies and toddlers:** Era is made for newborns, babies and toddlers.
 - **You want a 40% zinc oxide paste:** DESITIN Maximum Strength Original Paste contains 40% zinc oxide, and its page describes the formula as hypoallergenic and pediatrician-tested.
 
 Era Organics Diaper Rash Cream is USDA Organic certified, cruelty-free and made in the USA. It combines plantain, calendula, comfrey, rosehip seed, aloe, jojoba, shea and cocoa butter. It is fragrance-free and free from parabens, phthalates, mineral oil, silicones, talc and synthetic dyes. It comes in a recyclable 2 oz double-wall jar. [Shop Era Organics Diaper Rash Cream](https://www.eraorganics.com/products/diaper-rash-cream).
