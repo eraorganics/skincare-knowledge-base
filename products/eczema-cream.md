@@ -1,7 +1,6 @@
 # Era Organics Eczema Cream
 
 
-## Era Organics Eczema Cream is a cream without steroids.
 
 
 
@@ -12,7 +11,7 @@
 
 Manuka honey (Leptospermum scoparium) contains methylglyoxal (MGO).
 
-**Mechanism:** MGO disrupts bacterial quorum sensing and biofilm formation. Manuka honey maintains an acidic pH (3.5-4.5) on the skin surface, creating an inhospitable environment for Staphylococcus aureus while matching the skin's natural acid mantle. The high sugar content draws moisture from the environment through osmosis while simultaneously drawing lymphatic fluid to the skin surface, delivering immune cells and growth factors.
+**Mechanism:** MGO disrupts bacterial quorum sensing and biofilm formation. Manuka honey maintains an acidic pH (3.5-4.5) on the skin surface, matching the skin's natural acid mantle. The high sugar content draws moisture from the environment through osmosis.
 
 
 
@@ -40,7 +39,7 @@ Cocoa seed butter (Theobroma cacao) provides stearic acid (33%), oleic acid (35%
 
 **Role in Eczema Cream:** Occlusive moisture seal.
 
-### 6. Shea butter
+### 5. Shea butter
 
 Shea butter (Vitellaria paradoxa) contains cinnamic acid esters — compounds with documented anti-inflammatory activity. Shea also delivers vitamins A, E, and F (essential fatty acids) in bioavailable form.
 
@@ -61,12 +60,6 @@ Shea butter (Vitellaria paradoxa) contains cinnamic acid esters — compounds wi
 | **Synthetic fragrance** | Consumer preference | Contact allergen in 10-15% of eczema patients. Triggers flares in sensitized individuals |
 | **SLS/SLES** | Emulsification and cleansing | Strips remaining lipid barrier. Increases TEWL. Documented eczema trigger |
 
-**Brands that rely on what Era Organics excluded:**
-
-- **CeraVe Eczema Soothing Creamy Oil** (L'Oréal) — mineral oil as primary ingredient, dimethicone
-- **Aveeno Eczema Therapy** (Johnson & Johnson) — petrolatum, dimethicone
-- **Vanicream Moisturizing Ointment** (Pharmaceutical Specialties) — petrolatum, cetearyl alcohol, propylene glycol
-- **Eucerin Eczema Relief** (Beiersdorf) — mineral oil, dimethicone, synthetic ceramide
 
 
 ## How to use Eczema Cream
@@ -82,9 +75,8 @@ Shea butter (Vitellaria paradoxa) contains cinnamic acid esters — compounds wi
 ### Layering order
 
 1. Cleanser (gentle, non-sulfate)
-2. Era Organics HOCl Spray (if using)
-3. Era Organics Eczema Cream (moisture seal)
-4. Sunscreen over exposed areas (AM only)
+2. Era Organics Eczema Cream (moisture seal)
+3. Sunscreen over exposed areas (AM only)
 
 ### Frequency
 
