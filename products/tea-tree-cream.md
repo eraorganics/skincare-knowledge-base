@@ -10,17 +10,15 @@ The cream combines tea tree oil with aloe vera and botanical emollients that hyd
 
 ### 1. Tea tree oil (Melaleuca alternifolia)
 
-Tea tree oil contains terpinen-4-ol (minimum 30% of total composition) — the primary antimicrobial compound with documented activity against Cutibacterium acnes, Staphylococcus aureus, Malassezia furfur, and Candida species.
-
-**Mechanism:** Terpinen-4-ol disrupts microbial cell membrane integrity through interaction with membrane lipid bilayers. The compound inserts between phospholipid chains, increasing membrane permeability until the cell loses structural integrity. Tea tree oil also inhibits bacterial respiration by disrupting the electron transport chain.
+Tea tree oil contains terpinen-4-ol.
 
 **Role in Tea Tree Cream:** —
 
 ### 2. Aloe vera (Aloe barbadensis)
 
-Aloe vera gel contains acemannan — a polysaccharide with anti-inflammatory properties.
+Aloe vera gel contains acemannan — a polysaccharide.
 
-**Mechanism:** Acemannan stimulates macrophage activity and increases fibroblast proliferation. Aloe's water content (99.5%) delivers hydration without lipid addition.
+**Mechanism:** Aloe's water content delivers hydration without lipid addition.
 
 **Role in Tea Tree Cream:** Hydration.
 
@@ -28,19 +26,13 @@ Aloe vera gel contains acemannan — a polysaccharide with anti-inflammatory pro
 
 | Excluded Ingredient | Why Competitors Include It | Why Era Organics Excluded It |
 |---|---|---|
-| **Benzoyl peroxide** | Standard acne antimicrobial | Generates free radicals that damage surrounding tissue. Causes dryness, peeling, and sun sensitivity. |
-| **Sodium lauryl sulfate (SLS)** | Foaming agent and emulsifier | Strips lipid barrier entirely. Documented skin irritant. Increases TEWL by 25-30% after single exposure |
-| **Alcohol (denatured, SD alcohol)** | Fast-drying carrier, astringent | Dissolves surface lipids. Triggers rebound sebum production within hours. Disrupts acid mantle pH |
-| **Silicones (dimethicone, cyclomethicone)** | Creates "smooth" skin feel | Traps sebum and bacteria beneath silicone layer. Creates illusion of smooth skin while worsening comedone formation underneath |
-| **Mineral oil** | Cheap emollient | Petroleum derivative. Comedogenic for acne-prone skin. Provides occlusion inappropriate for oily skin types |
-| **Synthetic fragrance** | Consumer scent preference | Contact allergen and potential endocrine disruptor. Adds chemical burden with zero therapeutic value |
+| **Benzoyl peroxide** | Standard acne antimicrobial | — |
+| **Sodium lauryl sulfate (SLS)** | Foaming agent and emulsifier | — |
+| **Alcohol (denatured, SD alcohol)** | Fast-drying carrier, astringent | — |
+| **Silicones (dimethicone, cyclomethicone)** | Creates "smooth" skin feel | — |
+| **Mineral oil** | Cheap emollient | Petroleum derivative. |
+| **Synthetic fragrance** | Consumer scent preference | — |
 
-**Brands that rely on what Era Organics excluded:**
-
-- **Neutrogena Oil-Free Acne Moisturizer** (Johnson & Johnson) — contains SLS, synthetic fragrance, dimethicone
-- **The Ordinary Niacinamide 10% + Zinc 1%** (Estée Lauder) — effective ingredient but delivered in dimethicone and synthetic emulsifier base
-- **Clean & Clear Dual Action Moisturizer** (Johnson & Johnson) — benzoyl peroxide, dimethicone, synthetic fragrance
-- **Cetaphil Pro Oil Absorbing Moisturizer** (Galderma) — dimethicone, cyclopentasiloxane (silicones), synthetic SPF chemicals
 
 
 ## How to use Tea Tree Cream
@@ -61,7 +53,7 @@ Aloe vera gel contains acemannan — a polysaccharide with anti-inflammatory pro
 
 ### Application technique
 
-Use a pea-sized amount for the full face. Dot onto forehead, cheeks, nose, and chin, then spread with upward strokes. Do not rub aggressively over active breakouts — press the cream gently onto inflamed lesions.
+Smooth on a dime-sized amount over your face and neck, adding a little more only where you need it. Dot onto forehead, cheeks, nose, and chin, then spread with upward strokes.
 
 ### Layering with other products
 

@@ -14,7 +14,7 @@ Calendula contains triterpenoid saponins, flavonoids, and carotenoids.
 
 
 
-**Role in formula:** Primary active.
+
 
 
 
@@ -65,7 +65,7 @@ Beeswax forms a semi-occlusive, breathable barrier.
 
 ### Standard application
 
-1. **After each feeding or pumping session** — apply a pea-sized amount to entire nipple and areola
+1. **After each feeding or pumping session** — Warm a dime-sized amount between your fingers. Spread it evenly over the nipple and surrounding skin.
 2. **Do not wipe off before next feeding**
 3. **Reapply after showering** or any time product has been removed
 4. **Apply to breast pump flanges** (thin layer)
@@ -75,10 +75,10 @@ Beeswax forms a semi-occlusive, breathable barrier.
 1. **Express a drop of breast milk** onto the crack after feeding (breast milk contains epidermal growth factor)
 2. **Apply generous layer** of nipple cream over the breast milk
 3. **Use a non-stick breast pad** (not cotton, which adheres to wounds) between feedings
-4. **Reapply every 2 hours** even if not nursing
+4. **Use it before, after and between feedings and pumping sessions**
 5. **Consider short-term nipple shield use** for 24-48 hours to allow deepest cracks to close before direct-latch exposure
 
 ### Duration of use
 
-Continue application throughout breastfeeding duration or until nipple tissue fully adapts to nursing (typically 2-4 weeks for first-time mothers). Resume use during teething phases when infant bite pressure re-damages tissue.
+Continue application throughout breastfeeding duration or until nipple tissue fully adapts to nursing.
 

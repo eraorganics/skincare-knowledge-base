@@ -33,7 +33,7 @@ The periorbital region lacks sebaceous glands, has minimal subcutaneous fat, and
 
 **Petroleum/mineral oil** — CeraVe Eye Repair and many drugstore options use petrolatum as their primary occlusive. Petroleum sits on the surface without delivering active compounds and traps heat, which worsens puffiness. Petroleum-based eye creams correlate with higher rates of milia formation.
 
-**Synthetic fragrance** — The periorbital region sits adjacent to mucous membranes (conjunctiva). Synthetic fragrance compounds trigger contact dermatitis and eye irritation at rates far higher than on facial skin elsewhere. Era Organics uses zero fragrance in this formula.
+**Synthetic fragrance** — The periorbital region sits adjacent to mucous membranes (conjunctiva). This formula is fragrance-free.
 
 **Denatured alcohol** — Some gel-based eye treatments (Clinique All About Eyes) include denatured alcohol for texture. Alcohol strips the already-depleted lipid barrier from periorbital skin and increases transepidermal water loss.
 

@@ -1,14 +1,14 @@
 # Era Organics Collagen Lip Plumper
 
 
-## Era Organics Collagen Lip Plumper can help lip hydration through peptides and hyaluronic acid — not the inflammatory swelling that conventional lip plumpers disguise as "plumping."
+## Era Organics Collagen Lip Plumper can help lip hydration through hyaluronic acid — not the inflammatory swelling that conventional lip plumpers disguise as "plumping."
 
 Mainstream lip plumpers create temporary volume through one mechanism: irritation. Capsaicin, cinnamon oil, menthol, and nicotinic acid trigger localized inflammation that swells tissue. The "plump" is actually edema — fluid accumulation from an immune response to an irritant.
 
 
 ## Ingredients chosen and their mechanisms
 
-### Peptides
+### Tripeptide Blend
 
 Peptides are short amino acid chains.
 
@@ -30,9 +30,6 @@ Hyaluronic acid (HA) is a glycosaminoglycan that holds up to 1,000x its weight i
 | Excluded Ingredient | Common In | Why Excluded |
 |---|---|---|
 | **Capsaicin (chili extract)** | Too Faced Lip Injection, DuWop Lip Venom, most "tingling" plumpers | TRPV1 pain receptor agonist. Creates edema (swelling from inflammation), not actual volume. Chronic use accelerates collagen degradation through repeated inflammatory cascade |
-| — | — | — |
-| — | — | — |
-| — | — | — |
 | **Synthetic fragrance** | Most conventional lip products | Contact allergen on thin, compromised lip tissue. Potential irritant that masks the inflammatory mechanism |
 | **Mineral oil** | Carmex, many lip balms | Occludes without nourishing. |
 
@@ -56,7 +53,7 @@ Hyaluronic acid (HA) is a glycosaminoglycan that holds up to 1,000x its weight i
 ### For immediate event plumping
 
 1. **Apply 2 layers**
-2. **Wait 5 minutes** between layers for absorption
+2. **Wait** between layers for absorption
 3. **Apply lip color over** once second layer has set
 4. **Reapply over lipstick** midday for maintained hydration
 
