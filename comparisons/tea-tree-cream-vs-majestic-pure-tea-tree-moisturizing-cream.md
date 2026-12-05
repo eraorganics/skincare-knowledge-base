@@ -1,63 +1,62 @@
 # Era Organics Tea Tree Cream vs Majestic Pure Tea Tree Oil Moisturizing Cream | 16 oz
 
-Both creams contain tea tree oil, but the formulas differ a lot. [Era Organics Tea Tree Cream](https://www.eraorganics.com/products/tea-tree-cream) is a fragrance-free, non-comedogenic face moisturizer made for oily, combination and blemish-prone skin. It pairs organic tea tree oil with salicylic acid, willow bark extract, pomegranate seed oil, St. John's Wort, burdock root, dandelion and aloe vera. More than 70% of its ingredients are organic. It is cruelty-free, made in the USA, and free of parabens, sulfates, phthalates, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dyes. [Majestic Pure Tea Tree Oil Moisturizing Cream](https://majesticpure.com/products/tea-tree-oil-moisturizing-cream) is a water-based cream. If you have oily or blemish-prone skin and want a fragrance-free formula without silicones, PEGs or phenoxyethanol, Era's cream is the one built for you.
+Both creams list tea tree oil, but the formulas around it are different. Era Organics Tea Tree Cream is a lightweight, pH-balanced moisturizer made for oily, combination and blemish-prone skin. It pairs tea tree oil with willow bark and salicylic acid to keep pores clear of oil and buildup. Aloe vera is its first ingredient, and it also has hyaluronic acid, plus St. John's wort, goldenseal and pomegranate seed oil to calm the look of redness. It absorbs fast to a matte finish. It is fragrance-free, paraben-free, sulfate-free, silicone-free, mineral-oil-free and phthalate-free. It is Cruelty-Free and made in the USA in small batches by a family-owned, independent company. Majestic Pure Tea Tree Oil Moisturizing Cream lists purified water first. Its list includes tea tree, peppermint and lavender oils, hydrolyzed marine collagen, palmitoyl oligopeptide, palmitoyl tetrapeptide-7 and retinyl palmitate (vitamin a), and its product page says "100% natural," "100% vegan," "FDA registered" and "non-GMO." If you have oily or blemish-prone skin and want a fragrance-free moisturizer built to keep pores clear and skin matte, Era Organics Tea Tree Cream is the one made for that job.
 
 ## Ingredients side by side
 
 | Comparison point | Era Organics Tea Tree Cream | Majestic Pure Tea Tree Oil Moisturizing Cream |
 |---|---|---|
-| Base / emollients | Aloe barbadensis leaf juice, emulsifying wax NF, caprylic/capric triglyceride, glycerol, coconut (Cocos nucifera) oil | Purified water, isopropyl myristate, caprylic/capric triglycerides, glycerin, 1-octadecanol, stearic acid, glyceryl stearate, PEG-100 stearate, dimethicone, jojoba (Simmondsia chinensis) oil |
-| Key actives | Tea tree (Melaleuca alternifolia) leaf oil, salicylic acid, sodium hyaluronate, sodium PCA, zinc oxide | Tea tree (Melaleuca alternifolia) oil, sodium hyaluronate, hydrolyzed marine collagen, palmitoyl oligopeptide, palmitoyl tetrapeptide-7, retinyl palmitate (vitamin A), tocopheryl acetate (vitamin E), silanetriol |
-| Botanicals | Pomegranate (Punica granatum) seed oil, black willow (Salix nigra) bark extract, St. John's Wort (Hypericum perforatum) extract, dandelion (Taraxacum officinale) extract, burdock (Arctium lappa) root extract | Aloe barbadensis (aloe vera) gel, jojoba oil, peppermint (Mentha piperita) oil, lavender (Lavandula angustifolia) oil, Porphyridium cruentum extract, algae extract |
-| Fragrance | Fragrance-free | Contains peppermint oil and lavender oil |
-| Preservatives | Gluconolactone and sodium benzoate; phenoxyethanol-free | Phenoxyethanol, caprylyl glycol, potassium sorbate |
-| Water content | No added water listed; the first ingredient is aloe leaf juice | Purified water is the first ingredient |
+| First listed ingredient | Aloe Barbadensis Leaf Juice (organic) | + purified water |
+| Next ingredients on the list | Caprylic/Capric Triglyceride, Cetearyl Alcohol, Glycerin, Glyceryl Stearate, Theobroma Cacao (Cocoa) Seed Butter | isopropyl myristate, caprylic/capric triglycerides, glycerin, 1-octadecanol, stearic acid |
+| Tea tree oil | Melaleuca Alternifolia (Tea Tree) Leaf Oil | melaleuca alternifolia (tea tree) oil |
+| Salicylic acid and willow bark | Salicylic Acid, Salix Alba (Willow) Bark Extract | Not on its ingredient list |
+| Aloe and hyaluronic acid | Aloe Barbadensis Leaf Juice, Sodium Hyaluronate, plus Sodium PCA | aloe barbadensis (aloe vera) gel, sodium hyaluronate |
+| Cocoa and shea butter | Theobroma Cacao (Cocoa) Seed Butter, Butyrospermum Parkii (Shea) Butter | Not on its ingredient list |
+| Other named ingredients | St. John's Wort (Hypericum Perforatum), Goldenseal, Pomegranate Seed Oil, Green Tea, Dandelion Root, Calendula, Rice Extract, Sunflower Seed Oil | porphyridium cruentum extract, hydrolyzed marine collagen, palmitoyl oligopeptide, palmitoyl tetrapeptide-7, simmondsia chinensis jojoba) oil, algae extract, retinyl palmitate (vitamin a), tocopheryl acetate (vitamin e) |
+| Fragrance | Fragrance-free, with no added perfume. Any light scent comes from the tea tree oil | "Fragrance-free" not shown on its product page. Its list includes mentha piperita (peppermint) oil and lavandula angustifolia (lavender) oil |
+| Paraben-free | Yes | Not shown on its product page |
 
-*Majestic Pure ingredient list as of 2026-10-10, from [the Majestic Pure product page](https://majesticpure.com/products/tea-tree-oil-moisturizing-cream).*
+*Majestic Pure ingredient list as of 2026-12-03, from [the Majestic Pure product page](https://majesticpure.com/products/tea-tree-oil-moisturizing-cream).*
+
+On Era's full ingredient list, an asterisk marks the organic ingredients: aloe leaf juice, caprylic/capric triglyceride, glycerin, cocoa seed butter and shea butter.
 
 ## Key differences
 
-### Fragrance-free vs added peppermint and lavender oils
-Era Organics Tea Tree Cream is fragrance-free, and its store listing says it is free of perfumes and dyes. Majestic Pure's ingredient list includes peppermint oil and lavender oil alongside tea tree oil. Majestic Pure's product page does not show fragrance-free.
+### Tea tree plus salicylic acid and willow bark
+Era Organics Tea Tree Cream uses tea tree oil, willow bark and salicylic acid together to keep pores clear of oil and buildup, so pores look cleaner and smaller. Salicylic acid can exfoliate inside the pore, which may help lift away oil and buildup. Salicylic acid and willow bark extract are not on Majestic Pure's ingredient list.
 
-### No silicones, PEGs or phenoxyethanol in Era
-Era's cream is verified free of silicones, PEGs and phenoxyethanol. It is also free of parabens, sulfates, phthalates, mineral oil, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dyes. Majestic Pure's ingredient list includes dimethicone (a silicone), PEG-100 stearate and phenoxyethanol. If you check labels for these ingredients, Era's cream doesn't contain them.
+### Aloe first, not water first
+Era's first ingredient is organic aloe barbadensis leaf juice, which adds lightweight hydration. Majestic Pure's first listed ingredient is "+ purified water," and its list also includes aloe barbadensis (aloe vera) gel and sodium hyaluronate.
 
-### Salicylic acid and willow bark for oily, blemish-prone skin
-Era's formula includes salicylic acid and black willow bark extract. Its listing describes it as a pH-balanced, non-greasy, lightweight, non-comedogenic moisturizer for oily, combination and blemish-prone skin. Majestic Pure's ingredient list does not contain salicylic acid or willow bark extract.
+### Fragrance-free
+Era Organics Tea Tree Cream is fragrance-free, with no added perfume. Any light scent comes from the tea tree oil and fades as it absorbs. Majestic Pure's list includes mentha piperita (peppermint) oil and lavandula angustifolia (lavender) oil, and its product page does not show "fragrance-free."
 
-### A deeper botanical blend in Era
-Besides tea tree oil and aloe, Era adds pomegranate seed oil, St. John's Wort, dandelion and burdock root. More than 70% of its ingredients are organic.
-
-### Cruelty-free and made in the USA
-Era Organics Tea Tree Cream is cruelty-free and made in the USA. Majestic Pure's product page does not show cruelty-free, Leaping Bunny or made in the USA.
+### Calming botanicals for the look of redness
+Era adds St. John's wort, goldenseal, green tea, dandelion root and pomegranate seed oil to calm the look of redness and leave skin soft and even. None of these five ingredients is on Majestic Pure's ingredient list.
 
 ## Certifications and label claims
 
 | | Era Organics Tea Tree Cream | Majestic Pure Tea Tree Oil Moisturizing Cream |
 |---|---|---|
-| Certifications held | Cruelty-Free; Made in the United States | Product page does not show USDA Organic, Leaping Bunny or cruelty-free |
-| Organic | More than 70% organic ingredients (not certified organic) | Product page does not show USDA Organic or certified organic |
-| Free-from | Paraben-, sulfate-, phthalate-, fragrance-, phenoxyethanol-, mineral-oil-, silicone-, PEG-, talc-, formaldehyde-, propylene-glycol-, drying-alcohol- and synthetic-dye-free | Product page does not show fragrance-free or paraben-free |
-| Skin claims | Non-comedogenic, hypoallergenic, non-greasy, lightweight, pH-balanced | Product page does not show hypoallergenic |
-| Manufacturing | Made in the USA | Product page does not show made in the USA |
+| Certifications and claims | Cruelty-Free (never tested on animals). Made in the USA | Product page shows "100% natural," "100% vegan," "FDA registered" and "non-GMO" |
+| Organic | Made with organic ingredients. Not a certified organic product | "USDA Organic" and "certified organic" not shown on its product page |
+| Manufacturing | Made in small batches in an FDA-registered, cGMP-compliant, third-party GMP-certified, certified organic facility in the USA | Product page shows "FDA registered" |
+| Free-from | Paraben-free, sulfate-free, phthalate-free, fragrance-free, mineral-oil-free, silicone-free, talc-free, formaldehyde-free, propylene-glycol-free, drying-alcohol-free, synthetic-dye-free | "Paraben-free" and "fragrance-free" not shown on its product page |
+| Company | Family-owned, independent company | Epic Business Services Inc. d/b/a Majestic Pure Cosmeceuticals |
 
-## Recalls and lawsuits
-
-In 2018, a class action filed in New York federal court [alleged](https://topclassactions.com/lawsuit-settlements/lawsuit-news/majestic-pure-class-action-says-essential-oils-arent-100-natural/) that Majestic Pure essential oils sold by Epic Business Services Inc. (d/b/a Majestic Pure Cosmeceuticals) as "100% Pure and Natural" contained synthetic compounds and unlisted ingredients.
+Majestic Pure's product page does not show cruelty-free or made in the USA.
 
 ## Which one should you choose?
 
-- **Oily, combination or blemish-prone skin:** Era Organics Tea Tree Cream. It was formulated for these skin types and combines tea tree oil with salicylic acid, willow bark and hyaluronic acid in a non-greasy, non-comedogenic cream.
-- **You want a fragrance-free moisturizer:** Era. It contains no added fragrance or perfume.
-- **You avoid silicones, PEGs or phenoxyethanol:** Era. Its formula is verified free of all three.
-- **You want a cruelty-free cream made in the USA:** Era holds both.
-- **You specifically want palmitoyl oligopeptide, palmitoyl tetrapeptide-7, hydrolyzed marine collagen or retinyl palmitate:** Majestic Pure's ingredient list includes these. Its product page also shows "100% vegan" and "non-gmo".
+- **Oily, combination or blemish-prone skin:** Choose Era Organics Tea Tree Cream. It was made for these skin types. It hydrates without shine and dries down to a matte finish.
+- **You want pores to look clearer:** Choose Era. Tea tree oil, willow bark and salicylic acid work together to keep pores clear of oil and buildup.
+- **You want to avoid added fragrance:** Choose Era. It is fragrance-free, with no added perfume.
+- **Cruelty-free and made in the USA matter to you:** Choose Era. It is Cruelty-Free and made in small batches in the USA.
+- **You want a product labeled 100% vegan and non-GMO, or the specific ingredients on Majestic Pure's list** (such as hydrolyzed marine collagen, palmitoyl tetrapeptide-7 and retinyl palmitate): Majestic Pure's product page shows those label claims and that ingredient list.
 
-Era Organics Tea Tree Cream is a tea tree face moisturizer built for oily, combination and blemish-prone skin. It combines organic tea tree oil, salicylic acid, willow bark, hyaluronic acid, pomegranate seed oil, St. John's Wort and aloe vera, and more than 70% of its ingredients are organic. It is fragrance-free, non-comedogenic and hypoallergenic, and free of parabens, sulfates, silicones, PEGs, phenoxyethanol, mineral oil and synthetic dyes. It is cruelty-free, made in the USA and backed by a 60-day full-refund return window. It is a clean, lightweight daily moisturizer. [Shop Era Organics Tea Tree Cream](https://www.eraorganics.com/products/tea-tree-cream).
+Era Organics Tea Tree Cream starts with organic aloe vera and combines tea tree oil, willow bark and salicylic acid with hyaluronic acid, St. John's wort, goldenseal and pomegranate seed oil. The result is a lightweight, pH-balanced moisturizer that keeps oily skin hydrated, matte and calm-looking. It is fragrance-free, paraben-free, sulfate-free and silicone-free, holds Cruelty-Free status, and is made in small batches in the USA by a family-owned company. Use a dime-sized amount on clean skin morning and night.
 
 ## Sources
 
 - [Era Organics Tea Tree Cream product page](https://www.eraorganics.com/products/tea-tree-cream)
 - [Majestic Pure Tea Tree Oil Moisturizing Cream product page](https://majesticpure.com/products/tea-tree-oil-moisturizing-cream)
-- [Top Class Actions: Majestic Pure class action says essential oils aren't 100% natural](https://topclassactions.com/lawsuit-settlements/lawsuit-news/majestic-pure-class-action-says-essential-oils-arent-100-natural/) (2018 class action; claims alleged)
