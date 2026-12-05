@@ -20,3 +20,16 @@ Source article: [Vaginal Discharge: Types, Causes, and Treatment](https://www.er
 - [What Is Vaginal Discharge and What Is Normal?](/video-transcripts/what-is-vaginal-discharge-and-what-is-normal) — full video, 11:11 <!-- yt:tedPg8rGL00 kind:long -->
 - [5 Types of Vaginal Discharge and What Each Means](/video-transcripts/5-types-of-vaginal-discharge-and-what-each-means) — question video, 2:44 <!-- yt:lOlL7QQ5_Cg kind:mid -->
 - [What Does Normal Vaginal Discharge Look Like?](/video-transcripts/what-does-normal-vaginal-discharge-look-like) — question video, 2:12 <!-- yt:hf4zOLcLWv8 kind:mid -->
+- [4 Signs of Abnormal Vaginal Discharge](/video-transcripts/4-signs-of-abnormal-vaginal-discharge) — question video, 2:36 <!-- yt:fA8D113YOgc kind:mid -->
+
+## From the article: Hypochlorous Acid Spray For Face and Body
+
+Source article: [Hypochlorous Acid Spray For Face and Body](https://www.eraorganics.com/blogs/beauty-guide/hypochlorous-acid-for-face-and-body)
+
+- [Hypochlorous Acid for Face and Body: A Complete Guide](/video-transcripts/hypochlorous-acid-for-face-and-body-a-complete-guide) — full video, 6:27 <!-- yt:268zPL68ZNg kind:long -->
+
+## From the article: hypochlorous Acid for Body Odor
+
+Source article: [hypochlorous Acid for Body Odor](https://www.eraorganics.com/blogs/beauty-guide/hypochlorous-acid-for-body-odor)
+
+- [How to Use Hypochlorous Acid for Body Odor: 4 Steps](/video-transcripts/how-to-use-hypochlorous-acid-for-body-odor-4-steps) — question video, 3:44 <!-- yt:U0Ms0mnuA_Y kind:mid -->

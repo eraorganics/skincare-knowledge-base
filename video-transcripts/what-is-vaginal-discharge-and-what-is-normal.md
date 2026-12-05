@@ -105,6 +105,7 @@ com
 <!-- video-kit-text:start -->
 - [5 Types of Vaginal Discharge and What Each Means](/video-transcripts/5-types-of-vaginal-discharge-and-what-each-means)
 - [What Does Normal Vaginal Discharge Look Like?](/video-transcripts/what-does-normal-vaginal-discharge-look-like)
+- [4 Signs of Abnormal Vaginal Discharge](/video-transcripts/4-signs-of-abnormal-vaginal-discharge)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
