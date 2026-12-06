@@ -32,6 +32,12 @@ Mist 2 to 3 pumps over clean skin and let it dry, 1 to 3 times a day. So how do 
 Talk to your healthcare provider before you try any new products. To read the full hypochlorous acid guide, visit eraorganics.com
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [How Does Hypochlorous Acid Help Body Odor?](/video-transcripts/how-does-hypochlorous-acid-help-body-odor)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.

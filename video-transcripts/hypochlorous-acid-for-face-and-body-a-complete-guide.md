@@ -52,6 +52,12 @@ For cuts, burns or any skin condition, ask your doctor first. At Era Organics, o
 This video is general information and not medical advice. Talk to your healthcare provider before you try any new products. To read the full hypochlorous acid for face and body guide, visit the Era Organics blog.
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [How to Use Hypochlorous Acid Spray in 10 Steps](/video-transcripts/how-to-use-hypochlorous-acid-spray-in-10-steps)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.

@@ -27,15 +27,18 @@ Source article: [Vaginal Discharge: Types, Causes, and Treatment](https://www.er
 Source article: [Hypochlorous Acid Spray For Face and Body](https://www.eraorganics.com/blogs/beauty-guide/hypochlorous-acid-for-face-and-body)
 
 - [Hypochlorous Acid for Face and Body: A Complete Guide](/video-transcripts/hypochlorous-acid-for-face-and-body-a-complete-guide) — full video, 6:27 <!-- yt:268zPL68ZNg kind:long -->
+- [How to Use Hypochlorous Acid Spray in 10 Steps](/video-transcripts/how-to-use-hypochlorous-acid-spray-in-10-steps) — question video, 2:58 <!-- yt:ekXnn0X64oQ kind:mid -->
 
 ## From the article: Hypochlorous Acid Safe for Babies
 
 Source article: [Hypochlorous Acid Safe for Babies](https://www.eraorganics.com/blogs/beauty-guide/hypochlorous-acid-safe-for-babies)
 
 - [Hypochlorous Acid for Babies: Complete Guide](/video-transcripts/hypochlorous-acid-for-babies-complete-guide) — full video, 13:49 <!-- yt:Tr2K4JEXuPM kind:long -->
+- [Is Hypochlorous Acid Safe For Babies](/video-transcripts/is-hypochlorous-acid-safe-for-babies) — question video, 2:58 <!-- yt:uyW6QWiMkCc kind:mid -->
 
 ## From the article: hypochlorous Acid for Body Odor
 
 Source article: [hypochlorous Acid for Body Odor](https://www.eraorganics.com/blogs/beauty-guide/hypochlorous-acid-for-body-odor)
 
 - [How to Use Hypochlorous Acid for Body Odor: 4 Steps](/video-transcripts/how-to-use-hypochlorous-acid-for-body-odor-4-steps) — question video, 3:44 <!-- yt:U0Ms0mnuA_Y kind:mid -->
+- [How Does Hypochlorous Acid Help Body Odor?](/video-transcripts/how-does-hypochlorous-acid-help-body-odor) — question video, 4:07 <!-- yt:xI74zcB2xQ8 kind:mid -->

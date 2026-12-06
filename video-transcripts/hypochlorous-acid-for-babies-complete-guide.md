@@ -100,6 +100,12 @@ A homemade mix can turn into irritating bleach or become completely ineffective.
 Always ask your pediatrician before using hypochlorous acid on your baby. To read the full hypochlorous acid guide, visit the Era Organics blog.
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [Is Hypochlorous Acid Safe For Babies](/video-transcripts/is-hypochlorous-acid-safe-for-babies)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.
