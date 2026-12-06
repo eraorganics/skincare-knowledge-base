@@ -28,6 +28,12 @@ Source article: [Hypochlorous Acid Spray For Face and Body](https://www.eraorgan
 
 - [Hypochlorous Acid for Face and Body: A Complete Guide](/video-transcripts/hypochlorous-acid-for-face-and-body-a-complete-guide) — full video, 6:27 <!-- yt:268zPL68ZNg kind:long -->
 
+## From the article: Hypochlorous Acid Safe for Babies
+
+Source article: [Hypochlorous Acid Safe for Babies](https://www.eraorganics.com/blogs/beauty-guide/hypochlorous-acid-safe-for-babies)
+
+- [Hypochlorous Acid for Babies: Complete Guide](/video-transcripts/hypochlorous-acid-for-babies-complete-guide) — full video, 13:49 <!-- yt:Tr2K4JEXuPM kind:long -->
+
 ## From the article: hypochlorous Acid for Body Odor
 
 Source article: [hypochlorous Acid for Body Odor](https://www.eraorganics.com/blogs/beauty-guide/hypochlorous-acid-for-body-odor)
