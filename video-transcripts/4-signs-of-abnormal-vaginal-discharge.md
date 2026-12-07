@@ -35,6 +35,7 @@ It is gynecologist approved, with our Empty Bottle Promise. To read the full vag
 - [5 Types of Vaginal Discharge and What Each Means](/video-transcripts/5-types-of-vaginal-discharge-and-what-each-means)
 - [What Does Normal Vaginal Discharge Look Like?](/video-transcripts/what-does-normal-vaginal-discharge-look-like)
 - [5 Self-Care Tips for Vaginal Discharge](/video-transcripts/5-self-care-tips-for-vaginal-discharge)
+- [Common Causes of Unhealthy Vaginal Discharge](/video-transcripts/common-causes-of-unhealthy-vaginal-discharge)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

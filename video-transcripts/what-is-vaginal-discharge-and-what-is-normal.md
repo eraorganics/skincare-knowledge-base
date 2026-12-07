@@ -107,6 +107,7 @@ com
 - [What Does Normal Vaginal Discharge Look Like?](/video-transcripts/what-does-normal-vaginal-discharge-look-like)
 - [4 Signs of Abnormal Vaginal Discharge](/video-transcripts/4-signs-of-abnormal-vaginal-discharge)
 - [5 Self-Care Tips for Vaginal Discharge](/video-transcripts/5-self-care-tips-for-vaginal-discharge)
+- [Common Causes of Unhealthy Vaginal Discharge](/video-transcripts/common-causes-of-unhealthy-vaginal-discharge)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

@@ -32,6 +32,7 @@ This video is general information and not medical advice. Talk to your healthcar
 
 <!-- video-kit-text:start -->
 - [Hypochlorous Acid for Face and Body: A Complete Guide](/video-transcripts/hypochlorous-acid-for-face-and-body-a-complete-guide)
+- [From Acne to Rosacea: What Hypochlorous Acid Can Do](/video-transcripts/from-acne-to-rosacea-what-hypochlorous-acid-can-do)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

@@ -22,6 +22,7 @@ Source article: [Vaginal Discharge: Types, Causes, and Treatment](https://www.er
 - [What Does Normal Vaginal Discharge Look Like?](/video-transcripts/what-does-normal-vaginal-discharge-look-like) — question video, 2:12 <!-- yt:hf4zOLcLWv8 kind:mid -->
 - [4 Signs of Abnormal Vaginal Discharge](/video-transcripts/4-signs-of-abnormal-vaginal-discharge) — question video, 2:36 <!-- yt:fA8D113YOgc kind:mid -->
 - [5 Self-Care Tips for Vaginal Discharge](/video-transcripts/5-self-care-tips-for-vaginal-discharge) — question video, 2:08 <!-- yt:R2_RT64DZFg kind:mid -->
+- [Common Causes of Unhealthy Vaginal Discharge](/video-transcripts/common-causes-of-unhealthy-vaginal-discharge) — question video, 2:17 <!-- yt:mpR7XBjvtqc kind:mid -->
 
 ## From the article: Hypochlorous Acid Spray For Face and Body
 
@@ -29,6 +30,7 @@ Source article: [Hypochlorous Acid Spray For Face and Body](https://www.eraorgan
 
 - [Hypochlorous Acid for Face and Body: A Complete Guide](/video-transcripts/hypochlorous-acid-for-face-and-body-a-complete-guide) — full video, 6:27 <!-- yt:268zPL68ZNg kind:long -->
 - [How to Use Hypochlorous Acid Spray in 10 Steps](/video-transcripts/how-to-use-hypochlorous-acid-spray-in-10-steps) — question video, 2:58 <!-- yt:ekXnn0X64oQ kind:mid -->
+- [From Acne to Rosacea: What Hypochlorous Acid Can Do](/video-transcripts/from-acne-to-rosacea-what-hypochlorous-acid-can-do) — question video, 3:59 <!-- yt:xJZeSmdEX1o kind:mid -->
 
 ## From the article: Hypochlorous Acid Safe for Babies
 
@@ -36,6 +38,7 @@ Source article: [Hypochlorous Acid Safe for Babies](https://www.eraorganics.com/
 
 - [Hypochlorous Acid for Babies: Complete Guide](/video-transcripts/hypochlorous-acid-for-babies-complete-guide) — full video, 13:49 <!-- yt:Tr2K4JEXuPM kind:long -->
 - [Is Hypochlorous Acid Safe For Babies](/video-transcripts/is-hypochlorous-acid-safe-for-babies) — question video, 2:58 <!-- yt:uyW6QWiMkCc kind:mid -->
+- [Hypochlorous Acid For A Baby's Minor Cuts And Scrapes](/video-transcripts/hypochlorous-acid-for-a-baby-s-minor-cuts-and-scrapes) — question video, 1:43 <!-- yt:yDE-C61mJi8 kind:mid -->
 
 ## From the article: hypochlorous Acid for Body Odor
 

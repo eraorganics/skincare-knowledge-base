@@ -32,6 +32,7 @@ Talk to your healthcare provider before starting any new skincare routine. To re
 
 <!-- video-kit-text:start -->
 - [Hypochlorous Acid for Babies: Complete Guide](/video-transcripts/hypochlorous-acid-for-babies-complete-guide)
+- [Hypochlorous Acid For A Baby's Minor Cuts And Scrapes](/video-transcripts/hypochlorous-acid-for-a-baby-s-minor-cuts-and-scrapes)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
