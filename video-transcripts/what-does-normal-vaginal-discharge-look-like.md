@@ -32,6 +32,7 @@ Smooth a small amount onto clean, dry external skin. It is gynecologist approved
 - [What Is Vaginal Discharge and What Is Normal?](/video-transcripts/what-is-vaginal-discharge-and-what-is-normal)
 - [5 Types of Vaginal Discharge and What Each Means](/video-transcripts/5-types-of-vaginal-discharge-and-what-each-means)
 - [4 Signs of Abnormal Vaginal Discharge](/video-transcripts/4-signs-of-abnormal-vaginal-discharge)
+- [5 Self-Care Tips for Vaginal Discharge](/video-transcripts/5-self-care-tips-for-vaginal-discharge)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

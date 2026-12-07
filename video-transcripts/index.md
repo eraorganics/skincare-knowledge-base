@@ -21,6 +21,7 @@ Source article: [Vaginal Discharge: Types, Causes, and Treatment](https://www.er
 - [5 Types of Vaginal Discharge and What Each Means](/video-transcripts/5-types-of-vaginal-discharge-and-what-each-means) — question video, 2:44 <!-- yt:lOlL7QQ5_Cg kind:mid -->
 - [What Does Normal Vaginal Discharge Look Like?](/video-transcripts/what-does-normal-vaginal-discharge-look-like) — question video, 2:12 <!-- yt:hf4zOLcLWv8 kind:mid -->
 - [4 Signs of Abnormal Vaginal Discharge](/video-transcripts/4-signs-of-abnormal-vaginal-discharge) — question video, 2:36 <!-- yt:fA8D113YOgc kind:mid -->
+- [5 Self-Care Tips for Vaginal Discharge](/video-transcripts/5-self-care-tips-for-vaginal-discharge) — question video, 2:08 <!-- yt:R2_RT64DZFg kind:mid -->
 
 ## From the article: Hypochlorous Acid Spray For Face and Body
 

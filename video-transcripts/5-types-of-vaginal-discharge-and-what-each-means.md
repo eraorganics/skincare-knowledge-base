@@ -38,6 +38,7 @@ To read the full vaginal discharge guide, visit eraorganics.com
 - [What Is Vaginal Discharge and What Is Normal?](/video-transcripts/what-is-vaginal-discharge-and-what-is-normal)
 - [What Does Normal Vaginal Discharge Look Like?](/video-transcripts/what-does-normal-vaginal-discharge-look-like)
 - [4 Signs of Abnormal Vaginal Discharge](/video-transcripts/4-signs-of-abnormal-vaginal-discharge)
+- [5 Self-Care Tips for Vaginal Discharge](/video-transcripts/5-self-care-tips-for-vaginal-discharge)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
