@@ -36,6 +36,7 @@ Talk to your healthcare provider before you try any new products. To read the fu
 
 <!-- video-kit-text:start -->
 - [How Does Hypochlorous Acid Help Body Odor?](/video-transcripts/how-does-hypochlorous-acid-help-body-odor)
+- [Swapping Deodorant for Hypochlorous Acid? What You Give Up](/video-transcripts/swapping-deodorant-for-hypochlorous-acid-what-you-give-up)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

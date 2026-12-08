@@ -46,3 +46,4 @@ Source article: [hypochlorous Acid for Body Odor](https://www.eraorganics.com/bl
 
 - [How to Use Hypochlorous Acid for Body Odor: 4 Steps](/video-transcripts/how-to-use-hypochlorous-acid-for-body-odor-4-steps) — question video, 3:44 <!-- yt:U0Ms0mnuA_Y kind:mid -->
 - [How Does Hypochlorous Acid Help Body Odor?](/video-transcripts/how-does-hypochlorous-acid-help-body-odor) — question video, 4:07 <!-- yt:xI74zcB2xQ8 kind:mid -->
+- [Swapping Deodorant for Hypochlorous Acid? What You Give Up](/video-transcripts/swapping-deodorant-for-hypochlorous-acid-what-you-give-up) — question video, 3:33 <!-- yt:f-JyrxWJO8Q kind:mid -->
