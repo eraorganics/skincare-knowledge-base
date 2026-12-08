@@ -27,6 +27,7 @@ This video is general information, not medical advice. Always talk to your healt
 <!-- video-kit-text:start -->
 - [Hypochlorous Acid for Babies: Complete Guide](/video-transcripts/hypochlorous-acid-for-babies-complete-guide)
 - [Is Hypochlorous Acid Safe For Babies](/video-transcripts/is-hypochlorous-acid-safe-for-babies)
+- [5 Benefits Of Hypochlorous Acid For Babies](/video-transcripts/5-benefits-of-hypochlorous-acid-for-babies)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

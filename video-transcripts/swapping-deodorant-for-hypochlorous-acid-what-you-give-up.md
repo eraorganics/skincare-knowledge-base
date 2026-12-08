@@ -39,6 +39,7 @@ It does not suppress sweating or add fragrance. But it can complement deodorant,
 <!-- video-kit-text:start -->
 - [How to Use Hypochlorous Acid for Body Odor: 4 Steps](/video-transcripts/how-to-use-hypochlorous-acid-for-body-odor-4-steps)
 - [How Does Hypochlorous Acid Help Body Odor?](/video-transcripts/how-does-hypochlorous-acid-help-body-odor)
+- [Getting Less From Hypochlorous Acid? 5 Odor Mistakes](/video-transcripts/getting-less-from-hypochlorous-acid-5-odor-mistakes)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

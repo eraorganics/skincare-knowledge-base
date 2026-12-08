@@ -43,6 +43,7 @@ com
 <!-- video-kit-text:start -->
 - [Hypochlorous Acid for Face and Body: A Complete Guide](/video-transcripts/hypochlorous-acid-for-face-and-body-a-complete-guide)
 - [How to Use Hypochlorous Acid Spray in 10 Steps](/video-transcripts/how-to-use-hypochlorous-acid-spray-in-10-steps)
+- [Hypochlorous Acid for Acne: Can It Help Without Flaking?](/video-transcripts/hypochlorous-acid-for-acne-can-it-help-without-flaking)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
