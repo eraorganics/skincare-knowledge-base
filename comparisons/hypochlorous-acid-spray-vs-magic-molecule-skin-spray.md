@@ -1,67 +1,64 @@
-# Era Organics Hypochlorous Acid Spray vs Magic Molecule Daily Skin Spray
+# Era Organics Hypochlorous Acid Spray vs Magic Molecule Hypochlorous Acid Skin Spray
 
-Both sprays are simple, water-based hypochlorous acid formulas, and both list water, sodium chloride and hypochlorous acid. The difference is in the details. Era Organics Hypochlorous Acid Spray has three ingredients (Aqua, Sodium Chloride, Hypochlorous Acid .02%) and states its concentration of 0.02%. Magic Molecule Daily Skin Spray lists four ingredients: ionized water, sodium chloride, hypochlorous acid and hypochlorite ion. Era backs its short formula with a verified free-from list: no fragrance, parabens, sulfates, phthalates, phenoxyethanol, drying alcohol, silicones or synthetic dyes. It is Cruelty-Free and made in the USA in an FDA-registered, cGMP-compliant facility that is also third-party GMP-certified. If you want a fragrance-free, cruelty-free daily mist that cleanses, soothes and comforts skin from head to toe, and that the whole family can use from birth, Era is the clear pick. Magic Molecule suits shoppers who want a spray that its own page calls hypoallergenic and dermatologist-tested.
+Both sprays are built around hypochlorous acid, water and sodium chloride. The formulas still differ in a few ways. Era Organics Hypochlorous Acid Spray (sold as *Hypochlorous Acid Spray For Face and Body - Happy Skin*) has three ingredients: purified water, salt and 0.02% (200 ppm) hypochlorous acid. Era makes it with its patented Next-Gen Single Cell Technology. The spray is certified Cruelty-Free and verified free from fragrance, parabens, sulfates, phthalates, phenoxyethanol, drying alcohol, synthetic dyes and more. Era makes it in small batches in the USA. The Magic Molecule ingredient list names ionized water, sodium chloride, hypochlorous acid and hypochlorite ion. Era suits you if you want a short ingredient list with a stated strength and no fragrance, and a spray the whole family can use as a toner, after a workout or anywhere skin feels dry. Magic Molecule describes its spray as "dermatologist-tested and safe for all skin types."
 
 ## Ingredients side by side
 
-| Comparison point | Era Organics Hypochlorous Acid Spray | Magic Molecule Daily Skin Spray |
+| Comparison point | Era Organics Hypochlorous Acid Spray | Magic Molecule Hypochlorous Acid Skin Spray |
 |---|---|---|
-| Base / emollients | Aqua, Sodium Chloride; no emollients listed | Ionized water, sodium chloride; no emollients listed |
-| Key actives | Hypochlorous Acid .02% | Hypochlorous acid and hypochlorite ion |
-| Botanicals | None listed | None listed |
-| Fragrance | Fragrance-free (verified) | No fragrance in the ingredient list |
-| Preservatives | None listed; verified paraben-free and phenoxyethanol-free | None listed |
-| Water content | Water-based (Aqua is the first ingredient) | Water-based (ionized water is the first ingredient) |
-| Total listed ingredients | 3 | 4 |
+| Full ingredient list | Aqua, Sodium Chloride, Hypochlorous Acid .02% | ionized water, sodium chloride, hypochlorous acid, hypochlorite ion |
+| Water | Aqua (purified water made by reverse osmosis) | ionized water |
+| Salt | Sodium Chloride | sodium chloride |
+| Hypochlorous acid | Hypochlorous Acid at 0.02% (200 ppm) | hypochlorous acid |
+| Hypochlorite ion | Not on its ingredient list | hypochlorite ion |
+| Fragrance-free | Yes, verified fragrance-free | Not shown on its product page |
+| Paraben-free | Yes, verified paraben-free | Not shown on its product page |
 
-*Magic Molecule ingredient list as of 2026-10-10, from [the Magic Molecule product page](https://magicmolecule.com/products/the-solution-bundle).*
+*Magic Molecule ingredient list as of 2026-12-16, from [the Magic Molecule product page](https://magicmolecule.com/products/the-solution-bundle).*
 
 ## Key differences
 
-### A three-ingredient formula with a stated concentration
-Era's spray has just three ingredients: Aqua, Sodium Chloride and Hypochlorous Acid at .02%. Magic Molecule lists four: ionized water, sodium chloride, hypochlorous acid and hypochlorite ion. If you like knowing exactly what goes on your skin and at what strength, Era's label spells it out.
+Magic Molecule's product page does not show cruelty-free, fragrance-free, paraben-free or made in the USA. Each of these is a verified Era strength.
 
-### A verified free-from list
-Era Organics Hypochlorous Acid Spray is verified free of parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dyes. Era also describes it as sting-free and alcohol-free. Magic Molecule's product page does not show fragrance-free or paraben-free.
+### A stated strength, made with patented technology
+Era lists its hypochlorous acid at 0.02% (200 ppm), which Era describes as extra strength at the top of the typical range. Era makes it with its patented Next-Gen Single Cell Technology for a pure, stable formula with an 18-month shelf life. Magic Molecule's ingredient list names hypochlorous acid without a percentage.
 
-### Cruelty-Free and made in the USA
-Era's spray is Cruelty-Free. It is made in the USA in an FDA-registered, cGMP-compliant, third-party GMP-certified facility that is also a certified organic facility. Magic Molecule's product page does not show cruelty-free or made in the USA.
+### Three ingredients and nothing else
+Era's full list is Aqua, Sodium Chloride and Hypochlorous Acid. Magic Molecule's list names ionized water, sodium chloride, hypochlorous acid and hypochlorite ion. If you prefer short labels, Era's list leaves little to look up.
 
-### Patented Next-Gen Single Cell Technology
-Era makes its spray with its Patented Next-Gen Single Cell Technology. It comes in a BPA-free, recyclable spray bottle.
+### A long, verified free-from list
+Era is verified free from fragrance, parabens, sulfates, phthalates, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dyes. Era describes the spray as stabilized without preservatives. Added fragrance and alcohol may cause stinging on sensitive skin. Era's spray has neither.
 
-### Made for the whole family
-Era lists its spray as safe for all ages, from babies to adults, with a suggested minimum age of 0. Magic Molecule's page describes its spray as "safe for all ages (1 month+) and skin types."
+### Certified Cruelty-Free
+Era Organics Hypochlorous Acid Spray holds Cruelty-Free certification and has never been tested on animals.
+
+### Made in the USA by a family-owned company
+Era Organics is a family-owned, independent company. It makes every product in small batches in the USA. The facility is FDA-registered, cGMP-compliant, third-party GMP-certified and certified organic.
 
 ## Certifications and label claims
 
-**Era Organics Hypochlorous Acid Spray**
-- Cruelty-Free
-- Made in the USA in an FDA-registered, cGMP-compliant, third-party GMP-certified, certified organic facility
-- Fragrance-free, paraben-free, sulfate-free, phthalate-free, phenoxyethanol-free, drying-alcohol-free, synthetic-dye-free
-- Sting-free and alcohol-free, in Era's own words
-- Safe for the whole family, from babies to adults
-- BPA-free, recyclable spray bottle
+| | Era Organics Hypochlorous Acid Spray | Magic Molecule Hypochlorous Acid Skin Spray |
+|---|---|---|
+| Cruelty-free | Certified Cruelty-Free | Not shown on its product page |
+| Fragrance-free | Verified fragrance-free | Not shown on its product page |
+| Paraben-free | Verified paraben-free | Not shown on its product page |
+| Made in the USA | Yes, made in small batches in the USA | Not shown on its product page |
+| Dermatologist claims | "Clinically tested, dermatologist approved" | "dermatologist-tested and safe for all skin types" |
+| Other label claims | pH balanced; sting-free and alcohol-free; "works on every skin type: dry, oily, sensitive or blemish-prone" | "100% hypoallergenic and safe for all ages (1 month+) and skin types"; cites the National Eczema Association as a source on its product page |
 
-**Magic Molecule Daily Skin Spray**, in its product page's own words:
-- "100% hypoallergenic and safe for all ages (1 month+) and skin types"
-- "dermatologist-tested and safe for all skin types"
-- The page cites the National Eczema Association as a source ("source: national eczema association")
-
-Magic Molecule's product page does not show cruelty-free, fragrance-free, paraben-free or made in the USA.
+Era Organics Hypochlorous Acid Spray is not certified organic. It is made in a certified organic facility in the USA.
 
 ## Which one should you choose?
 
-- **You want a short, clear ingredient list.** Era's three ingredients and stated 0.02% concentration make it easy to know what you're spraying.
-- **You check labels for fragrance, parabens or phenoxyethanol.** Era is verified free of all three, plus ten more.
-- **Cruelty-free matters to you.** Era's spray is Cruelty-Free.
-- **You prefer products made in the USA.** Era is made in the USA in an FDA-registered, cGMP-compliant facility.
-- **You want one bottle for the whole family.** Era lists its spray as safe for all ages, with a suggested minimum age of 0.
-- **You want a spray its maker calls hypoallergenic and dermatologist-tested.** Magic Molecule's page makes both claims.
+- **You want a known strength:** Era lists 0.02% (200 ppm) hypochlorous acid on its label.
+- **You want the shortest ingredient list:** Era is purified water, salt and hypochlorous acid.
+- **Your skin is sensitive or reacts to scented products:** Era is verified fragrance-free, alcohol-free and paraben-free and is described as sting-free. It cools and calms skin that feels dry, tight or irritated, and it calms the look of redness.
+- **Cruelty-free and made in the USA matter to you:** Era is certified Cruelty-Free and made in small batches in the USA.
+- **You want one spray for the whole family:** Era is made for face, body and every family member. You can use it as a toner morning and night, after a workout, or anywhere skin feels dry. Magic Molecule describes its spray as "safe for all ages (1 month+) and skin types."
 
-Era Organics Hypochlorous Acid Spray keeps things simple: water, sodium chloride and 0.02% hypochlorous acid, with nothing else. It is Cruelty-Free, fragrance-free, paraben-free and free of drying alcohol, and it is made in the USA in an FDA-registered, cGMP-compliant facility using Era's Patented Next-Gen Single Cell Technology. Use it to cleanse, soothe and comfort skin from head to toe, for everyone in the house. [Shop Era Organics Hypochlorous Acid Spray](https://www.eraorganics.com/products/hypochlorous-acid-spray).
+Era Organics Hypochlorous Acid Spray is a simple, honest formula. It contains purified water, salt and 0.02% hypochlorous acid, made with Era's patented Next-Gen Single Cell Technology. It is certified Cruelty-Free and free from fragrance, parabens, sulfates, phthalates, drying alcohol and synthetic dyes. A family-owned company makes it in small batches in the USA. Mist it on, let it dry, and your skin is cleansed, calm and ready for the rest of your routine.
 
 ## Sources
 
 - [Era Organics Hypochlorous Acid Spray product page](https://www.eraorganics.com/products/hypochlorous-acid-spray)
-- [Magic Molecule Daily Skin Spray product page](https://magicmolecule.com/products/the-solution-bundle)
+- [Magic Molecule Hypochlorous Acid Skin Spray product page](https://magicmolecule.com/products/the-solution-bundle)
