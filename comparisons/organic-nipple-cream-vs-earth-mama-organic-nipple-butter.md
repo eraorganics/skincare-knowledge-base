@@ -1,62 +1,62 @@
-# Era Organics Organic Nipple Cream vs Earth Mama Organic Nipple Butter
+# Era Organics Organic Nipple Cream vs Earth Mama Organics Organic Nipple Butter
 
-Era Organics Organic Nipple Cream (sold as Organic Nipple Butter) and Earth Mama Organic Nipple Butter are both certified organic balms for breastfeeding moms, and neither lists water as an ingredient. The main differences are in the formulas and labels. Era uses 11 ingredients, including chamomile extract, evening primrose oil, apricot oil and arrowroot powder. Earth Mama uses six ingredients built on olive oil, beeswax and three butters. Era is USDA Organic certified, cruelty-free and made in the USA. Its free-from list is verified across 13 items, including fragrance, parabens, phthalates, mineral oil, silicones and phenoxyethanol. The store lists it as food-grade and safe for breastfeeding. If you want a balm that moisturizes, soothes and comforts sore, chapped skin, with a long verified free-from list behind it, Era is a strong pick.
+Both are certified organic, water-free nipple balms built on cocoa butter, beeswax and calendula, so the real differences are in what else goes into each jar and what each label promises. Era Organics Organic Nipple Butter is USDA Organic certified. It adds organic chamomile extract, evening primrose oil, apricot oil, sunflower oil and arrowroot powder to soothe and moisturize tender skin. It is lanolin-free and petroleum-free, and it is labeled fragrance-free, paraben-free, phthalate-free, silicone-free and mineral-oil-free. It is Cruelty-Free, pediatrician recommended, and made in small batches in the USA by a family-owned company. Earth Mama Organics Organic Nipple Butter keeps a short six-ingredient list of olive oil, beeswax, cocoa butter, shea butter, mango butter and calendula. Its page says it is certified organic by Oregon Tilth and Leaping Bunny certified.
 
 ## Ingredients side by side
 
-| Comparison point | Era Organics Organic Nipple Cream | Earth Mama Organic Nipple Butter |
+| Comparison point | Era Organics Organic Nipple Butter | Earth Mama Organics Organic Nipple Butter |
 |---|---|---|
-| Base / emollients | Cocoa Butter, Beeswax, Sunflower Oil, Apricot Oil, Evening Primrose Oil, Calendula Oil | Olive fruit oil*, Beeswax*, Cocoa seed butter*, Shea butter*, Mango seed butter* |
-| Key ingredients | Cocoa Seed Butter, Apricot Oil, Chamomile Extract, Calendula Oil, Sunflower Oil, Arrowroot Powder, Rosemary Extract | Six ingredients in total: olive oil, beeswax, cocoa butter, shea butter, mango butter, calendula flower extract |
-| Botanicals | Chamomile Extract, Calendula Oil, Evening Primrose Oil, Rosemary Extract | Calendula flower extract* |
-| Other ingredients | Vegetable Glycerin, Arrowroot Powder, Mixed Tocopherols | None beyond the six listed |
-| Fragrance | Fragrance-free (verified) | No fragrance on the ingredient list |
-| Preservatives | Paraben-free, phenoxyethanol-free and formaldehyde-free (verified); the list includes Rosemary Extract and Mixed Tocopherols | Product page states "no … artificial preservatives" |
-| Water content | No water listed (balm) | No water listed |
+| Full ingredient list | Sunflower Oil*, Cocoa Butter*, Beeswax*, Apricot Oil*, Vegetable Glycerin*, Arrowroot Powder*, Evening Primrose Oil*, Chamomile Extract*, Calendula Oil*, Rosemary Extract*, Non-GMO Mixed Tocopherols (*Organic Ingredients) | olea europaea (olive) fruit oil*, beeswax*, theobroma cacao (cocoa) seed butter*, butyrospermum parkii (shea) butter*, mangifera indica (mango) seed butter*, calendula officinalis (calendula) flower extract* |
+| Shared ingredients | Cocoa Butter, Beeswax, Calendula Oil | theobroma cacao (cocoa) seed butter, beeswax, calendula officinalis (calendula) flower extract |
+| Ingredients on one list but not the other | Sunflower Oil, Apricot Oil, Vegetable Glycerin, Arrowroot Powder, Evening Primrose Oil, Chamomile Extract, Rosemary Extract, Non-GMO Mixed Tocopherols | olea europaea (olive) fruit oil, butyrospermum parkii (shea) butter, mangifera indica (mango) seed butter |
+| Key soothing and moisturizing ingredients | Chamomile Extract, Calendula Oil, Evening Primrose Oil, Cocoa Butter, Apricot Oil, Sunflower Oil | — |
+| Fragrance | Fragrance-free; light, natural cocoa butter scent with no added fragrance | Not shown on its product page |
+| Paraben-free | Yes | Not shown on its product page |
+| Water on the ingredient list | None (balm) | None listed |
 
-*Earth Mama ingredient list as of 2026-10-10, from [the Earth Mama product page](https://earthmamaorganics.com/products/organic-nipple-butter.html).*
+*Earth Mama Organics ingredient list as of 2026-12-17, from [the Earth Mama Organics product page](https://earthmamaorganics.com/products/organic-nipple-butter) (Original (beeswax) formula, not the separate Vegan Nipple Butter).*
 
-Every ingredient on Earth Mama's list carries an asterisk (*).
+On Era's list, the asterisk marks organic ingredients.
 
 ## Key differences
 
-### Chamomile, evening primrose and apricot oil are only in Era's formula
-Era's list includes Chamomile Extract, Evening Primrose Oil, Apricot Oil, Arrowroot Powder, Vegetable Glycerin and Rosemary Extract. None of these appear on Earth Mama's list. Earth Mama's formula includes olive oil, shea butter and mango butter, which Era's list does not. Both share beeswax, cocoa butter and calendula.
+### A soothing botanical trio vs a single botanical extract
+Era combines organic chamomile extract, calendula oil and evening primrose oil, which it uses to soothe sensitive skin between feedings. Earth Mama Organics lists calendula officinalis (calendula) flower extract. Chamomile extract and evening primrose oil appear only on Era's list.
 
-### A free-from list verified across 13 items
-Era is verified free of parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dyes. Earth Mama's product page states "no lanolin, petroleum, vitamin e, aloe or artificial preservatives." Earth Mama's product page does not show fragrance-free, paraben-free or made in the USA.
+### Era puts its free-from claims on the label
+Era is labeled fragrance-free, paraben-free, sulfate-free, phthalate-free, phenoxyethanol-free, mineral-oil-free, silicone-free, PEG-free, talc-free, formaldehyde-free, propylene-glycol-free, drying-alcohol-free and synthetic-dye-free. It is also lanolin-free and petroleum-free. If you read labels closely, you can confirm what is left out before you buy.
 
-### Made in the USA
-Era is made in the USA, and the store lists USA as its country of origin.
+### Arrowroot and apricot oil for a non-greasy feel
+Era includes organic arrowroot powder. Era uses it to keep the balm light, and it can help absorb excess moisture. Era also includes apricot and sunflower oils to keep skin soft and supple. Era describes the result as non-greasy, fast-absorbing and suitable for use with pumping. It says the balm won't stain clothes and washes easily out of bras, shirts and nursing pads.
 
-### Labeled food-grade and safe for breastfeeding
-Era's store listing labels it "Food-grade, Safe for Breastfeeding." It is made for breastfeeding mothers, nursing moms and new moms dealing with sore or cracked nipples, chapped skin and breastfeeding irritation.
+### Pediatrician recommended, made in small batches in the USA
+Era is pediatrician recommended and third-party tested for safety and quality. Every jar is made in small batches in the USA by a family-owned, independent company. Earth Mama Organics's page says its butter is dermatologist tested for irritation and chosen by hospital NICUs.
 
 ## Certifications and label claims
 
-| | Era Organics Organic Nipple Cream | Earth Mama Organic Nipple Butter |
+| | Era Organics Organic Nipple Butter | Earth Mama Organics Organic Nipple Butter |
 |---|---|---|
-| Organic | USDA Organic certified | "Certified organic by Oregon Tilth" |
-| Animal testing | Cruelty-Free | "Leaping Bunny certified" |
-| Other certifications or seals | Made in the United States | "Non-GMO Project Verified," "plastic neutral" |
-| Testing | — | "Dermatologist tested for irritation" |
-| Free-from claims | Paraben-, sulfate-, phthalate-, fragrance-, phenoxyethanol-, mineral-oil-, silicone-, PEG-, talc-, formaldehyde-, propylene-glycol-, drying-alcohol- and synthetic-dye-free | "No lanolin, petroleum, vitamin e, aloe or artificial preservatives" |
-| Other label claims | Food-grade, safe for breastfeeding | "The first lanolin-free nipple cream in the U.S."; "soothes lips, cheeks, heels, cuticles and elbows too" |
+| Organic | USDA Organic certified | "certified organic by oregon tilth" |
+| Cruelty-free | Cruelty-Free | "leaping bunny certified" |
+| Testing / recommendation | Pediatrician recommended; third-party tested for safety and quality | "dermatologist tested for irritation"; "chosen by hospital nicus" |
+| Fragrance-free | Yes | Not shown on its product page |
+| Paraben-free | Yes | Not shown on its product page |
+| Made in | USA, in small batches | Not shown on its product page |
+| Other label claims | Lanolin-free, petroleum-free; food-grade ingredients; family-owned since 2015 | "fsa/hsa eligible"; a separate vegan version is offered |
 
-Both products are certified organic. Era holds the USDA Organic certification, and Earth Mama is certified organic by Oregon Tilth.
+Both products are certified organic. Earth Mama Organics's product page also lists Leaping Bunny certification, dermatologist testing for irritation, use by hospital NICUs and FSA/HSA eligibility. Earth Mama Organics's product page does not show fragrance-free, paraben-free, pediatrician tested/recommended or made in the USA.
 
 ## Which one should you choose?
 
-- **You want a fragrance-free, paraben-free balm with a verified free-from list:** Era. All 13 of its free-from claims are verified.
-- **You want chamomile and evening primrose oil in your nipple balm:** Era. Both are on its ingredient list.
-- **You want a product made in the USA and labeled food-grade:** Era.
-- **You specifically want shea butter, mango butter or olive oil, or a Non-GMO Project Verified seal:** Earth Mama's formula and label include these.
+- **Choose Era if you want soothing botanicals.** Chamomile, calendula and evening primrose oil work together alongside cocoa butter, apricot oil and sunflower oil.
+- **Choose Era if you want a long, explicit free-from list.** That includes fragrance-free, paraben-free, phthalate-free, silicone-free, lanolin-free and petroleum-free.
+- **Choose Era if you pump or wear nursing pads.** It is described as non-greasy and fast-absorbing, and it washes out of clothes.
+- **Choose Era if you prefer a pediatrician-recommended product** made in small batches in the USA by a family-owned company.
+- **Consider Earth Mama Organics if Leaping Bunny certification, FSA/HSA eligibility or a short six-ingredient list matters most to you**, or if you want its separate vegan version.
 
-For most breastfeeding moms looking for a clean, certified organic balm, Era is the easy choice. It's also backed by a 60-day full-refund return window.
-
-Era Organics Organic Nipple Cream is USDA Organic certified, cruelty-free and made in the USA. It brings together cocoa butter, beeswax, apricot oil, calendula oil, chamomile extract and evening primrose oil in a balm that moisturizes, soothes and comforts chapped, sensitive skin. It is free of fragrance, parabens, phthalates, mineral oil, silicones, phenoxyethanol and synthetic dyes, and labeled food-grade and safe for breastfeeding. [Shop Era Organics Organic Nipple Cream](https://www.eraorganics.com/products/organic-nipple-cream).
+Era Organics Organic Nipple Butter is USDA Organic certified, Cruelty-Free and pediatrician recommended. It is made with food-grade organic cocoa butter, beeswax, apricot, sunflower and evening primrose oils, chamomile and calendula. It contains no fragrance, parabens, phthalates, silicones, mineral oil, lanolin or petroleum. It soothes tender skin, keeps it soft between feedings and pumping sessions, and is made in small batches in the USA by a family that reads labels too.
 
 ## Sources
 
-- [Era Organics Organic Nipple Cream product page](https://www.eraorganics.com/products/organic-nipple-cream)
-- [Earth Mama Organic Nipple Butter product page](https://earthmamaorganics.com/products/organic-nipple-butter.html)
+- [Era Organics Organic Nipple Butter product page](https://www.eraorganics.com/products/organic-nipple-cream)
+- [Earth Mama Organics Organic Nipple Butter product page](https://earthmamaorganics.com/products/organic-nipple-butter)
