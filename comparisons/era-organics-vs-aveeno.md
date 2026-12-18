@@ -1,68 +1,70 @@
 # Era Organics Baby Eczema Superbalm vs Aveeno Baby Eczema Therapy Moisturizing Cream
 
-Era Organics Baby Eczema Superbalm and Aveeno Baby Eczema Therapy Moisturizing Cream are built very differently. Era Organics Superbalm is a water-free balm. It's made from cocoa butter, coconut oil, avocado oil, sunflower oil, beeswax and gluten-free oats, plus chickweed, chamomile, calendula oil, rosehip seed oil and arnica oil. It is free of parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, petrolatum, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dyes. Aveeno Baby Eczema Therapy Moisturizing Cream comes from Kenvue Brands LLC. Its ingredient list includes Oatmeal, Water, Glycerin, Panthenol, Ceramide NP, Dimethicone and Petrolatum. Its product page calls it hypoallergenic and fragrance-free. If you want a certified organic, petrolatum-free, silicone-free balm, Era Organics Superbalm is the one to choose.
+Both of these products are built around oats, both carry the National Eczema Association Seal of Acceptance, and both come fragrance-free. Beyond that, the formulas are very different. Era Organics Baby Eczema Superbalm is a USDA Certified Organic, water-free balm. It is made from cocoa butter, coconut oil, avocado oil, gluten-free oats, chamomile, calendula, chickweed and rosehip seed oil, with organic beeswax to seal everything in. Superbalm is an OTC skin protectant that helps relieve itching and irritation due to eczema. It is also cruelty-free and is made in small batches in the USA by a family-owned, independent company. It is free from parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohols and synthetic dyes. Aveeno Baby Eczema Therapy Moisturizing Cream, from Kenvue Brands LLC, is a cream whose ingredient list includes Water, Glycerin, Panthenol, Ceramide Np, Dimethicone and Petrolatum, along with Oatmeal, Oat and Oat Kernel Oil. Superbalm is the better match for parents who want a certified organic, plant-butter balm with a short list of recognizable food-grade ingredients. Aveeno suits parents who specifically want a cream with Ceramide Np and Panthenol.
 
 ## Ingredients side by side
 
 | Comparison point | Era Organics Baby Eczema Superbalm | Aveeno Baby Eczema Therapy Moisturizing Cream |
 |---|---|---|
-| Full ingredient list | Cocoa Butter, Coconut Oil, Avocado Oil, Gluten Free Oats, Chickweed, Chamomile, Sunflower Oil, Castor Oil, Beeswax, Vegetable Glycerin, Arrowroot Powder, Calendula Oil, Rosehip Seed Oil, Arnica Oil, Mixed Tocopherols | Oatmeal, Water, Glycerin, Panthenol, Distearyldimonium Chloride, Isopropyl Palmitate, Cetyl Alcohol, Dimethicone, Oat Kernel Oil, Steareth-20, Benzalkonium Chloride, Ceramide NP, Sodium Chloride, Oat, Petrolatum |
-| Base and emollients | Cocoa Butter, Coconut Oil, Avocado Oil, Sunflower Oil, Castor Oil, Beeswax | Glycerin, Isopropyl Palmitate, Cetyl Alcohol, Dimethicone, Oat Kernel Oil, Petrolatum (as named on its list) |
-| Oat ingredients | Gluten Free Oats | Oatmeal, Oat Kernel Oil, Oat |
-| Key ingredients | Chamomile, Sunflower Oil, Calendula Oil, Beeswax, Coconut Oil, Avocado Oil, Gluten Free Oats, Cocoa Butter | Oatmeal, Panthenol, Ceramide NP, Oat Kernel Oil |
-| Botanicals | Chickweed, Chamomile, Calendula Oil, Rosehip Seed Oil, Arnica Oil | Chickweed, chamomile, calendula, rosehip seed oil and arnica are not in its ingredient list |
-| Fragrance | Fragrance-free | Fragrance-Free version compared; its product page shows "fragrance-free" |
-| Petrolatum and dimethicone | Free of petrolatum; silicone-free | Petrolatum and Dimethicone are on its ingredient list |
-| Preservatives or none | Paraben-free, phenoxyethanol-free, formaldehyde-free | Phenoxyethanol is not in its ingredient list; paraben-free is not shown on its product page |
-| Water content | No water in its ingredient list (balm) | Water is the second ingredient listed |
+| Format | Balm | Cream |
+| Base and emollients | Cocoa Butter, Coconut Oil, Avocado Oil, Organic Castor Oil, Organic Beeswax, Organic Cocoa Butter, Organic Vegetable Glycerin, Organic Coconut Oil, Organic Avocado Oil | Water, Glycerin, Isopropyl Palmitate, Cetyl Alcohol, Dimethicone, Steareth-20, Distearyldimonium Chloride, Petrolatum |
+| Key ingredients highlighted | Chamomile Extract, Sunflower Oil, Calendula Oil, Beeswax, Coconut Oil, Avocado Oil, Gluten Free Oats, Cocoa Seed Butter | Aveeno® Triple Oat® Complex with oat extract (their page's wording) |
+| Oat ingredients | Gluten Free Oats, Organic Gluten Free Oats | Oatmeal, Oat, Oat Kernel Oil |
+| Botanicals | Organic Chickweed & Chamomile infusion in Organic Sunflower Oil, Organic Calendula Oil, Organic Rosehip Seed Oil, Organic Arnica Oil | Oat Kernel Oil |
+| Other listed ingredients | Organic Arrowroot Powder, Non-GMO Mixed Tocopherols | Panthenol, Ceramide Np, Benzalkonium Chloride, Sodium Chloride |
+| Fragrance | Fragrance-free | Fragrance Free version compared |
+| Water content | No water in the ingredient list | Water is listed |
 
-*Aveeno ingredient list as of 2026-10-11, from [DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a028465-1dff-4ae7-abf6-7521c2784dd1).*
+*Aveeno ingredient list as of 2026-12-18 (Fragrance Free version).*
 
 ## Key differences
 
-### USDA Organic certified
-Era Organics Superbalm is USDA Organic certified, and its store listing describes the ingredients as food-grade and non-GMO. Aveeno's product page does not show USDA Organic or certified organic.
+### USDA Certified Organic
+Superbalm is certified organic under the USDA National Organic Program, and its ingredient list includes organic beeswax, organic cocoa butter, organic calendula oil, organic rosehip seed oil and organic gluten-free oats. Aveeno's product page does not show USDA Organic, certified organic or Ecocert / COSMOS.
 
-### A water-free balm vs a cream with water
-Era's ingredient list has no water. It is a balm of butters, oils, beeswax and oats. Aveeno lists Water second in its ingredients.
+### A water-free balm vs a cream that lists Water
+Superbalm's ingredient list contains no water. Aveeno's ingredient list includes Water. A water-free balm can deliver a concentrated layer of butters and oils, and Superbalm's organic beeswax forms a gentle barrier that helps lock in moisture and protect against chafing.
 
-### Botanicals Aveeno's list doesn't include
-Era Organics Superbalm combines chickweed, chamomile, calendula oil, rosehip seed oil and arnica oil with its oats. None of these are on Aveeno's ingredient list. Aveeno's oat ingredients are Oatmeal, Oat Kernel Oil and Oat, alongside Panthenol and Ceramide NP.
+### Beeswax and plant butters instead of Petrolatum and Dimethicone
+Superbalm uses organic beeswax and organic cocoa butter for its barrier, and it is mineral-oil-free and silicone-free. Aveeno's ingredient list includes Petrolatum and Dimethicone. Petrolatum may sit on the skin's surface, which is why parents who prefer a petroleum-free routine might choose a beeswax-based balm.
 
-### Free of petrolatum and silicones
-Era is free of petrolatum and mineral oil, and it is silicone-free and PEG-free. Aveeno's ingredient list includes Petrolatum and Dimethicone. Some parents choose a petrolatum-free product because they want a formula made from plant oils and butters.
+### A botanical blend Aveeno does not contain
+Superbalm combines oats with chamomile, chickweed, calendula, rosehip seed oil and arnica oil. Aveeno's ingredient list does not contain chamomile, chickweed, calendula, rosehip seed oil or arnica oil. In fairness, Aveeno's list includes Ceramide Np and Panthenol, and Superbalm's does not.
 
-### National Eczema Association Seal of Acceptance
-Era Organics Superbalm holds the National Eczema Association Seal of Acceptance. Aveeno's product page does not show National Eczema Association.
+### Cruelty-free and made in the USA
+Superbalm is cruelty-free and is made in small batches in the USA, in an FDA-registered, cGMP-compliant, third-party GMP-certified, certified organic facility. Aveeno's product page does not show cruelty-free, Leaping Bunny or made in the USA.
 
 ## Certifications and label claims
 
 | | Era Organics Baby Eczema Superbalm | Aveeno Baby Eczema Therapy Moisturizing Cream |
 |---|---|---|
-| Organic | USDA Organic certified | USDA Organic and certified organic not shown on its product page |
-| National Eczema Association | Seal of Acceptance | Not shown on its product page |
+| National Eczema Association | Seal of Acceptance | Shows the National Eczema Association Seal of Acceptance™ |
+| OTC label claim | An OTC skin protectant that helps relieve itching and irritation due to eczema | "Relief from irritated, itchy skin due to eczema" |
+| Organic | USDA Certified Organic | Not shown on its product page |
 | Cruelty-free | Cruelty-Free | Not shown on its product page |
-| OTC status | — | — |
-| Hypoallergenic | — | Product page shows "hypoallergenic" |
-| Fragrance-free | Fragrance-free | Product page shows "fragrance-free" |
-| Doctor recommendation | Dermatologically Tested; Pediatrician Recommended | Product page shows "brand recommended by pediatricians and dermatologists" |
-| Where it's made | Made in the USA, in an FDA-registered, cGMP-compliant, third-party GMP-certified, certified organic facility | — |
+| Made in the USA | Made in the USA, in small batches | Not shown on its product page |
+| Fragrance | Fragrance-free | Fragrance-free |
+| Other claims | Pediatrician recommended; family-owned, independent company | "Hypoallergenic"; "brand recommended by pediatricians and dermatologists" |
+| Free-from | Paraben, sulfate, phthalate, fragrance, phenoxyethanol, mineral oil, silicone, PEG, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dye free | — |
 
-Aveeno's product page describes the cream as giving "long-lasting relief from irritated, itchy skin due to eczema." It says the cream is made with the Aveeno Triple Oat Complex, and it lists the hypoallergenic and fragrance-free claims shown above. Aveeno's product page does not show USDA Organic, certified organic, National Eczema Association or cruelty-free.
+## Recalls and lawsuits
+
+In July 2021, Johnson & Johnson recalled five aerosol sunscreens from its Aveeno and Neutrogena aerosol sunscreen line, including Aveeno Protect + Refresh, after testing found low levels of benzene in some samples ([CBS News, 2021](https://www.cbsnews.com/news/johnson-johnson-sunscreen-recall-carcinogen-benzene)).
 
 ## Which one should you choose?
 
-- **You want a certified organic product:** Era Organics Superbalm is USDA Organic certified.
-- **You want to avoid petrolatum, mineral oil and silicones:** Era is free of all three. Aveeno's ingredient list includes Petrolatum and Dimethicone.
-- **You want botanicals like chamomile, calendula and chickweed:** Era Organics Superbalm includes them. Aveeno's ingredient list does not.
-- **You want a product with the National Eczema Association Seal of Acceptance:** Era Organics Superbalm holds it.
-- **You want one jar for the whole family:** Era Organics Superbalm suits babies from birth, toddlers, children and adults with sensitive skin. It also helps soothe, moisturize and nourish skin with cradle cap.
-- **You specifically want Ceramide NP and Panthenol:** Aveeno's ingredient list includes both, along with the Aveeno Triple Oat Complex its product page describes.
+- **You want certified organic:** Superbalm is USDA Certified Organic and made with food-grade organic ingredients.
+- **You want to skip petroleum and silicones:** Superbalm uses organic beeswax and cocoa butter for its barrier and is mineral-oil-free and silicone-free.
+- **You want a short, readable label:** Every Superbalm ingredient is listed on the jar.
+- **You want itch relief from an NEA-accepted product:** Both carry the National Eczema Association Seal of Acceptance. Superbalm is an OTC skin protectant that helps relieve itching and irritation due to eczema.
+- **You want one jar for several uses:** Superbalm helps soothe, moisturize and nourish cradle cap, and families use it on grown-up dry skin too.
+- **You specifically want Ceramide Np or Panthenol:** Aveeno's ingredient list includes both.
 
-Era Organics Baby Eczema Superbalm is USDA Organic certified, holds the National Eczema Association Seal of Acceptance, and is cruelty-free and made in the USA. It is a water-free balm of cocoa butter, coconut oil, avocado oil, gluten-free oats, chickweed, chamomile, calendula oil and rosehip seed oil. It is free of parabens, fragrance, petrolatum, mineral oil, silicones, sulfates and synthetic dyes. It is dermatologically tested and pediatrician recommended, and it is made for delicate skin from day one.
+Era Organics Baby Eczema Superbalm is an OTC skin protectant that helps relieve itching and irritation due to eczema. It is USDA Certified Organic, accepted by the National Eczema Association, cruelty-free, and made in small batches in the USA by a family-owned company. Inside the jar you get organic beeswax, cocoa butter, coconut, avocado, sunflower, calendula and rosehip seed oils, chamomile, chickweed and gluten-free oats, with no parabens, fragrance, mineral oil, silicones, PEGs, phthalates, sulfates or synthetic dyes. For parents who read every label, it is an easy jar to trust.
 
 ## Sources
 
-- [Era Organics Baby Eczema Superbalm product page](https://www.eraorganics.com/products/natural-baby-balm)
-- [Aveeno Baby Eczema Therapy Moisturizing Cream product page](https://www.aveeno.com/products/baby-eczema-therapy-moisturizing-cream)
+- [Era Organics Baby Eczema Superbalm](https://www.eraorganics.com/products/natural-baby-balm)
+- [Aveeno Baby Eczema Therapy Moisturizing Cream](https://www.aveeno.com/products/baby-eczema-therapy-moisturizing-cream)
 - [Aveeno Baby Eczema Therapy Moisturizing Cream drug label on DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2a028465-1dff-4ae7-abf6-7521c2784dd1)
+- [CBS News: Johnson & Johnson sunscreen recall (2021)](https://www.cbsnews.com/news/johnson-johnson-sunscreen-recall-carcinogen-benzene)
