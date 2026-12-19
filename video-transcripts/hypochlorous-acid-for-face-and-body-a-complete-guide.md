@@ -58,6 +58,8 @@ This video is general information and not medical advice. Talk to your healthcar
 - [How to Use Hypochlorous Acid Spray in 10 Steps](/video-transcripts/how-to-use-hypochlorous-acid-spray-in-10-steps)
 - [From Acne to Rosacea: What Hypochlorous Acid Can Do](/video-transcripts/from-acne-to-rosacea-what-hypochlorous-acid-can-do)
 - [Hypochlorous Acid for Acne: Can It Help Without Flaking?](/video-transcripts/hypochlorous-acid-for-acne-can-it-help-without-flaking)
+- [Why Hypochlorous Acid Is Gentle Enough for Babies](/video-transcripts/why-hypochlorous-acid-is-gentle-enough-for-babies)
+- [What Happens When Hypochlorous Acid Meets a Fresh Cut](/video-transcripts/what-happens-when-hypochlorous-acid-meets-a-fresh-cut)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

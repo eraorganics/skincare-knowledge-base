@@ -134,6 +134,8 @@ That raises the risk of hemolysis. Medical guidelines recommend avoiding methyle
 - [Taking Methylene Blue? The Drug Mix to Avoid First](/video-transcripts/taking-methylene-blue-the-drug-mix-to-avoid-first)
 - [Methylene Blue Dosage Depends on Why You Take It](/video-transcripts/methylene-blue-dosage-depends-on-why-you-take-it)
 - [Blue Urine and Other Methylene Blue Side Effects](/video-transcripts/blue-urine-and-other-methylene-blue-side-effects)
+- [Methylene Blue in Your Body: The Mitochondria Story](/video-transcripts/methylene-blue-in-your-body-the-mitochondria-story)
+- [Should You Skip Methylene Blue? Check This First](/video-transcripts/should-you-skip-methylene-blue-check-this-first)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

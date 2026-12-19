@@ -34,7 +34,7 @@ com
 
 <!-- video-kit-text:start -->
 - [How to Help Prevent Vaginal Odor: 7 Steps](/video-transcripts/how-to-help-prevent-vaginal-odor-7-steps)
-- [What Are the 8 Types of Vaginal Odor?](/video-transcripts/what-are-the-8-types-of-vaginal-odor)
+- [8 Types of Vaginal Odor: What Each Smell Means](/video-transcripts/what-are-the-8-types-of-vaginal-odor)
 - [What Is a Normal Vaginal Odor?](/video-transcripts/what-is-a-normal-vaginal-odor)
 - [When to See a Doctor for Vaginal Odor](/video-transcripts/when-to-see-a-doctor-for-vaginal-odor)
 - [What Causes Vaginal Odor and How to Help Prevent It](/video-transcripts/what-causes-vaginal-odor-and-how-to-help-prevent-it)

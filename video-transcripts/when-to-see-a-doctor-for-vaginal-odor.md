@@ -29,7 +29,7 @@ Talk to your healthcare provider about any symptoms. To read the full vaginal od
 <!-- video-kit-text:start -->
 - [How to Help Prevent Vaginal Odor: 7 Steps](/video-transcripts/how-to-help-prevent-vaginal-odor-7-steps)
 - [What Are the 7 Causes of Vaginal Odor?](/video-transcripts/what-are-the-7-causes-of-vaginal-odor)
-- [What Are the 8 Types of Vaginal Odor?](/video-transcripts/what-are-the-8-types-of-vaginal-odor)
+- [8 Types of Vaginal Odor: What Each Smell Means](/video-transcripts/what-are-the-8-types-of-vaginal-odor)
 - [What Is a Normal Vaginal Odor?](/video-transcripts/what-is-a-normal-vaginal-odor)
 - [What Causes Vaginal Odor and How to Help Prevent It](/video-transcripts/what-causes-vaginal-odor-and-how-to-help-prevent-it)
 <!-- video-kit-text:end -->
@@ -46,7 +46,7 @@ This video and its transcript are for educational purposes only and are not medi
   "@context": "https://schema.org",
   "@type": "VideoObject",
   "name": "When to See a Doctor for Vaginal Odor",
-  "description": "See a doctor for vaginal odor when it is intense, persistent or comes with other symptoms such as itching, irritation, unusual discharge or pelvic pain. Vaginal odor is treated by addressing the underlying cause.",
+  "description": "When does vaginal odor mean it's time to see a doctor, and which signs should you never ignore? This video walks through the warning signs most women brush off, what treatment depends on, and the daily habits that help, with one sign most women don't expect.",
   "thumbnailUrl": "https://i.ytimg.com/vi/MqT_DCHfLDQ/hqdefault.jpg",
   "uploadDate": "2026-11-30T17:00:14Z",
   "duration": "PT2M18S",

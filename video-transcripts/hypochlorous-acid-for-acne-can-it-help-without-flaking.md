@@ -28,6 +28,8 @@ Our guide says yes. It may target breakout bacteria, may calm the redness of inf
 - [Hypochlorous Acid for Face and Body: A Complete Guide](/video-transcripts/hypochlorous-acid-for-face-and-body-a-complete-guide)
 - [How to Use Hypochlorous Acid Spray in 10 Steps](/video-transcripts/how-to-use-hypochlorous-acid-spray-in-10-steps)
 - [From Acne to Rosacea: What Hypochlorous Acid Can Do](/video-transcripts/from-acne-to-rosacea-what-hypochlorous-acid-can-do)
+- [Why Hypochlorous Acid Is Gentle Enough for Babies](/video-transcripts/why-hypochlorous-acid-is-gentle-enough-for-babies)
+- [What Happens When Hypochlorous Acid Meets a Fresh Cut](/video-transcripts/what-happens-when-hypochlorous-acid-meets-a-fresh-cut)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

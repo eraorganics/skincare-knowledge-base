@@ -38,6 +38,7 @@ This video is general information and not medical advice. Talk to your healthcar
 - [How to Use Hypochlorous Acid for Body Odor: 4 Steps](/video-transcripts/how-to-use-hypochlorous-acid-for-body-odor-4-steps)
 - [Swapping Deodorant for Hypochlorous Acid? What You Give Up](/video-transcripts/swapping-deodorant-for-hypochlorous-acid-what-you-give-up)
 - [Getting Less From Hypochlorous Acid? 5 Odor Mistakes](/video-transcripts/getting-less-from-hypochlorous-acid-5-odor-mistakes)
+- [Is Daily Hypochlorous Acid Safe? What Your Skin Type Changes](/video-transcripts/is-daily-hypochlorous-acid-safe-what-your-skin-type-changes)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

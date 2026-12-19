@@ -1,8 +1,8 @@
-# What Are the 8 Types of Vaginal Odor?
+# 8 Types of Vaginal Odor: What Each Smell Means
 
 This 2:33 Era Organics video answers one question from the Era Organics article [Vaginal Odor: Types, Causes, and Prevention](https://www.eraorganics.com/blogs/beauty-guide/vaginal-health-common-problem-odor). The full transcript is below.
 
-[![Era Organics video: What Are the 8 Types of Vaginal Odor?](https://i.ytimg.com/vi/TLJ38ltx0jQ/hqdefault.jpg)](https://www.youtube.com/watch?v=TLJ38ltx0jQ)
+[![Era Organics video: 8 Types of Vaginal Odor: What Each Smell Means](https://i.ytimg.com/vi/TLJ38ltx0jQ/hqdefault.jpg)](https://www.youtube.com/watch?v=TLJ38ltx0jQ)
 
 ## Transcript
 
@@ -51,8 +51,8 @@ This video and its transcript are for educational purposes only and are not medi
 {
   "@context": "https://schema.org",
   "@type": "VideoObject",
-  "name": "What Are the 8 Types of Vaginal Odor?",
-  "description": "There are 8 types of vaginal odor: musky or slightly sweet, sweaty, metallic, fishy, yeasty, sweet or fruity, ammonia-like and rotten. A musky or slightly sweet odor is a usual, healthy scent.",
+  "name": "8 Types of Vaginal Odor: What Each Smell Means",
+  "description": "There are 8 types of vaginal odor, and a few of them are easy to mistake for something harmless. Which ones are normal, and which one is the serious warning most women don't know about? Find out which smell is which.",
   "thumbnailUrl": "https://i.ytimg.com/vi/TLJ38ltx0jQ/hqdefault.jpg",
   "uploadDate": "2026-11-28T17:00:35Z",
   "duration": "PT2M33S",

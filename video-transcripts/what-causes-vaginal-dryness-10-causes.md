@@ -32,6 +32,12 @@ At Era Organics, we make Harmony Vulva Balm. It targets all 4 causes of dryness,
 It is gynecologist approved and comes with our Empty Bottle Promise. To read the full vaginal dryness guide, visit eraorganics.com
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [Vaginal Dryness Affects Nearly Half of Women Over 40](/video-transcripts/vaginal-dryness-affects-nearly-half-of-women-over-40)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.

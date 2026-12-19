@@ -106,6 +106,8 @@ Always ask your pediatrician before using hypochlorous acid on your baby. To rea
 - [Is Hypochlorous Acid Safe For Babies](/video-transcripts/is-hypochlorous-acid-safe-for-babies)
 - [Hypochlorous Acid For A Baby's Minor Cuts And Scrapes](/video-transcripts/hypochlorous-acid-for-a-baby-s-minor-cuts-and-scrapes)
 - [5 Benefits Of Hypochlorous Acid For Babies](/video-transcripts/5-benefits-of-hypochlorous-acid-for-babies)
+- [Baby Skincare Routine Using Hypochlorous Acid](/video-transcripts/baby-skincare-routine-using-hypochlorous-acid)
+- [Can Hypochlorous Acid Prevent Diaper Rash?](/video-transcripts/can-hypochlorous-acid-prevent-diaper-rash)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

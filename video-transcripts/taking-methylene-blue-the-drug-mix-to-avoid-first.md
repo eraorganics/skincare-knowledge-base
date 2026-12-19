@@ -32,6 +32,8 @@ So how do you take methylene blue safely? Get the dosage right, pick the proper 
 - [From Brain to Skin: 12 Ways Methylene Blue May Help](/video-transcripts/from-brain-to-skin-12-ways-methylene-blue-may-help)
 - [Methylene Blue Dosage Depends on Why You Take It](/video-transcripts/methylene-blue-dosage-depends-on-why-you-take-it)
 - [Blue Urine and Other Methylene Blue Side Effects](/video-transcripts/blue-urine-and-other-methylene-blue-side-effects)
+- [Methylene Blue in Your Body: The Mitochondria Story](/video-transcripts/methylene-blue-in-your-body-the-mitochondria-story)
+- [Should You Skip Methylene Blue? Check This First](/video-transcripts/should-you-skip-methylene-blue-check-this-first)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
