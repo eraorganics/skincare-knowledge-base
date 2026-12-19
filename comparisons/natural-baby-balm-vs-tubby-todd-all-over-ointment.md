@@ -1,62 +1,61 @@
-# Era Organics Baby Eczema Superbalm vs Tubby Todd All Over Ointment
+# Era Organics Baby Eczema Superbalm vs Tubby Todd All Over Ointment, 1% Colloidal Oatmeal
 
-Both products contain colloidal oatmeal, and both offer a fragrance-free option. After that, the formulas differ. Era Organics Baby Eczema Superbalm is a USDA Organic certified balm made with no water. It holds the National Eczema Association Seal of Acceptance. It is built on cocoa butter, coconut oil, avocado oil, sunflower oil and beeswax, with chickweed, chamomile, calendula oil and rosehip seed oil. It is verified free from parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohols and synthetic dyes. Tubby Todd All Over Ointment (Fragrance-Free) pairs 1% colloidal oatmeal with beeswax, caprylic/capric triglyceride, jojoba esters and a group of fruit, flower and leaf extracts, and water is on its ingredient list.
+Both products list 1% colloidal oatmeal and beeswax, and both carry the National Eczema Association's acceptance. The formulas are built differently, though. Era Organics Baby Eczema Superbalm is a USDA Organic certified balm with no water on its ingredient list. It is made from cocoa butter, coconut, avocado, castor, sunflower and rosehip seed oils, beeswax, and an infusion of organic chickweed and chamomile, with calendula and gluten-free oats. It is also an OTC skin protectant that helps relieve itching and irritation due to eczema. It is verified free from parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohols and synthetic dyes. It is Cruelty-Free and made in small batches in the USA by a family-owned, independent company. Tubby Todd All Over Ointment (Fragrance-Free) lists water, glycerin and a set of fruit, flower and leaf extracts alongside its colloidal oatmeal and beeswax. Choose Era if you want a certified organic, water-free balm with a short list of oils and butters. Choose Tubby Todd if you specifically want its formula.
 
 ## Ingredients side by side
 
 | Comparison point | Era Organics Baby Eczema Superbalm | Tubby Todd All Over Ointment (Fragrance-Free) |
 |---|---|---|
-| Base (oils, butters, waxes and other base ingredients) | Cocoa butter, coconut oil, avocado oil, sunflower oil, castor oil, beeswax, vegetable glycerin, arrowroot powder | Beeswax, caprylic/capric triglyceride, jojoba esters, cetyl alcohol, stearic acid, stearyl alcohol, glycerin, propanediol |
-| Key ingredients | Food-grade colloidal oats, chamomile, calendula oil, sunflower oil, beeswax, coconut oil, avocado oil, cocoa butter | Colloidal oatmeal 1% |
-| Botanicals | Chickweed, chamomile, calendula oil, rosehip seed oil, arnica oil, avocado oil | Camellia sinensis leaf extract, cucumis sativus (cucumber) fruit extract, lonicera caprifolium (honeysuckle) flower extract, lonicera japonica (honeysuckle) flower extract, mangifera indica (mango) fruit extract*, persea gratissima (avocado) fruit extract* |
-| Fragrance | Fragrance-free (verified) | Fragrance-free version compared; the product page also offers a lavender + rosemary scent |
-| Preservatives | None listed; verified free from parabens, phenoxyethanol and formaldehyde; contains mixed tocopherols | — |
-| Water content | No water in the ingredient list | Water is listed |
+| Key actives | Colloidal Oatmeal 1% (Drug Facts active ingredient); chamomile extract, calendula oil, sunflower oil, beeswax, coconut oil, avocado oil, gluten-free oats, cocoa seed butter | Colloidal oatmeal 1% |
+| Beeswax | Organic beeswax | Beeswax |
+| Butters and oils | Cocoa butter, organic cocoa butter, coconut oil, organic coconut oil, avocado oil, organic avocado oil, organic sunflower oil, organic castor oil, organic calendula oil, organic rosehip seed oil, organic arnica oil | Cocoa butter, coconut, sunflower, castor, calendula, rosehip seed and arnica oils are not on its ingredient list. Avocado appears as persea gratissima (avocado) fruit extract* |
+| Botanicals | Organic chickweed and chamomile infusion, organic calendula oil, organic rosehip seed oil, organic arnica oil, gluten-free oats | Chickweed, chamomile, calendula, rosehip and arnica are not on its ingredient list |
+| Other listed ingredients | Organic vegetable glycerin, organic arrowroot powder, non-GMO mixed tocopherols | Camellia sinensis leaf extract, caprylic/capric triglyceride, cetyl alcohol, cucumis sativus (cucumber) fruit extract, glycerin, jojoba esters, lonicera caprifolium (honeysuckle) flower extract, lonicera japonica (honeysuckle) flower extract, mangifera indica (mango) fruit extract*, propanediol, saccharomyces ferment filtrate, stearic acid, stearyl alcohol |
+| Fragrance | Fragrance-free | Fragrance-Free version |
+| Water content | No water on the ingredient list | Water is on the ingredient list |
 
-*Tubby Todd ingredient list as of 2026-10-10, from [the Tubby Todd product page](https://tubbytodd.com/products/all-over-ointment) (Fragrance-Free version).*
+*Tubby Todd ingredient list as of 2026-12-19, from [the Tubby Todd product page](https://tubbytodd.com/products/all-over-ointment) (Fragrance-Free version).*
 
-The asterisk (*) next to mango fruit extract and avocado fruit extract follows Tubby Todd's own key. Its product page defines the asterisk as "organic ingredient."
+Tubby Todd's product page defines the asterisk (*) on its ingredient list as "organic ingredient." On this list it marks mangifera indica (mango) fruit extract and persea gratissima (avocado) fruit extract.
 
 ## Key differences
 
-### Certified organic vs. two ingredients marked organic
-Era Organics Baby Eczema Superbalm is USDA Organic certified, and its store listing describes its ingredients as food-grade and non-GMO. Tubby Todd's page marks two ingredients as organic: mango fruit extract and avocado fruit extract. Tubby Todd's product page does not show USDA Organic. Tubby Todd's product page does not show certified organic. Tubby Todd's product page does not show Ecocert / COSMOS.
+### Certified organic, made in the USA, Cruelty-Free
+Superbalm is USDA Organic certified, Cruelty-Free, and made in small batches in the USA. Production takes place in an FDA-registered, cGMP-compliant, third-party GMP-certified, certified organic facility. Tubby Todd's product page marks two ingredients as organic. Tubby Todd's product page does not show USDA Organic, certified organic, cruelty-free or made in the USA.
 
-### A seal from the National Eczema Association
-Era holds the National Eczema Association Seal of Acceptance. Tubby Todd's product page does not show National Eczema Association.
+### Water-free balm vs a formula that lists water
+Water does not appear anywhere on Superbalm's ingredient list. It is a balm of butters, oils, beeswax and oats. Water appears on Tubby Todd's ingredient list. A balm without water may feel denser on the skin and may need warming between the fingers first, which is exactly how Era recommends applying Superbalm.
 
-### No water vs. water on the list
-Era's ingredient list has no water. It is a balm of butters, oils and beeswax. Water is on Tubby Todd's ingredient list. Products that contain water may need ingredients that keep the formula stable. A formula with no water can skip that step, and Era's list includes no conventional preservatives.
-
-### Different ingredients on each side
-Era contains chickweed, chamomile, calendula oil, rosehip seed oil, arnica oil, cocoa butter, coconut oil and castor oil. None of these appear on Tubby Todd's list. Tubby Todd's list has camellia sinensis leaf extract, cucumber fruit extract, two honeysuckle flower extracts, mango fruit extract, jojoba esters and caprylic/capric triglyceride. None of these appear on Era's list. Both contain colloidal oat, beeswax, glycerin and avocado in some form.
+### Oils, butters and herbal infusions you won't find on the other list
+Superbalm contains cocoa butter, coconut oil, castor oil, sunflower oil, rosehip seed oil, calendula oil, arnica oil, and a chickweed and chamomile infusion. None of these are on Tubby Todd's ingredient list. Tubby Todd's list has its own ingredients that Superbalm does not contain, including camellia sinensis leaf extract, cucumis sativus (cucumber) fruit extract, both honeysuckle flower extracts, jojoba esters and saccharomyces ferment filtrate.
 
 ### A verified free-from list
-Era is verified paraben-free, sulfate-free, phthalate-free, fragrance-free, phenoxyethanol-free, mineral-oil-free, silicone-free, PEG-free, talc-free, formaldehyde-free, propylene-glycol-free, drying-alcohol-free and synthetic-dye-free. Its store listing adds petrolatum and SLS to that list. Tubby Todd's product page does not show paraben-free, though no parabens appear in its ingredient list.
+Superbalm is verified free from parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohols and synthetic dyes. Era lists every ingredient on the jar.
 
 ## Certifications and label claims
 
-| | Era Organics Baby Eczema Superbalm | Tubby Todd All Over Ointment |
+| | Era Organics Baby Eczema Superbalm | Tubby Todd All Over Ointment (Fragrance-Free) |
 |---|---|---|
-| Organic | USDA Organic certified | Page marks mango and avocado fruit extracts as "organic ingredient"; product page does not show USDA Organic, certified organic or Ecocert / COSMOS |
-| Eczema association | National Eczema Association Seal of Acceptance | Product page does not show National Eczema Association |
-| Tested / recommended | Dermatologically tested; pediatrician recommended | "pediatrician and dermatologist tested"; "safe for sensitive skin" |
-| Cruelty-free | Cruelty-Free | Product page does not show cruelty-free or Leaping Bunny |
-| Made in | Made in the USA | Product page does not show made in the USA |
-| Fragrance | Fragrance-free | Fragrance-free option (lavender + rosemary also offered) |
-| Other label claims | Free from parabens, sulfates, phthalates, phenoxyethanol, mineral oil, petrolatum, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohols and synthetic dyes; BPA-free jar; suggested from age 0 | "botanical rich and steroid free"; product page does not show EWG Verified, vegan, hypoallergenic or paraben-free |
+| National Eczema Association | Seal of Acceptance | Page shows the "National Eczema Association accepted seal" |
+| OTC status | An OTC skin protectant that helps relieve itching and irritation due to eczema | — |
+| Organic | USDA Organic certified | Page marks organic ingredients with an asterisk; does not show USDA Organic or certified organic |
+| Cruelty-free | Cruelty-Free | Not shown on its product page |
+| Where it's made | Made in the USA, in small batches | Not shown on its product page |
+| Professional claims | Recommended by pediatricians | "Pediatrician and dermatologist tested" and "safe for sensitive skin" |
+| Steroid-free | — | Page says "botanical rich and steroid free" |
+| Fragrance | Fragrance-free | Fragrance-free version |
+| Colloidal oatmeal | Colloidal Oatmeal 1% on the Drug Facts panel | Page says it "contains 1% colloidal oatmeal to sooth[e]" |
 
 ## Which one should you choose?
 
-**Choose Era Organics Baby Eczema Superbalm if** you want:
-- a USDA Organic certified formula with the National Eczema Association Seal of Acceptance
-- a water-free balm of cocoa butter, plant oils and beeswax, with chickweed, chamomile and calendula
+- **You want certified organic.** Choose Era. Superbalm is USDA Organic certified.
+- **You want a water-free balm built on butters and oils.** Choose Era. Its base is cocoa butter, coconut, avocado and sunflower oils, sealed with organic beeswax.
+- **You're managing itchy, irritated, eczema-prone skin.** Era's Superbalm is an OTC skin protectant that helps relieve itching and irritation due to eczema, and it carries the National Eczema Association Seal of Acceptance. Tubby Todd's page also shows the National Eczema Association accepted seal and says the product is for "patches, redness, dryness, rash or other irritations."
+- **You're dealing with cradle cap or baby acne.** Superbalm helps soothe, moisturize and nourish. Era suggests starting with a small amount on the scalp for cradle cap.
+- **You care about who makes it and how.** Era is a family-owned, independent company. It makes every product in small batches in the USA.
+- **You prefer Tubby Todd's specific formula.** If you want its honeysuckle, cucumber and camellia sinensis extracts, or its "pediatrician and dermatologist tested" claim, Tubby Todd's Fragrance-Free version is the one that has them.
 
-Era also comes in a BPA-free jar, is cruelty-free and is made in the USA.
-
-**Tubby Todd All Over Ointment may suit you if** you want the specific extracts on its list, such as honeysuckle, cucumber, camellia sinensis and mango. It also offers a lavender + rosemary scent option. Its page says it is "pediatrician and dermatologist tested," "steroid free," and that it "contains 1% colloidal oatmeal."
-
-[Era Organics Baby Eczema Superbalm](https://www.eraorganics.com/products/natural-baby-balm) is USDA Organic certified, holds the National Eczema Association Seal of Acceptance and is made without water.
+Era Organics Baby Eczema Superbalm is USDA Organic certified, Cruelty-Free and accepted by the National Eczema Association. It is an OTC skin protectant that helps relieve itching and irritation due to eczema. Its formula combines organic beeswax, cocoa butter, calendula, chamomile, chickweed, rosehip seed oil and gluten-free oats. It is made without parabens, phthalates, fragrance, mineral oil, silicones or synthetic dyes, and it is made in small batches in the USA by a family-owned company. For a balm whose every ingredient is listed on the jar, Superbalm is the one to reach for.
 
 ## Sources
 
