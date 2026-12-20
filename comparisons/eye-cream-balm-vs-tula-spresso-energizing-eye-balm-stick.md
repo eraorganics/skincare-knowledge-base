@@ -1,58 +1,61 @@
 # Era Organics Eye Cream Balm vs TULA 'Spresso Energizing Eye Balm
 
-These two eye products are built very differently. Era Organics Eye Cream Balm is a USDA Organic certified balm. There is no water on its ingredient list. It's made from Sunflower Oil, Castor Oil, White Beeswax, Shea Butter, Coconut Oil, Jojoba Oil, Honey, Pumpkin Seed Oil, Calendula Oil, Argan Oil and Pumpkin Papaya Phospholipid. It is fragrance-free, paraben-free, phenoxyethanol-free, silicone-free, mineral-oil-free and synthetic-dye-free. It is also Cruelty-Free and made in the USA. The first ingredient on TULA 'Spresso Energizing Eye Balm (Cappuccino version) is aqua/water/eau, followed by propanediol, aloe barbadensis leaf juice and sodium stearate. Its list also includes caffeine, hyaluronic acid, lactococcus ferment lysate, mica and iron oxides. Era suits people who want certified organic ingredients in a rich balm that melts into skin. It's made for overnight use, mature skin and a dry under-eye area. TULA suits shoppers who specifically want caffeine and hyaluronic acid in their eye product.
+These two eye balms are built very differently. Era Organics Eye Cream Balm (official name: Organic Eye Cream) is a USDA Organic certified, water-free night balm. It blends organic sunflower, castor, jojoba and argan oils with shea butter, white beeswax, calendula oil and raw honey (UMF-rated manuka honey from New Zealand). It is fragrance-free, paraben-free, phenoxyethanol-free and silicone-free, is made in small batches in the USA and comes from a family-owned, independent company. TULA 'Spresso Energizing Eye Balm comes from Tula Life, Inc. (owned by The Procter & Gamble Company). Its ingredient list starts with aqua/water/eau and includes caffeine, hyaluronic acid and lactococcus ferment lysate. Choose Era if you want a certified organic balm, and choose TULA if caffeine and hyaluronic acid are the ingredients you are looking for.
 
 ## Ingredients side by side
 
-| Comparison point | Era Organics Eye Cream Balm | TULA 'Spresso Energizing Eye Balm (Cappuccino) |
+| Comparison point | Era Organics Eye Cream Balm | TULA 'Spresso Energizing Eye Balm |
 |---|---|---|
-| First ingredients listed | Sunflower Oil, Castor Oil, White Beeswax, Shea Butter, Coconut Oil | aqua/water/eau, propanediol, aloe barbadensis leaf juice, sodium stearate, xylitol |
-| Key ingredients | Pumpkin Papaya Phospholipid, Pumpkin Seed Oil, Jojoba Oil, Honey, Calendula Oil, Argan Oil | caffeine, hyaluronic acid, lactococcus ferment lysate, glycerin, sodium pca |
-| Other named ingredients | Vegetable Glycerin, Arrowroot Powder, Rosemary Extract, Mixed Tocopherols | rosa canina (hip rose) fruit oil, rosa centifolia (cabbage rose) flower water, citrullus lanatus (watermelon) fruit extract, vaccinium corymbosum (blueberry) fruit extract, curcuma longa (turmeric) root extract, beta vulgaris (beet) root extract, tocopherol |
-| Fragrance | Fragrance-free | TULA's product page says: "'spresso energizing eye balm is fragrance free" |
-| Phenoxyethanol and parabens | Phenoxyethanol-free and paraben-free | phenoxyethanol is on the ingredient list; paraben-free is not shown on TULA's product page |
-| Mica, titanium dioxide, iron oxides | Not on the ingredient list; synthetic-dye-free | mica, titanium dioxide (ci 77891), iron oxides (ci 77499), iron oxides (ci77492), iron oxides (ci 77491) |
-| Water content | Water is not on the ingredient list | aqua/water/eau is listed first |
+| Base / first-listed ingredients | Organic sunflower oil, organic castor oil, organic white beeswax, organic shea butter, organic coconut oil | Aqua/water/eau, propanediol, aloe barbadensis leaf juice, sodium stearate, xylitol |
+| Key ingredients | Papaya (organic pumpkin papaya phospholipid), organic pumpkin seed oil, organic calendula oil, organic jojoba oil, organic argan oil, organic raw honey (UMF-rated manuka honey from New Zealand) | Caffeine, hyaluronic acid, lactococcus ferment lysate, glycerin |
+| Extracts and oils on the list | Organic calendula oil, organic argan oil, organic pumpkin seed oil, organic jojoba oil, organic rosemary extract, organic arrowroot powder | Rosa canina (hip rose) fruit oil, rosa centifolia (cabbage rose) flower water, citrullus lanatus (watermelon) fruit extract, pyrus malus (apple) fruit extract, vaccinium corymbosum (blueberry) fruit extract, beta vulgaris (beet) root extract, curcuma longa (turmeric) root extract, lens esculenta (lentil) fruit extract, polymnia sonchifolia (yacon) root juice, pterocarpus marsupium (indian kino tree) bark/wood extract |
+| Fragrance | Fragrance-free | TULA's page: "no, 'spresso energizing eye balm is fragrance free" |
+| Phenoxyethanol and parabens | Phenoxyethanol-free and paraben-free; the formula ends with organic rosemary extract and non-GMO mixed tocopherols | Phenoxyethanol is on the list; no parabens appear on the list |
+| Water content | No water | Aqua/water/eau is the first ingredient listed |
 
-*TULA ingredient list as of 2026-10-11, from [the TULA product page](https://tula.com/products/spresso-energizing-eye-balm-pink) (Cappuccino version).*
+*TULA ingredient list as of 2026-12-20, from [the TULA product page](https://tula.com/products/spresso-energizing-eye-balm-cappuccino).*
 
 ## Key differences
 
-### Certified organic vs. not shown as organic
-Era Organics Eye Cream Balm is USDA Organic certified. TULA's product page does not show USDA Organic or certified organic.
+### USDA Organic certified
+Era Organics Eye Cream Balm is USDA Organic certified under the USDA National Organic Program, and every oil, butter and botanical on its list is organic. TULA's product page does not show USDA Organic, certified organic or Ecocert / COSMOS.
 
-### A water-free balm vs. a formula that lists water first
-Era's ingredient list has no water. It's built on oils, butters and beeswax and comes out as a rich balm that melts into skin. TULA's ingredient list starts with aqua/water/eau. A concentrated balm of oils and butters can leave a cushiony, moisturizing layer on the delicate under-eye area. That's why Era is a natural fit for overnight use and dry under-eyes.
+### A water-free balm vs a list that starts with water
+Era's balm contains no water. Rich oils and butters with beeswax may help hold moisture in overnight. On TULA's list, aqua/water/eau comes first, followed by propanediol and aloe barbadensis leaf juice.
 
-### Nourishing oils, butters and honey
-Era's formula includes Shea Butter, Jojoba Oil, Honey, Pumpkin Seed Oil, Calendula Oil, Argan Oil and White Beeswax. None of these are on TULA's ingredient list. These ingredients can help moisturize, comfort and protect the skin barrier, keeping the under-eye area looking soft and supple.
+### Ingredients Era has that TULA's list does not
+Era's formula includes shea butter, beeswax, jojoba oil, argan oil, castor oil, calendula oil, pumpkin seed oil and UMF-rated manuka honey from New Zealand. None of these appear on TULA's list. Era describes its raw honey and calendula oil as soothing delicate skin ([Era Organics](https://www.eraorganics.com/products/eye-cream-balm)).
 
-### Phenoxyethanol-free, paraben-free, fragrance-free
-Era is phenoxyethanol-free, paraben-free, fragrance-free, silicone-free, PEG-free, sulfate-free, phthalate-free and propylene-glycol-free. TULA's ingredient list includes phenoxyethanol, and TULA's product page says the balm is fragrance free. If you read labels for phenoxyethanol, that's a clear way to tell the two apart.
+### A shorter list with nothing extra
+Era's list has 15 ingredients and is free from parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dyes. TULA's list includes phenoxyethanol, mica, titanium dioxide (ci 77891) and iron oxides. None of these are in Era's formula.
+
+### Small-batch and made in the USA
+Era Organics is a family-owned, independent company. It makes every product in small batches in the USA, in an FDA-registered, cGMP-compliant, third-party GMP-certified, certified organic facility. TULA 'Spresso comes from Tula Life, Inc. (owned by The Procter & Gamble Company), and TULA's product page does not show made in the USA.
 
 ## Certifications and label claims
 
-| Certification or claim | Era Organics Eye Cream Balm | TULA 'Spresso Energizing Eye Balm |
+| | Era Organics Eye Cream Balm | TULA 'Spresso Energizing Eye Balm |
 |---|---|---|
-| USDA Organic | Yes, USDA Organic certified | Not shown on TULA's product page |
-| Certified organic | Yes, made in a certified organic facility | Not shown on TULA's product page |
-| Cruelty-free | Yes, Cruelty-Free | TULA's product page says "cruelty free" |
-| Fragrance-free | Yes | TULA's product page says "fragrance free" |
-| Paraben-free | Yes | Not shown on TULA's product page |
-| Made in the USA | Yes | Not shown on TULA's product page |
-| Manufacturing | — | — |
-| Other label claims | Phenoxyethanol-free, silicone-free, mineral-oil-free, PEG-free, talc-free, formaldehyde-free, drying-alcohol-free, synthetic-dye-free | TULA's product page says "dermatologist tested," "will not clog pores" and "recyclable carton" |
+| Organic | USDA Organic certified | Not shown on its product page |
+| Cruelty-free | Cruelty-Free | Page says "cruelty free" and "all of our 'spresso energizing eye balms are cruelty-free" |
+| Fragrance-free | Fragrance-free | Page says "'spresso energizing eye balm is fragrance free" |
+| Paraben-free | Paraben-free | Not shown on its product page |
+| Made in the USA | Made in the United States, in small batches | Not shown on its product page |
+| Other label claims | Free from sulfates, phthalates, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohol and synthetic dyes | Page says "dermatologist-tested," "will not clog pores," "recyclable carton" and "clinically proven to hydrate**" |
+
+TULA's page also claims "more revived and awake*". Its page defines the single asterisk as a "self assessment on 34 subjects after 1 week," and the double asterisk as "instrumental on 34 subjects."
 
 ## Which one should you choose?
 
-- **You want certified organic eye care:** Choose Era Organics Eye Cream Balm. It is USDA Organic certified.
-- **You have a dry under-eye area or mature skin, or you want an overnight eye product:** Choose Era. Its store listing names overnight use, mature skin and a dry under-eye area as what it's best for, and its texture is a rich balm that melts into skin. Its suggested minimum age is 30.
-- **You avoid phenoxyethanol, parabens, silicones or synthetic dyes:** Choose Era. It is free from all of them.
-- **You specifically want caffeine and hyaluronic acid in your eye product:** TULA 'Spresso Energizing Eye Balm has both on its ingredient list. Its product page also says it is dermatologist tested, will not clog pores and is cruelty free.
+- **You want a certified organic eye product:** Era Organics Eye Cream Balm is USDA Organic certified.
+- **You have dry under-eye skin:** Era's rich blend of organic oils, shea butter and beeswax is made to moisturize overnight. It may also help smooth the look of fine lines and brighten tired-looking eyes ([Era Organics](https://www.eraorganics.com/products/eye-cream-balm)).
+- **You read labels and want a short list:** Era has 15 ingredients, with no water, fragrance, parabens, phenoxyethanol or silicones.
+- **You want caffeine and hyaluronic acid on the list:** TULA 'Spresso lists both, and its page says it is "clinically proven to hydrate**."
+- **You need something to wear under makeup in the morning:** Era's balm is made for night use. During the day, Era suggests a lighter moisturizer such as its Vitamin C Cream.
 
-Era Organics Eye Cream Balm keeps things simple and does it well. It's USDA Organic certified, Cruelty-Free and made in the USA. Every ingredient has a job to do: Shea Butter, Jojoba Oil, Honey, Pumpkin Seed Oil, Calendula Oil, Argan Oil and Pumpkin Papaya Phospholipid in a rich balm that moisturizes and comforts the skin around your eyes overnight. It's fragrance-free, paraben-free, phenoxyethanol-free and silicone-free, and it comes with a 60-day, full-refund return window.
+Era Organics Eye Cream Balm is USDA Organic certified, cruelty-free and made in small batches in the USA by a family-owned company. It is a pure, water-free balm of organic sunflower, castor, jojoba and argan oils with shea butter, beeswax, calendula and UMF-rated manuka honey from New Zealand. It is free from fragrance, parabens, phenoxyethanol, silicones, mineral oil and synthetic dyes.
 
 ## Sources
 
 - [Era Organics Eye Cream Balm product page](https://www.eraorganics.com/products/eye-cream-balm)
-- [TULA 'Spresso Energizing Eye Balm product page and ingredient list](https://tula.com/products/spresso-energizing-eye-balm-pink)
+- [TULA 'Spresso Energizing Eye Balm product page](https://tula.com/products/spresso-energizing-eye-balm-cappuccino)
