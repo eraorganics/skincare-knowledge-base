@@ -178,3 +178,4 @@ Source article: [Methylene Blue Dosage: Oral and Injection Dose](https://www.era
 - [Oral vs IV Methylene Blue: The Dose Chart Decoded](/video-transcripts/oral-vs-iv-methylene-blue-the-dose-chart-decoded) — full video, 15:33 <!-- yt:lyoTY9BPvbg kind:long -->
 - [Your First Methylene Blue Dose Is Smaller Than You Think](/video-transcripts/your-first-methylene-blue-dose-is-smaller-than-you-think) — question video, 2:54 <!-- yt:0rMU1PUpXYA kind:mid -->
 - [Methylene Blue by Mouth: Why a Full Glass of Water](/video-transcripts/methylene-blue-by-mouth-why-a-full-glass-of-water) — question video, 2:18 <!-- yt:OJrLuGwF8Vg kind:mid -->
+- [Methylene Blue With SSRIs? Why Even Low Doses Matter](/video-transcripts/methylene-blue-with-ssris-why-even-low-doses-matter) — question video, 4:24 <!-- yt:6M-g6rPV-l4 kind:mid -->

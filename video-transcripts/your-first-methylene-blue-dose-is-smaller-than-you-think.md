@@ -37,6 +37,7 @@ Era Organics methylene blue is 1% methylene blue. It is third party tested and m
 <!-- video-kit-text:start -->
 - [Oral vs IV Methylene Blue: The Dose Chart Decoded](/video-transcripts/oral-vs-iv-methylene-blue-the-dose-chart-decoded)
 - [Methylene Blue by Mouth: Why a Full Glass of Water](/video-transcripts/methylene-blue-by-mouth-why-a-full-glass-of-water)
+- [Methylene Blue With SSRIs? Why Even Low Doses Matter](/video-transcripts/methylene-blue-with-ssris-why-even-low-doses-matter)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
