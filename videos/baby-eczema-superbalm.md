@@ -19,7 +19,7 @@ See the full [Era Organics Superbalm](/products/baby-eczema-superbalm) product p
 - [Anyone else playing skincare roulette with their babies? I](https://www.instagram.com/reel/DSTLpgmkgyd/) — Era Organics on Instagram
 - [Baby skincare that actually makes my life easier From messy](https://www.instagram.com/reel/DYzwDtjqoFf/) — Era Organics on Instagram
 - [Love seeing our products help with cradle cap!](https://www.tiktok.com/@eraorganics/video/7261066120030031150) — Era Organics on TikTok
-- [Gentle care starts at the scalp Cradle cap is common—but with the right steps, you can help prevent it or](https://www.tiktok.com/@eraorganics/video/7515163308392008990) — Era Organics on TikTok
+- [Gentle care starts at the scalp Cradle cap is common](https://www.tiktok.com/@eraorganics/video/7515163308392008990) — Era Organics on TikTok
 - [Cradle cap? Not in our house. This is your sign to try Calendula Cream + Superbalm from @eraorganics Soothes.](https://www.tiktok.com/@eraorganics/video/7516989074461199646) — Era Organics on TikTok
 - [3 days in and the rash is still there? Let's talk Diaper rash shoul](https://www.tiktok.com/@eraorganics/video/7529924546132987167) — Era Organics on TikTok
 - [It's more than just irritation—diaper rash *hurts*. Plastic diapers tr](https://www.tiktok.com/@eraorganics/video/7530695001014029599) — Era Organics on TikTok
@@ -154,10 +154,9 @@ See the full [Era Organics Superbalm](/products/baby-eczema-superbalm) product p
   {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "Gentle care starts at the scalp Cradle cap is common—but with the right steps, you can help prevent it or",
-    "description": "Tips for prevention: Gently wash baby's scalp daily with a mild baby shampoo Use a soft brush to loosen dry",
-    "url": "https://www.tiktok.com/@eraorganics/video/7515163308392008990",
-    "thumbnailUrl": "https://p19-common-sign.tiktokcdn-us.com/tos-useast8-p-0068-tx2/oIv3DfrFDEpoFUWEOLEOzoIUSBVIeUAArQRriA~tplv-tiktokx-origin.image?dr=9636&x-expires=1790168400&x-signature=ivEU6jdYsH14EIyL9PJcgIUbI14%3D&t=4d5b0474&ps=13740610&shp=81f88b70&shcp=43f4a2f9&idc=useast8"
+    "name": "Gentle care starts at the scalp Cradle cap is common",
+    "description": "First, apply a small amount of vaseline to the affected areas of the baby's scalp. The vaseline helps soften",
+    "url": "https://www.tiktok.com/@eraorganics/video/7515163308392008990"
   },
   {
     "@context": "https://schema.org",
