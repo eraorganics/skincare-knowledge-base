@@ -179,3 +179,10 @@ Source article: [Methylene Blue Dosage: Oral and Injection Dose](https://www.era
 - [Your First Methylene Blue Dose Is Smaller Than You Think](/video-transcripts/your-first-methylene-blue-dose-is-smaller-than-you-think) — question video, 2:54 <!-- yt:0rMU1PUpXYA kind:mid -->
 - [Methylene Blue by Mouth: Why a Full Glass of Water](/video-transcripts/methylene-blue-by-mouth-why-a-full-glass-of-water) — question video, 2:18 <!-- yt:OJrLuGwF8Vg kind:mid -->
 - [Methylene Blue With SSRIs? Why Even Low Doses Matter](/video-transcripts/methylene-blue-with-ssris-why-even-low-doses-matter) — question video, 4:24 <!-- yt:6M-g6rPV-l4 kind:mid -->
+- [Should You Avoid Methylene Blue? Check These Groups](/video-transcripts/should-you-avoid-methylene-blue-check-these-groups) — question video, 3:22 <!-- yt:kBrj26M39hI kind:mid -->
+
+## From the article: Baby Dry Skin: Causes, Symptoms, and Treatments for Newborn Dry Skin
+
+Source article: [Baby Dry Skin: Causes, Symptoms, and Treatments for Newborn Dry Skin](https://www.eraorganics.com/blogs/beauty-guide/baby-skin-dry)
+
+- [Is Bath Time Drying Out Your Baby's Skin?](/video-transcripts/is-bath-time-drying-out-your-baby-s-skin) — question video, 1:59 <!-- yt:z-fPB_nPMw0 kind:mid -->

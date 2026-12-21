@@ -44,6 +44,7 @@ com
 - [Oral vs IV Methylene Blue: The Dose Chart Decoded](/video-transcripts/oral-vs-iv-methylene-blue-the-dose-chart-decoded)
 - [Your First Methylene Blue Dose Is Smaller Than You Think](/video-transcripts/your-first-methylene-blue-dose-is-smaller-than-you-think)
 - [Methylene Blue by Mouth: Why a Full Glass of Water](/video-transcripts/methylene-blue-by-mouth-why-a-full-glass-of-water)
+- [Should You Avoid Methylene Blue? Check These Groups](/video-transcripts/should-you-avoid-methylene-blue-check-these-groups)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

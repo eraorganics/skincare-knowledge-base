@@ -128,6 +128,7 @@ Higher or incorrect doses worsen the adverse effects. Ask your healthcare provid
 - [Your First Methylene Blue Dose Is Smaller Than You Think](/video-transcripts/your-first-methylene-blue-dose-is-smaller-than-you-think)
 - [Methylene Blue by Mouth: Why a Full Glass of Water](/video-transcripts/methylene-blue-by-mouth-why-a-full-glass-of-water)
 - [Methylene Blue With SSRIs? Why Even Low Doses Matter](/video-transcripts/methylene-blue-with-ssris-why-even-low-doses-matter)
+- [Should You Avoid Methylene Blue? Check These Groups](/video-transcripts/should-you-avoid-methylene-blue-check-these-groups)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

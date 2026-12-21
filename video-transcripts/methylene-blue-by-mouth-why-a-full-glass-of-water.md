@@ -36,6 +36,7 @@ com
 - [Oral vs IV Methylene Blue: The Dose Chart Decoded](/video-transcripts/oral-vs-iv-methylene-blue-the-dose-chart-decoded)
 - [Your First Methylene Blue Dose Is Smaller Than You Think](/video-transcripts/your-first-methylene-blue-dose-is-smaller-than-you-think)
 - [Methylene Blue With SSRIs? Why Even Low Doses Matter](/video-transcripts/methylene-blue-with-ssris-why-even-low-doses-matter)
+- [Should You Avoid Methylene Blue? Check These Groups](/video-transcripts/should-you-avoid-methylene-blue-check-these-groups)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
