@@ -186,3 +186,4 @@ Source article: [Methylene Blue Dosage: Oral and Injection Dose](https://www.era
 Source article: [Baby Dry Skin: Causes, Symptoms, and Treatments for Newborn Dry Skin](https://www.eraorganics.com/blogs/beauty-guide/baby-skin-dry)
 
 - [Is Bath Time Drying Out Your Baby's Skin?](/video-transcripts/is-bath-time-drying-out-your-baby-s-skin) — question video, 1:59 <!-- yt:z-fPB_nPMw0 kind:mid -->
+- [Baby Eczema or Dry Skin? The Clue Is in How It Feels](/video-transcripts/baby-eczema-or-dry-skin-the-clue-is-in-how-it-feels) — question video, 3:06 <!-- yt:8GArImKp3mQ kind:mid -->

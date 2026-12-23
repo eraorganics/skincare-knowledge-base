@@ -34,6 +34,12 @@ It has 1% colloidal oatmeal. It can help soothe and relieve itchy skin from ecze
 Ask your baby's doctor before you try a new product. So what really separates dry skin from baby eczema? That is the next video.
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [Baby Eczema or Dry Skin? The Clue Is in How It Feels](/video-transcripts/baby-eczema-or-dry-skin-the-clue-is-in-how-it-feels)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.
