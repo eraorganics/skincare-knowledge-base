@@ -189,3 +189,4 @@ Source article: [Baby Dry Skin: Causes, Symptoms, and Treatments for Newborn Dry
 
 - [Is Bath Time Drying Out Your Baby's Skin?](/video-transcripts/is-bath-time-drying-out-your-baby-s-skin) — question video, 1:59 <!-- yt:z-fPB_nPMw0 kind:mid -->
 - [Baby Eczema or Dry Skin? The Clue Is in How It Feels](/video-transcripts/baby-eczema-or-dry-skin-the-clue-is-in-how-it-feels) — question video, 3:06 <!-- yt:8GArImKp3mQ kind:mid -->
+- [Baby Eczema or Dry Skin? 6 Gentle Care Steps to Try](/video-transcripts/baby-eczema-or-dry-skin-6-gentle-care-steps-to-try) — question video, 2:58 <!-- yt:GbGxCcpt-Oc kind:mid -->

@@ -38,6 +38,7 @@ Ask your baby's doctor before you try a new product. So what really separates dr
 
 <!-- video-kit-text:start -->
 - [Baby Eczema or Dry Skin? The Clue Is in How It Feels](/video-transcripts/baby-eczema-or-dry-skin-the-clue-is-in-how-it-feels)
+- [Baby Eczema or Dry Skin? 6 Gentle Care Steps to Try](/video-transcripts/baby-eczema-or-dry-skin-6-gentle-care-steps-to-try)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
