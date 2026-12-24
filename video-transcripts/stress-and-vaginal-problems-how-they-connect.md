@@ -37,6 +37,7 @@ It is gynecologist approved, with our Empty Bottle Promise. To read the full art
 <!-- video-kit-text:start -->
 - [10 Common Vaginal Problems: Symptoms, Causes and 12 Prevention Tips](/video-transcripts/10-common-vaginal-problems-symptoms-causes-and-12-prevention-tips)
 - [Can Your Underwear Help Prevent Vaginal Problems?](/video-transcripts/can-your-underwear-help-prevent-vaginal-problems)
+- [Can a Moisturizer Fix Vaginal Dryness?](/video-transcripts/can-a-moisturizer-fix-vaginal-dryness)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

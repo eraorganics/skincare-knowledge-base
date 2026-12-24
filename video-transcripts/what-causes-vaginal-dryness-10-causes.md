@@ -36,6 +36,7 @@ It is gynecologist approved and comes with our Empty Bottle Promise. To read the
 
 <!-- video-kit-text:start -->
 - [Vaginal Dryness Affects Nearly Half of Women Over 40](/video-transcripts/vaginal-dryness-affects-nearly-half-of-women-over-40)
+- [Natural Remedies for Vaginal Dryness: What Works?](/video-transcripts/natural-remedies-for-vaginal-dryness-what-works)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

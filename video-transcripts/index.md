@@ -73,6 +73,7 @@ Source article: [Vaginal Dryness: Symptoms, Causes, and Treatments](https://www.
 
 - [What Causes Vaginal Dryness? 10 Causes](/video-transcripts/what-causes-vaginal-dryness-10-causes) — question video, 2:50 <!-- yt:5IWg1ELQg_c kind:mid -->
 - [Vaginal Dryness Affects Nearly Half of Women Over 40](/video-transcripts/vaginal-dryness-affects-nearly-half-of-women-over-40) — full video, 11:48 <!-- yt:SQPVzxgTAcs kind:long -->
+- [Natural Remedies for Vaginal Dryness: What Works?](/video-transcripts/natural-remedies-for-vaginal-dryness-what-works) — question video, 2:06 <!-- yt:G9IqQZCkDsE kind:mid -->
 
 ## From the article: Hypochlorous Acid for Dark Circles and Eye Puffines
 
@@ -142,6 +143,7 @@ Source article: [Common Vaginal Problems](https://www.eraorganics.com/blogs/beau
 
 - [10 Common Vaginal Problems: Symptoms, Causes and 12 Prevention Tips](/video-transcripts/10-common-vaginal-problems-symptoms-causes-and-12-prevention-tips) — full video, 15:10 <!-- yt:zUpPvWQ5KsU kind:long -->
 - [Can Your Underwear Help Prevent Vaginal Problems?](/video-transcripts/can-your-underwear-help-prevent-vaginal-problems) — question video, 2:52 <!-- yt:sExQY2ET574 kind:mid -->
+- [Can a Moisturizer Fix Vaginal Dryness?](/video-transcripts/can-a-moisturizer-fix-vaginal-dryness) — question video, 2:18 <!-- yt:0Gymn62Z-Kw kind:mid -->
 - [Stress and Vaginal Problems: How They Connect](/video-transcripts/stress-and-vaginal-problems-how-they-connect) — question video, 2:56 <!-- yt:NjQvIYPEmlk kind:mid -->
 
 ## From the article: Baby Eczema: Definition, Symptoms, Causes, and Treatment

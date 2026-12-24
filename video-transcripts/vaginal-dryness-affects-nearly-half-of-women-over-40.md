@@ -106,6 +106,7 @@ It is gynecologist approved, made without hormones or fragrance, and comes with 
 
 <!-- video-kit-text:start -->
 - [What Causes Vaginal Dryness? 10 Causes](/video-transcripts/what-causes-vaginal-dryness-10-causes)
+- [Natural Remedies for Vaginal Dryness: What Works?](/video-transcripts/natural-remedies-for-vaginal-dryness-what-works)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

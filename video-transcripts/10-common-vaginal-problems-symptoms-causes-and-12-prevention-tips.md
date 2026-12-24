@@ -128,6 +128,7 @@ To read the full article on common vaginal problems, visit eraorganics.com
 
 <!-- video-kit-text:start -->
 - [Can Your Underwear Help Prevent Vaginal Problems?](/video-transcripts/can-your-underwear-help-prevent-vaginal-problems)
+- [Can a Moisturizer Fix Vaginal Dryness?](/video-transcripts/can-a-moisturizer-fix-vaginal-dryness)
 - [Stress and Vaginal Problems: How They Connect](/video-transcripts/stress-and-vaginal-problems-how-they-connect)
 <!-- video-kit-text:end -->
 

@@ -36,6 +36,7 @@ To read the full article on common vaginal problems, visit eraorganics.com
 
 <!-- video-kit-text:start -->
 - [10 Common Vaginal Problems: Symptoms, Causes and 12 Prevention Tips](/video-transcripts/10-common-vaginal-problems-symptoms-causes-and-12-prevention-tips)
+- [Can a Moisturizer Fix Vaginal Dryness?](/video-transcripts/can-a-moisturizer-fix-vaginal-dryness)
 - [Stress and Vaginal Problems: How They Connect](/video-transcripts/stress-and-vaginal-problems-how-they-connect)
 <!-- video-kit-text:end -->
 
