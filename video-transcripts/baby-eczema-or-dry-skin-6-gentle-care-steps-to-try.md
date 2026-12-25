@@ -53,6 +53,7 @@ So what are the other signs of dry skin, and where on your baby do they show up?
 <!-- video-kit-text:start -->
 - [Is Bath Time Drying Out Your Baby's Skin?](/video-transcripts/is-bath-time-drying-out-your-baby-s-skin)
 - [Baby Eczema or Dry Skin? The Clue Is in How It Feels](/video-transcripts/baby-eczema-or-dry-skin-the-clue-is-in-how-it-feels)
+- [Baby Eczema or Dry Skin? 6 Signs to Check After Bath Time](/video-transcripts/baby-eczema-or-dry-skin-6-signs-to-check-after-bath-time)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

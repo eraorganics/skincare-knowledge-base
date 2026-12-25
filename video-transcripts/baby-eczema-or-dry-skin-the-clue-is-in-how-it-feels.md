@@ -53,6 +53,7 @@ That is the next video.
 <!-- video-kit-text:start -->
 - [Is Bath Time Drying Out Your Baby's Skin?](/video-transcripts/is-bath-time-drying-out-your-baby-s-skin)
 - [Baby Eczema or Dry Skin? 6 Gentle Care Steps to Try](/video-transcripts/baby-eczema-or-dry-skin-6-gentle-care-steps-to-try)
+- [Baby Eczema or Dry Skin? 6 Signs to Check After Bath Time](/video-transcripts/baby-eczema-or-dry-skin-6-signs-to-check-after-bath-time)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

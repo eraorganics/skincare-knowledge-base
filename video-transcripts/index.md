@@ -190,3 +190,10 @@ Source article: [Baby Dry Skin: Causes, Symptoms, and Treatments for Newborn Dry
 - [Is Bath Time Drying Out Your Baby's Skin?](/video-transcripts/is-bath-time-drying-out-your-baby-s-skin) — question video, 1:59 <!-- yt:z-fPB_nPMw0 kind:mid -->
 - [Baby Eczema or Dry Skin? The Clue Is in How It Feels](/video-transcripts/baby-eczema-or-dry-skin-the-clue-is-in-how-it-feels) — question video, 3:06 <!-- yt:8GArImKp3mQ kind:mid -->
 - [Baby Eczema or Dry Skin? 6 Gentle Care Steps to Try](/video-transcripts/baby-eczema-or-dry-skin-6-gentle-care-steps-to-try) — question video, 2:58 <!-- yt:GbGxCcpt-Oc kind:mid -->
+- [Baby Eczema or Dry Skin? 6 Signs to Check After Bath Time](/video-transcripts/baby-eczema-or-dry-skin-6-signs-to-check-after-bath-time) — question video, 2:29 <!-- yt:_yKDiZtcJys kind:mid -->
+
+## From the article: Methylene Blue for Depression and Anxiety
+
+Source article: [Methylene Blue for Depression and Anxiety](https://www.eraorganics.com/blogs/beauty-guide/methylene-blue-depression-anxiety)
+
+- [Methylene Blue for Depression and Anxiety: How Many Weeks?](/video-transcripts/methylene-blue-for-depression-and-anxiety-how-many-weeks) — question video, 2:29 <!-- yt:_aTNNofVdf8 kind:mid -->
