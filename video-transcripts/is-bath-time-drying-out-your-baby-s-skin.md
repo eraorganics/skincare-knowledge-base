@@ -40,6 +40,7 @@ Ask your baby's doctor before you try a new product. So what really separates dr
 - [Baby Eczema or Dry Skin? The Clue Is in How It Feels](/video-transcripts/baby-eczema-or-dry-skin-the-clue-is-in-how-it-feels)
 - [Baby Eczema or Dry Skin? 6 Gentle Care Steps to Try](/video-transcripts/baby-eczema-or-dry-skin-6-gentle-care-steps-to-try)
 - [Baby Eczema or Dry Skin? 6 Signs to Check After Bath Time](/video-transcripts/baby-eczema-or-dry-skin-6-signs-to-check-after-bath-time)
+- [Baby Eczema or Something Else? 6 Causes of Dry Skin](/video-transcripts/baby-eczema-or-something-else-6-causes-of-dry-skin)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

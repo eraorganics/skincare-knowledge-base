@@ -46,6 +46,7 @@ So if it is not baby eczema, what else could be drying out your baby's skin? Tha
 - [Is Bath Time Drying Out Your Baby's Skin?](/video-transcripts/is-bath-time-drying-out-your-baby-s-skin)
 - [Baby Eczema or Dry Skin? The Clue Is in How It Feels](/video-transcripts/baby-eczema-or-dry-skin-the-clue-is-in-how-it-feels)
 - [Baby Eczema or Dry Skin? 6 Gentle Care Steps to Try](/video-transcripts/baby-eczema-or-dry-skin-6-gentle-care-steps-to-try)
+- [Baby Eczema or Something Else? 6 Causes of Dry Skin](/video-transcripts/baby-eczema-or-something-else-6-causes-of-dry-skin)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

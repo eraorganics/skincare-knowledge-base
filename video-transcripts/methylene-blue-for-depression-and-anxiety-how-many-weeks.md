@@ -34,6 +34,12 @@ Stress can affect how fast you respond. Talk therapy and support from others can
 They are third party tested and made in the USA. So which methylene blue side effects are harmless, and which ones need help? That is the next video.
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [Methylene Blue Side Effects: Harmless or a Warning?](/video-transcripts/methylene-blue-side-effects-harmless-or-a-warning)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.
