@@ -199,3 +199,16 @@ Source article: [Methylene Blue for Depression and Anxiety](https://www.eraorgan
 
 - [Methylene Blue for Depression and Anxiety: How Many Weeks?](/video-transcripts/methylene-blue-for-depression-and-anxiety-how-many-weeks) — question video, 2:29 <!-- yt:_aTNNofVdf8 kind:mid -->
 - [Methylene Blue Side Effects: Harmless or a Warning?](/video-transcripts/methylene-blue-side-effects-harmless-or-a-warning) — question video, 1:47 <!-- yt:g2rlVEP71Ls kind:mid -->
+- [Methylene Blue Dose: Why Low May Be the Place to Start](/video-transcripts/methylene-blue-dose-why-low-may-be-the-place-to-start) — question video, 2:26 <!-- yt:XtP7TkccHuI kind:mid -->
+
+## From the article: Baby Heat Rash: Symptoms, Causes, and Treatments
+
+Source article: [Baby Heat Rash: Symptoms, Causes, and Treatments](https://www.eraorganics.com/blogs/beauty-guide/baby-skin-condition-baby-heat-rash)
+
+- [Baby Eczema or Heat Rash? The Clue Is Where It Sits](/video-transcripts/baby-eczema-or-heat-rash-the-clue-is-where-it-sits) — question video, 1:40 <!-- yt:k6bgYIbk934 kind:mid -->
+
+## From the article: Hypochlorous Acid for Eczema
+
+Source article: [Hypochlorous Acid for Eczema](https://www.eraorganics.com/blogs/beauty-guide/hypochlorous-acid-for-eczema)
+
+- [Eczema Itch? What Hypochlorous Acid Can Do About It](/video-transcripts/eczema-itch-what-hypochlorous-acid-can-do-about-it) — question video, 2:04 <!-- yt:KF6BHLSgHNA kind:mid -->

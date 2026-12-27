@@ -34,6 +34,7 @@ That is the next video.
 
 <!-- video-kit-text:start -->
 - [Methylene Blue for Depression and Anxiety: How Many Weeks?](/video-transcripts/methylene-blue-for-depression-and-anxiety-how-many-weeks)
+- [Methylene Blue Dose: Why Low May Be the Place to Start](/video-transcripts/methylene-blue-dose-why-low-may-be-the-place-to-start)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
