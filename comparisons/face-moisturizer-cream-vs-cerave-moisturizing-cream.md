@@ -14,7 +14,7 @@ These two creams are built on very different formulas. [Era Organics Face Moistu
 | On both lists | Caprylic/Capric Triglyceride, Glycerol, Sodium Hyaluronate, Carbomer, Phenoxyethanol & Ethylhexylglycerin (plus Gluconolactone & Sodium Benzoate) | CAPRYLIC/CAPRIC TRIGLYCERIDE, GLYCERIN, SODIUM HYALURONATE, CARBOMER, PHENOXYETHANOL, ETHYLHEXYLGLYCERIN |
 | Fragrance | Fragrance-free, with no added perfume. A light cocoa butter and coconut scent from the butters and oils fades as the cream absorbs. | The product page describes a "fragrance-free formula" |
 
-*CeraVe ingredient list as of 2026-12-03, from [the CeraVe product page](https://www.cerave.com/skincare/moisturizers/moisturizing-cream).*
+*CeraVe ingredient list as of 2026-12-28, from [the CeraVe product page](https://www.cerave.com/skincare/moisturizers/moisturizing-cream).*
 
 ## Key differences
 
