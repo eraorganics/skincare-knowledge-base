@@ -39,6 +39,7 @@ They are 1% methylene blue, in USP grade purity. They are third party tested and
 <!-- video-kit-text:start -->
 - [Methylene Blue for Depression and Anxiety: How Many Weeks?](/video-transcripts/methylene-blue-for-depression-and-anxiety-how-many-weeks)
 - [Methylene Blue Side Effects: Harmless or a Warning?](/video-transcripts/methylene-blue-side-effects-harmless-or-a-warning)
+- [Who Should Avoid Methylene Blue? 7 Groups to Know](/video-transcripts/who-should-avoid-methylene-blue-7-groups-to-know)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

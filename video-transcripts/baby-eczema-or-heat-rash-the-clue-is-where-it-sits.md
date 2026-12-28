@@ -28,6 +28,12 @@ If that helps, it's heat rash. If the rash stays or gets worse after cooling, se
 It has 1% colloidal oatmeal. But if it is heat, what should go on the rash first? That is the next video.
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [Baby Eczema Fear? When Heat Rash Needs a Doctor](/video-transcripts/baby-eczema-fear-when-heat-rash-needs-a-doctor)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.

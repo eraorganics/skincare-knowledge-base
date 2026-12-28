@@ -32,6 +32,12 @@ Skin prone to eczema can heal in more comfort. Meet Happy Skin hypochlorous acid
 So where does hypochlorous acid go in your routine, and how often? That is the next video from Era Organics.
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [Hypochlorous Acid Goes On Before This, Not After](/video-transcripts/hypochlorous-acid-goes-on-before-this-not-after)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.
