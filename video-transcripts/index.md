@@ -103,6 +103,7 @@ Source article: [Hypochlorous Acid for Bug Bites](https://www.eraorganics.com/bl
 - [6 Steps to Use Hypochlorous Acid Spray for Bug Bites](/video-transcripts/6-steps-to-use-hypochlorous-acid-spray-for-bug-bites) — question video, 2:10 <!-- yt:fg22SJcZUf0 kind:mid -->
 - [8 Skin Conditions Hypochlorous Acid May Help](/video-transcripts/8-skin-conditions-hypochlorous-acid-may-help) — question video, 2:17 <!-- yt:4c0cdTLgXz0 kind:mid -->
 - [5 Benefits of Hypochlorous Acid for Bug Bites](/video-transcripts/5-benefits-of-hypochlorous-acid-for-bug-bites) — question video, 1:58 <!-- yt:lZYG5aqGIPY kind:mid -->
+- [Is Hypochlorous Acid Safe for Babies?](/video-transcripts/is-hypochlorous-acid-safe-for-babies-enubruxy3aq) — question video, 1:34 <!-- yt:ENUbrUxY3AQ kind:mid -->
 - [Hypochlorous Acid for Bug Bites: Does It Stop the Itch, and How Often Is Too Much?](/video-transcripts/hypochlorous-acid-for-bug-bites-does-it-stop-the-itch-and-how-often-is-too-much) — full video, 11:08 <!-- yt:iDFF4qPXptQ kind:long -->
 - [Hypochlorous Acid vs Alcohol and Antihistamines](/video-transcripts/hypochlorous-acid-vs-alcohol-and-antihistamines) — question video, 2:52 <!-- yt:7ppor74BaAU kind:mid -->
 
