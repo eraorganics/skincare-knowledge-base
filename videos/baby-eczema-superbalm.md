@@ -25,8 +25,8 @@ See the full [Era Organics Superbalm](/products/baby-eczema-superbalm) product p
 - [It's more than just irritation—diaper rash *hurts*. Plastic diapers tr](https://www.tiktok.com/@eraorganics/video/7530695001014029599) — Era Organics on TikTok
 - [Real moms, real results. If your baby struggles with](https://www.tiktok.com/@eraorganics/video/7562172634071338271) — Era Organics on TikTok
 - [I almost used steroids… until Superbalm. Baby eczema is HARD. Finding something gentle that actually helps?](https://www.tiktok.com/@eraorganics/video/7585014984514587934) — Era Organics on TikTok
-- [Super Balm: A Mom's 5-Year Review for Baby Eczema &](https://www.tiktok.com/@eraorganics/video/7673560317007318303) — Era Organics on TikTok
 - [Gentle care starts at the scalp Cradle cap is common](https://www.tiktok.com/@eraorganics/video/7683606351985003790) — Era Organics on TikTok
+- [Things no one told us about intimate skin Dryness is](https://www.tiktok.com/@eraorganics/video/7715140363551280397) — Era Organics on TikTok
 
 ## Structured data (for search engines & AI)
 
@@ -198,16 +198,16 @@ See the full [Era Organics Superbalm](/products/baby-eczema-superbalm) product p
   {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "Super Balm: A Mom's 5-Year Review for Baby Eczema &",
-    "description": "This sweet review is from a mom who has used our Super Balm on her son for cradle cap, eczema, itchiness",
-    "url": "https://www.tiktok.com/@eraorganics/video/7673560317007318303"
+    "name": "Gentle care starts at the scalp Cradle cap is common",
+    "description": "Tips for prevention: Gently wash baby's scalp daily with a mild baby shampoo Use a soft brush to loosen dry",
+    "url": "https://www.tiktok.com/@eraorganics/video/7683606351985003790"
   },
   {
     "@context": "https://schema.org",
     "@type": "VideoObject",
-    "name": "Gentle care starts at the scalp Cradle cap is common",
-    "description": "Tips for prevention: Gently wash baby's scalp daily with a mild baby shampoo Use a soft brush to loosen dry",
-    "url": "https://www.tiktok.com/@eraorganics/video/7683606351985003790"
+    "name": "Things no one told us about intimate skin Dryness is",
+    "description": "Harmony for Her is our organic moisturizer made for intimate skin … helps relieve minor skin irritation and",
+    "url": "https://www.tiktok.com/@eraorganics/video/7715140363551280397"
   }
 ]
 ```

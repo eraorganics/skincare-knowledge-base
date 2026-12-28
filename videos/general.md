@@ -21,6 +21,7 @@ Era Organics brand and general skincare videos not tied to a single product.
 - [I made my own skincare products with one goal in mind: create formulas that actually work for your skin. Tap](https://www.tiktok.com/@eraorganics/video/7642677954304036109) — Era Organics on TikTok
 - [Less is more. Gentle cleansing, breathable fabrics, and the right](https://www.tiktok.com/@eraorganics/video/7670202487294446861) — Era Organics on TikTok
 - [Skip douching and perfumed sprays. Choose hydration](https://www.tiktok.com/@eraorganics/video/7670574368333761806) — Era Organics on TikTok
+- [Five years, one product they keep coming back to. This](https://www.tiktok.com/@eraorganics/video/7673560317007318303) — Era Organics on TikTok
 - [Your sign to have a little spa day… at home](https://www.tiktok.com/@eraorganics/video/7684279181986909453) — Era Organics on TikTok
 
 ## Structured data (for search engines & AI)
@@ -158,6 +159,13 @@ Era Organics brand and general skincare videos not tied to a single product.
     "name": "Skip douching and perfumed sprays. Choose hydration",
     "description": "Skip douching and perfumed sprays. Choose hydration, breathable fabrics, and gentle care that supports your",
     "url": "https://www.tiktok.com/@eraorganics/video/7670574368333761806"
+  },
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "name": "Five years, one product they keep coming back to. This",
+    "description": "The video documents a mom going to a consultation for a breast lift and most likely implants after four",
+    "url": "https://www.tiktok.com/@eraorganics/video/7673560317007318303"
   },
   {
     "@context": "https://schema.org",
