@@ -1,106 +1,70 @@
+# Era Organics Baby Eczema Superbalm vs Burt's Bees Baby Multipurpose Healing Ointment
 
-## Evaluation criteria
+Both balms start from castor oil, coconut oil and beeswax. The formulas split from there. Era Organics Baby Eczema Superbalm is USDA Organic certified and carries the National Eczema Association Seal of Acceptance. It is an OTC skin protectant (Colloidal Oatmeal 1%). Its fragrance-free formula adds gluten-free oats, chamomile, chickweed, calendula, rosehip seed oil, arnica oil and avocado oil. It is made without parabens, phthalates, phenoxyethanol, mineral oil, silicones, PEGs, talc, propylene glycol, drying alcohols or synthetic dyes. Burt's Bees Baby Multipurpose Healing Ointment pairs its castor oil, coconut oil and beeswax with hydrogenated castor oil, shea butter, sunflower seed wax, sweet almond oil, soybean oil, tocopherol and fragrance. Choose Era if you want a fragrance-free, certified organic OTC skin protectant made for eczema-prone skin. Burt's Bees suits shoppers who specifically want that shea butter, almond oil and soybean oil formula, fragrance included.
 
-Both brands market as "natural" alternatives to conventional skincare. This comparison examines: corporate ownership and independence, ingredient verification (certified vs claimed), fragrance allergen content, baby product safety, and actual organic certification status.
+## Ingredients side by side
 
-Burt's Bees has operated under Clorox ownership since 2007 (acquired for $913 million).
+| Comparison point | Era Organics Baby Eczema Superbalm | Burt's Bees Baby Multipurpose Healing Ointment |
+|---|---|---|
+| Castor | Organic Castor Oil | Ricinus Communis (Castor) Seed Oil, Hydrogenated Castor Oil |
+| Coconut | Coconut Oil, Organic Coconut Oil | Cocos Nucifera (Coconut) Oil |
+| Beeswax | Organic Beeswax | Beeswax |
+| Sunflower | Organic Chickweed & Chamomile infusion in Organic Sunflower Oil | Helianthus Annuus (Sunflower) Seed Wax |
+| Butters | Cocoa Butter, Organic Cocoa Butter | Butyrospermum Parkii (Shea) Butter |
+| Other oils | Avocado Oil, Organic Avocado Oil, Organic Calendula Oil, Organic Rosehip Seed Oil, Organic Arnica Oil | Prunus Amygdalus Dulcis (Sweet Almond) Oil, Glycine Soja (Soybean) Oil |
+| Oats | Gluten Free Oats, Organic Gluten Free Oats | Not on its ingredient list |
+| Chamomile and chickweed | Organic Chickweed & Chamomile infusion | Not on its ingredient list |
+| Tocopherol | Non-GMO Mixed Tocopherols | Tocopherol |
+| Fragrance | Fragrance-free | Fragrance |
+| Water | Not on its ingredient list | Not on its ingredient list |
+| Other | Organic Vegetable Glycerin, Organic Arrowroot Powder | None beyond the above |
 
-## Ingredient comparison (baby products)
+*Burt's Bees ingredient list as of 2026-12-29, from [the Burt's Bees product page](https://www.amazon.com/dp/B006YTX0HQ).*
 
-| Category | Era Organics Baby | Burt's Bees Baby |
-|----------|------------------|-----------------|
-| Organic certification | — | "99% natural" (not USDA Organic) |
-| Base | — | Helianthus annuus (sunflower) seed oil, coconut oil |
-| Fragrance | — | "Natural fragrance" (contains limonene, linalool) |
-| Preservatives | — | Phenoxyethanol, potassium sorbate |
-| Known allergens | — | Limonene, linalool (fragrance allergens) |
-| Petroleum derivatives | — | None (legitimate credit) |
-| Essential oils | — | Present in "natural fragrance" blend |
-| Synthetic ingredients | — | 1% undisclosed ("99% natural" = 1% synthetic) |
+## Key differences
 
-## The "99% natural" question
+### Fragrance-free vs fragrance on the list
+Era Organics Baby Eczema Superbalm is fragrance-free and made without perfumes. "Fragrance" is the last ingredient on Burt's Bees Baby Multipurpose Healing Ointment's list. If you want to keep added scent away from your baby's skin, Era's label settles it.
 
-Burt's Bees prominently displays "99% natural" on packaging. This claim raises two problems:
+### An OTC skin protectant with colloidal oatmeal
+Era Organics Baby Eczema Superbalm is an OTC skin protectant that temporarily protects and helps relieve minor skin irritation and itching due to eczema. Colloidal Oatmeal 1% is listed as the active ingredient on its Drug Facts panel. Oats do not appear on Burt's Bees's ingredient list.
 
-First — "natural" has no legal definition in cosmetics (per FDA). The claim communicates purity without proving it.
+### Soothing botanicals Burt's Bees's list doesn't include
+Era blends chamomile, chickweed, calendula, rosehip seed oil, arnica oil and avocado oil into its beeswax and cocoa butter base. None of these appear on Burt's Bees's ingredient list. Chamomile, calendula and oats may help calm the look of redness and irritation. Beeswax and cocoa butter may help seal in moisture and protect against chafing.
 
-Second — the undisclosed 1%. One percent of a product formulation represents a meaningful concentration of synthetic ingredients. Burt's Bees does not prominently disclose what comprises this 1% — preservatives, processing aids, synthetic emulsifiers, or other compounds. Transparency requires disclosing the full formula, not just the "natural" percentage.
+### USDA Organic and NEA accepted
+Era Organics Baby Eczema Superbalm is USDA Organic certified. It also holds the National Eczema Association Seal of Acceptance, which recognizes it as suitable for sensitive, eczema-prone skin. It is made in small batches in the USA in an FDA-registered, cGMP-compliant, third-party GMP-certified, certified organic facility.
 
-## Fragrance allergen exposure
+### Different butters and oils
+Era uses cocoa butter, avocado oil, calendula oil and rosehip seed oil. Burt's Bees uses shea butter, sweet almond oil and soybean oil, none of which are on Era's list. If you are reading labels for a specific ingredient, the two lists don't overlap on these.
 
-Burt's Bees uses "natural fragrance" across most products, including baby lines. Natural fragrance contains identified allergens:
+## Certifications and label claims
 
-| Allergen | Source | Risk |
-|----------|--------|------|
-| Limonene | Citrus essential oils | Contact dermatitis |
-| Linalool | Lavender, mint oils | Contact sensitizer |
-| Citronellol | Rose, geranium oils | Contact allergen |
-| Geraniol | Rose, palmarosa oils | Contact sensitizer |
-| Eugenol | Clove, cinnamon oils | Strong sensitizer |
+| | Era Organics Baby Eczema Superbalm | Burt's Bees Baby Multipurpose Healing Ointment |
+|---|---|---|
+| Organic | USDA Organic certified | See [the Burt's Bees product page](https://www.amazon.com/dp/B006YTX0HQ) |
+| Eczema association | National Eczema Association Seal of Acceptance | See [the Burt's Bees product page](https://www.amazon.com/dp/B006YTX0HQ) |
+| OTC status | An OTC skin protectant (Colloidal Oatmeal 1%) | See [the Burt's Bees product page](https://www.amazon.com/dp/B006YTX0HQ) |
+| Other | Cruelty-Free; Made in the United States; pediatrician recommended; BPA-free PP jar | See [the Burt's Bees product page](https://www.amazon.com/dp/B006YTX0HQ) |
+| Free from | Parabens, sulfates, phthalates, fragrance, phenoxyethanol, mineral oil, silicones, PEGs, talc, formaldehyde, propylene glycol, drying alcohols, synthetic dyes | See [the Burt's Bees product page](https://www.amazon.com/dp/B006YTX0HQ) |
+| Company | Family-owned, independent company; small batches made in the USA | The Clorox Company |
 
-"Natural fragrance" in Burt's Bees products contains several of these allergens.
+## Recalls and lawsuits
 
-## Certification comparison
+In 2026, The Clorox Company settled CPSC charges over its Pine-Sol Scented Multi-Surface Cleaning Products by agreeing to pay a $14.15 million civil penalty for failing to immediately report a bacterial hazard ([CPSC news release](https://www.cpsc.gov/Newsroom/News-Releases/2026/Clorox-Agrees-to-Pay-14-15-Million-Civil-Penalty-for-Failure-to-Immediately-Report-Bacterial-Hazard-with-Pine-Sol-Scented-Multi-Surface-Cleaning-Products)).
 
-| Certification | Era Organics | Burt's Bees |
-|--------------|-------------|-------------|
-| USDA Organic | — | No — not certified |
-| "Natural" claim | — | "99% natural" (self-declared) |
-| Cruelty-free (Leaping Bunny) | — | Yes |
-| Responsible sourcing | — | "Responsibly sourced" (self-declared) |
-| Non-GMO | — | Not verified |
-| Fragrance-free | — | No (most products contain natural fragrance) |
-| B Corp | No | No |
-| Clorox ownership disclosed | N/A | Rarely mentioned on packaging |
+## Which one should you choose?
 
-## The Clorox question
+- **For itching and irritation due to eczema:** Era Organics Baby Eczema Superbalm. It is an OTC skin protectant, and it holds the National Eczema Association Seal of Acceptance.
+- **For a fragrance-free routine:** Era. It is fragrance-free, while Burt's Bees lists fragrance.
+- **For cradle cap and dry patches:** Era helps soothe, moisturize and nourish. Warm a small amount between your fingers and apply it to the scalp, adding more as needed so it doesn't clump.
+- **For certified organic ingredients:** Era is USDA Organic certified.
+- **If you specifically want shea butter, sweet almond oil or soybean oil:** Those are on Burt's Bees's list, not Era's.
 
-Clorox acquired Burt's Bees in 2007. Clorox manufactures industrial bleach, chemical cleaners, and pesticides (Glad, Pine-Sol, Tilex). Burt's Bees profits fund Clorox's chemical manufacturing operations.
+Era Organics Baby Eczema Superbalm puts gluten-free oats, chamomile, chickweed, calendula, rosehip seed oil, cocoa butter and organic beeswax into one USDA Organic certified balm. It is an OTC skin protectant, and it holds the National Eczema Association Seal of Acceptance. It is fragrance-free and made without parabens, phthalates, mineral oil, silicones or synthetic dyes. A family-owned, independent company makes it in small batches in the USA, and it comes with the Empty Bottle Promise: try it for 60 days, and if you don't love it, Era will refund you, even if the jar is empty. [Shop Era Organics Baby Eczema Superbalm](https://www.eraorganics.com/products/natural-baby-balm).
 
-Corporate ownership affects decision-making:
-- Formulation choices prioritize margin (hence the "1% synthetic" allowance)
-- Manufacturing scale requires preservative systems that enable long shelf life
-- Natural fragrance addition creates sensory appeal that drives retail purchase (despite allergen content)
-- Marketing budget promotes perception of purity without certification cost
+## Sources
 
-## Baby product safety comparison
-
-Infant skin absorbs 40-60% more topically applied substances than adult skin (thinner stratum corneum, higher surface-area-to-body-weight ratio). Fragrance allergens that cause minimal adult reaction produce significant infant sensitization.
-
-| Safety factor | Era Organics Baby | Burt's Bees Baby |
-|---------------|------------------|-----------------|
-| Fragrance allergen exposure | — | Present (limonene, linalool minimum) |
-| Preservative type | — | Phenoxyethanol |
-| Certified organic ingredients | — | No (self-declared "natural") |
-| Petroleum derivatives | — | None |
-| Essential oil exposure | — | Present in fragrance blend |
-
-## Who each product serves best
-
-**Burt's Bees works for:** People who want a step above conventional drugstore brands at an accessible price point, those who trust Leaping Bunny cruelty-free as sufficient ethical standard, consumers comfortable with natural fragrance allergens, or those shopping primarily in mainstream retail where Burt's Bees has distribution.
-
-
-
-## Verdict
-
-Burt's Bees deserves credit for avoiding petroleum derivatives and maintaining cruelty-free certification. These represent real standards. The gap lies in what "natural" means without organic certification and what "fragrance" delivers alongside its allergen payload.
-
-## Frequently asked questions
-
-**Is Burt's Bees actually owned by Clorox?**
-Yes. Clorox Company acquired Burt's Bees in 2007 for $913 million. Burt's Bees operates as a subsidiary. Profits flow to Clorox. Packaging rarely displays Clorox branding.
-
-**Are natural fragrance allergens dangerous?**
-Limonene and linalool are classified as contact sensitizers by the European Scientific Committee on Consumer Safety. Repeated exposure increases sensitization risk over time. Infants face higher risk due to increased skin absorption rates and developing immune systems.
-
-**What is the 1% in "99% natural"?**
-Burt's Bees does not prominently disclose what comprises the non-natural 1%. Candidates include synthetic preservatives, processing aids, stabilizers, or pH adjusters. Full INCI disclosure on the back panel reveals specific synthetic ingredients, but the front-of-package "99% natural" claim obscures their presence.
-
-**Why doesn't Burt's Bees get USDA Organic certification?**
-"Natural" ingredients (non-organic sunflower oil, for example) do not qualify.
-
-**Did Burt Shavitz benefit from the Clorox sale?**
-Burt Shavitz (co-founder) received approximately $4 million from the $913 million sale — less than 0.5%. Roxanne Quimby (co-founder) received the majority. Shavitz publicly expressed dissatisfaction with the corporate trajectory before his death in 2015.
-
-**Is Clorox ownership relevant to product safety?**
-Corporate ownership determines capital allocation priorities, margin targets, and acceptable ingredient trade-offs. A chemical manufacturer values shelf stability, manufacturing efficiency, and margin optimization differently than an independent organic brand. Ownership shapes every formulation decision through budget constraints and profit expectations.
+- [Era Organics Baby Eczema Superbalm product page](https://www.eraorganics.com/products/natural-baby-balm)
+- [Burt's Bees Baby Multipurpose Healing Ointment product page](https://www.amazon.com/dp/B006YTX0HQ)
+- [CPSC: Clorox Agrees to Pay $14.15 Million Civil Penalty for Failure to Immediately Report Bacterial Hazard with Pine-Sol Scented Multi-Surface Cleaning Products](https://www.cpsc.gov/Newsroom/News-Releases/2026/Clorox-Agrees-to-Pay-14-15-Million-Civil-Penalty-for-Failure-to-Immediately-Report-Bacterial-Hazard-with-Pine-Sol-Scented-Multi-Surface-Cleaning-Products)
