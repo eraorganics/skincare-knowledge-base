@@ -16,7 +16,7 @@ The two creams take different routes to vitamin C. Era Organics Vitamin C Cream 
 | Simethicone | Not on the list; the cream is silicone-free | On the list |
 | Phenoxyethanol and Sodium Benzoate | Both on the list, with Ethylhexylglycerin and Sodium Phytate | Neither is on the list; Ethylhexylglycerin, 1,2-Hexanediol and Disodium EDTA are on the list |
 
-*medicube ingredient list as of 2026-12-04, from [the medicube product page](https://medicube.us/products/deep-vita-c-capsule-cream).*
+*medicube ingredient list as of 2026-12-29, from [the medicube product page](https://medicube.us/products/deep-vita-c-capsule-cream).*
 
 On Era's label, an asterisk (\*) marks its organic ingredients. Those are aloe vera leaf juice, fractionated coconut oil, cocoa seed butter, coconut oil, jojoba seed oil, rice extract and calendula flower extract.
 
