@@ -15,7 +15,7 @@ Both are fragrance-free, paraben-free face cleansers, but their formulas are bui
 | Thickeners / other | Tapioca Starch, Xanthan Gum, Cellulose Gum, Mica & Titanium Dioxide | Xanthan Gum, Citric Acid |
 | Water content | No water listed; Aloe Barbadensis Leaf Juice is the first ingredient | Water is the first ingredient |
 
-*Cetaphil ingredient list as of 2026-12-03, from [the Cetaphil product page](https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-gentle-skin-cleanser/302990110227.html).*
+*Cetaphil ingredient list as of 2026-12-28, from [the Cetaphil product page](https://www.cetaphil.com/us/products/product-categories/all-cleansers/cetaphil-gentle-skin-cleanser/302990110227.html).*
 
 ## Key differences
 
