@@ -36,6 +36,7 @@ So where does hypochlorous acid go in your routine, and how often? That is the n
 
 <!-- video-kit-text:start -->
 - [Hypochlorous Acid Goes On Before This, Not After](/video-transcripts/hypochlorous-acid-goes-on-before-this-not-after)
+- [Hypochlorous Acid on Baby Skin: Is It Too Harsh?](/video-transcripts/hypochlorous-acid-on-baby-skin-is-it-too-harsh)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

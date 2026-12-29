@@ -32,6 +32,7 @@ It has 1% colloidal oatmeal. But if it is heat, what should go on the rash first
 
 <!-- video-kit-text:start -->
 - [Baby Eczema Fear? When Heat Rash Needs a Doctor](/video-transcripts/baby-eczema-fear-when-heat-rash-needs-a-doctor)
+- [Baby Eczema Scare? 7 Causes of Heat Rash to Rule Out](/video-transcripts/baby-eczema-scare-7-causes-of-heat-rash-to-rule-out)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

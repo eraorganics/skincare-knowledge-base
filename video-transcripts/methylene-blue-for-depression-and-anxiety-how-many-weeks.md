@@ -40,6 +40,7 @@ They are third party tested and made in the USA. So which methylene blue side ef
 - [Methylene Blue Side Effects: Harmless or a Warning?](/video-transcripts/methylene-blue-side-effects-harmless-or-a-warning)
 - [Methylene Blue Dose: Why Low May Be the Place to Start](/video-transcripts/methylene-blue-dose-why-low-may-be-the-place-to-start)
 - [Who Should Avoid Methylene Blue? 7 Groups to Know](/video-transcripts/who-should-avoid-methylene-blue-7-groups-to-know)
+- [Methylene Blue and SSRIs: The Mix to Avoid](/video-transcripts/methylene-blue-and-ssris-the-mix-to-avoid)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

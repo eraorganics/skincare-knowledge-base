@@ -36,6 +36,7 @@ They are third party tested and made in the USA. But is your pill one of the one
 - [Methylene Blue for Depression and Anxiety: How Many Weeks?](/video-transcripts/methylene-blue-for-depression-and-anxiety-how-many-weeks)
 - [Methylene Blue Side Effects: Harmless or a Warning?](/video-transcripts/methylene-blue-side-effects-harmless-or-a-warning)
 - [Methylene Blue Dose: Why Low May Be the Place to Start](/video-transcripts/methylene-blue-dose-why-low-may-be-the-place-to-start)
+- [Methylene Blue and SSRIs: The Mix to Avoid](/video-transcripts/methylene-blue-and-ssris-the-mix-to-avoid)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

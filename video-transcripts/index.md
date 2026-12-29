@@ -202,6 +202,7 @@ Source article: [Methylene Blue for Depression and Anxiety](https://www.eraorgan
 - [Methylene Blue Side Effects: Harmless or a Warning?](/video-transcripts/methylene-blue-side-effects-harmless-or-a-warning) — question video, 1:47 <!-- yt:g2rlVEP71Ls kind:mid -->
 - [Methylene Blue Dose: Why Low May Be the Place to Start](/video-transcripts/methylene-blue-dose-why-low-may-be-the-place-to-start) — question video, 2:26 <!-- yt:XtP7TkccHuI kind:mid -->
 - [Who Should Avoid Methylene Blue? 7 Groups to Know](/video-transcripts/who-should-avoid-methylene-blue-7-groups-to-know) — question video, 1:44 <!-- yt:jymkrr-gxC0 kind:mid -->
+- [Methylene Blue and SSRIs: The Mix to Avoid](/video-transcripts/methylene-blue-and-ssris-the-mix-to-avoid) — question video, 1:21 <!-- yt:cCYxOiD-w8k kind:mid -->
 
 ## From the article: Baby Heat Rash: Symptoms, Causes, and Treatments
 
@@ -209,6 +210,7 @@ Source article: [Baby Heat Rash: Symptoms, Causes, and Treatments](https://www.e
 
 - [Baby Eczema or Heat Rash? The Clue Is Where It Sits](/video-transcripts/baby-eczema-or-heat-rash-the-clue-is-where-it-sits) — question video, 1:40 <!-- yt:k6bgYIbk934 kind:mid -->
 - [Baby Eczema Fear? When Heat Rash Needs a Doctor](/video-transcripts/baby-eczema-fear-when-heat-rash-needs-a-doctor) — question video, 1:43 <!-- yt:5no0vPQZAL0 kind:mid -->
+- [Baby Eczema Scare? 7 Causes of Heat Rash to Rule Out](/video-transcripts/baby-eczema-scare-7-causes-of-heat-rash-to-rule-out) — question video, 2:11 <!-- yt:hbThlEXTVCA kind:mid -->
 
 ## From the article: Hypochlorous Acid for Eczema
 
@@ -216,3 +218,10 @@ Source article: [Hypochlorous Acid for Eczema](https://www.eraorganics.com/blogs
 
 - [Eczema Itch? What Hypochlorous Acid Can Do About It](/video-transcripts/eczema-itch-what-hypochlorous-acid-can-do-about-it) — question video, 2:04 <!-- yt:KF6BHLSgHNA kind:mid -->
 - [Hypochlorous Acid Goes On Before This, Not After](/video-transcripts/hypochlorous-acid-goes-on-before-this-not-after) — question video, 1:18 <!-- yt:8HrDfIgipqg kind:mid -->
+- [Hypochlorous Acid on Baby Skin: Is It Too Harsh?](/video-transcripts/hypochlorous-acid-on-baby-skin-is-it-too-harsh) — question video, 1:07 <!-- yt:QAsHzhDfPK8 kind:mid -->
+
+## From the article: Homemade hand sanitizer recipe
+
+Source article: [Homemade hand sanitizer recipe](https://www.eraorganics.com/blogs/diy/homemade-hand-sanitizer-recipe)
+
+- [No Hypochlorous Acid? The Alcohol Label to Check](/video-transcripts/no-hypochlorous-acid-the-alcohol-label-to-check) — question video, 1:18 <!-- yt:jUtF4H3E9ss kind:mid -->
