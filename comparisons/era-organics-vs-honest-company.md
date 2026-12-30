@@ -13,7 +13,7 @@ These two cleansers are built very differently. Era Organics Face Wash for Sensi
 | Preservatives or none | Paraben-free and formaldehyde-free | Potassium sorbate, sodium benzoate, sorbic acid and gluconolactone appear in the list |
 | Water content | No water listed. Aloe Barbadensis Leaf Juice is the first ingredient | Water (aqua/eau) is the first ingredient |
 
-*Honest Beauty ingredient list as of 2026-12-03, from [the Honest Beauty product page](https://honest.com/products/gentle-gel-cleanser).*
+*Honest Beauty ingredient list as of 2026-12-28, from [the Honest Beauty product page](https://honest.com/products/gentle-gel-cleanser).*
 
 ## Key differences
 
