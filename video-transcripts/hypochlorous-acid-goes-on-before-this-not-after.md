@@ -29,6 +29,7 @@ That is the next video from Era Organics.
 <!-- video-kit-text:start -->
 - [Eczema Itch? What Hypochlorous Acid Can Do About It](/video-transcripts/eczema-itch-what-hypochlorous-acid-can-do-about-it)
 - [Hypochlorous Acid on Baby Skin: Is It Too Harsh?](/video-transcripts/hypochlorous-acid-on-baby-skin-is-it-too-harsh)
+- [Eczema and Acids: The One That Can Make Dry Skin Worse](/video-transcripts/eczema-and-acids-the-one-that-can-make-dry-skin-worse)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

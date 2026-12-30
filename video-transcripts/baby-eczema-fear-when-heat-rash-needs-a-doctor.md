@@ -31,6 +31,7 @@ Superbalm baby eczema balm from Era Organics helps soothe itchy skin. It has 1% 
 <!-- video-kit-text:start -->
 - [Baby Eczema or Heat Rash? The Clue Is Where It Sits](/video-transcripts/baby-eczema-or-heat-rash-the-clue-is-where-it-sits)
 - [Baby Eczema Scare? 7 Causes of Heat Rash to Rule Out](/video-transcripts/baby-eczema-scare-7-causes-of-heat-rash-to-rule-out)
+- [Baby Eczema or Heat Rash? What Not to Put On It](/video-transcripts/baby-eczema-or-heat-rash-what-not-to-put-on-it)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

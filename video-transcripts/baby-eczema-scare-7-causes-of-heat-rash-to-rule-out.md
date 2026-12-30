@@ -43,6 +43,7 @@ That is the next video.
 <!-- video-kit-text:start -->
 - [Baby Eczema or Heat Rash? The Clue Is Where It Sits](/video-transcripts/baby-eczema-or-heat-rash-the-clue-is-where-it-sits)
 - [Baby Eczema Fear? When Heat Rash Needs a Doctor](/video-transcripts/baby-eczema-fear-when-heat-rash-needs-a-doctor)
+- [Baby Eczema or Heat Rash? What Not to Put On It](/video-transcripts/baby-eczema-or-heat-rash-what-not-to-put-on-it)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

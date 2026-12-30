@@ -24,6 +24,12 @@ At Era Organics, our hypochlorous acid face and body spray is called Happy Skin.
 So what do you need to do before you mix? That is the next video from Era Organics.
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [No Hypochlorous Acid or Sink? When Hand Gel Fits](/video-transcripts/no-hypochlorous-acid-or-sink-when-hand-gel-fits)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.
