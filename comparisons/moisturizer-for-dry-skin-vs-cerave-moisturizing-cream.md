@@ -19,7 +19,7 @@ Era Organics Oasis Dry Skin Cream and CeraVe Moisturizing Cream take two very di
 
 \* Marked as an organic ingredient on Era Organics' ingredient list. CeraVe's ingredient list uses no asterisks.
 
-*CeraVe ingredient list as of 2026-12-04, from [the CeraVe product page](https://www.cerave.com/skincare/moisturizers/moisturizing-cream).*
+*CeraVe ingredient list as of 2026-12-29, from [the CeraVe product page](https://www.cerave.com/skincare/moisturizers/moisturizing-cream).*
 
 ## Key differences
 
