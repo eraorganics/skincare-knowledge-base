@@ -16,7 +16,7 @@ Era Organics Vitamin C Cream and Vanicream™ Vitamin C Serum both put vitamin C
 | Preservatives | Sodium Benzoate, Phenoxyethanol, Ethylhexylglycerin | Its product page lists "preservative free" |
 | Water content | Water is not on the ingredient list; aloe vera leaf juice is listed first | water is listed first |
 
-*Vanicream ingredient list as of 2026-12-04, from [the Vanicream product page](https://www.vanicream.com/product/vitamin-c-serum).*
+*Vanicream ingredient list as of 2026-12-29, from [the Vanicream product page](https://www.vanicream.com/product/vitamin-c-serum).*
 
 ## Key differences
 
@@ -54,4 +54,4 @@ Era Organics Vitamin C Cream brings together L-ascorbic acid, kakadu plum, green
 ## Sources
 
 - [Era Organics Vitamin C Cream product page](https://www.eraorganics.com/products/vitamin-c-cream)
-- [Vanicream™ Vitamin C Serum product page (ingredients and label claims, as of 2026-12-04)](https://www.vanicream.com/product/vitamin-c-serum)
+- [Vanicream™ Vitamin C Serum product page (ingredients and label claims, as of 2026-12-29)](https://www.vanicream.com/product/vitamin-c-serum)
