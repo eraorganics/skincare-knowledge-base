@@ -26,6 +26,7 @@ Mist it over clean skin and let it dry. So what goes into the gel, and how much 
 
 <!-- video-kit-text:start -->
 - [No Hypochlorous Acid? The Alcohol Label to Check](/video-transcripts/no-hypochlorous-acid-the-alcohol-label-to-check)
+- [Out of Hypochlorous Acid? What to Mix for Clean Hands](/video-transcripts/out-of-hypochlorous-acid-what-to-mix-for-clean-hands)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

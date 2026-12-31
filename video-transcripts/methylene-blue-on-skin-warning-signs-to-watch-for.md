@@ -26,6 +26,12 @@ Stirred-up nerve endings can cause that tingle. Notice any of these signs? Ask y
 That is the next video from Era Organics.
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [Methylene Blue Cream: What to Check Before You Start](/video-transcripts/methylene-blue-cream-what-to-check-before-you-start)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.

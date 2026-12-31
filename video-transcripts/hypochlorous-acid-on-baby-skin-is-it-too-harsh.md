@@ -28,6 +28,7 @@ That is the next video from Era Organics.
 - [Eczema Itch? What Hypochlorous Acid Can Do About It](/video-transcripts/eczema-itch-what-hypochlorous-acid-can-do-about-it)
 - [Hypochlorous Acid Goes On Before This, Not After](/video-transcripts/hypochlorous-acid-goes-on-before-this-not-after)
 - [Eczema and Acids: The One That Can Make Dry Skin Worse](/video-transcripts/eczema-and-acids-the-one-that-can-make-dry-skin-worse)
+- [Hypochlorous Acid for Eczema: Why Put Acid on Raw Skin?](/video-transcripts/hypochlorous-acid-for-eczema-why-put-acid-on-raw-skin)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
