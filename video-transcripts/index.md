@@ -211,6 +211,7 @@ Source article: [Baby Heat Rash: Symptoms, Causes, and Treatments](https://www.e
 - [Baby Eczema or Heat Rash? The Clue Is Where It Sits](/video-transcripts/baby-eczema-or-heat-rash-the-clue-is-where-it-sits) — question video, 1:40 <!-- yt:k6bgYIbk934 kind:mid -->
 - [Baby Eczema Fear? When Heat Rash Needs a Doctor](/video-transcripts/baby-eczema-fear-when-heat-rash-needs-a-doctor) — question video, 1:43 <!-- yt:5no0vPQZAL0 kind:mid -->
 - [Baby Eczema Scare? 7 Causes of Heat Rash to Rule Out](/video-transcripts/baby-eczema-scare-7-causes-of-heat-rash-to-rule-out) — question video, 2:11 <!-- yt:hbThlEXTVCA kind:mid -->
+- [Baby Eczema or Heat Rash? What Not to Put On It](/video-transcripts/baby-eczema-or-heat-rash-what-not-to-put-on-it) — question video, 1:59 <!-- yt:eRdlv-ya-Gw kind:mid -->
 
 ## From the article: Hypochlorous Acid for Eczema
 
@@ -219,9 +220,17 @@ Source article: [Hypochlorous Acid for Eczema](https://www.eraorganics.com/blogs
 - [Eczema Itch? What Hypochlorous Acid Can Do About It](/video-transcripts/eczema-itch-what-hypochlorous-acid-can-do-about-it) — question video, 2:04 <!-- yt:KF6BHLSgHNA kind:mid -->
 - [Hypochlorous Acid Goes On Before This, Not After](/video-transcripts/hypochlorous-acid-goes-on-before-this-not-after) — question video, 1:18 <!-- yt:8HrDfIgipqg kind:mid -->
 - [Hypochlorous Acid on Baby Skin: Is It Too Harsh?](/video-transcripts/hypochlorous-acid-on-baby-skin-is-it-too-harsh) — question video, 1:07 <!-- yt:QAsHzhDfPK8 kind:mid -->
+- [Eczema and Acids: The One That Can Make Dry Skin Worse](/video-transcripts/eczema-and-acids-the-one-that-can-make-dry-skin-worse) — question video, 1:14 <!-- yt:IDGSh1FWWwI kind:mid -->
 
 ## From the article: Homemade hand sanitizer recipe
 
 Source article: [Homemade hand sanitizer recipe](https://www.eraorganics.com/blogs/diy/homemade-hand-sanitizer-recipe)
 
 - [No Hypochlorous Acid? The Alcohol Label to Check](/video-transcripts/no-hypochlorous-acid-the-alcohol-label-to-check) — question video, 1:18 <!-- yt:jUtF4H3E9ss kind:mid -->
+- [No Hypochlorous Acid or Sink? When Hand Gel Fits](/video-transcripts/no-hypochlorous-acid-or-sink-when-hand-gel-fits) — question video, 1:06 <!-- yt:JCPiPIt1H20 kind:mid -->
+
+## From the article: Methylene Blue for Skin
+
+Source article: [Methylene Blue for Skin](https://www.eraorganics.com/blogs/beauty-guide/methylene-blue-skin)
+
+- [Methylene Blue on Skin: Warning Signs to Watch For](/video-transcripts/methylene-blue-on-skin-warning-signs-to-watch-for) — question video, 1:31 <!-- yt:okrrmOR_owg kind:mid -->
