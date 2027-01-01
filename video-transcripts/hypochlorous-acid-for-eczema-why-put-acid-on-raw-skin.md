@@ -115,6 +115,7 @@ But what does hypochlorous acid work on besides the itch? That is the next video
 - [Hypochlorous Acid Goes On Before This, Not After](/video-transcripts/hypochlorous-acid-goes-on-before-this-not-after)
 - [Hypochlorous Acid on Baby Skin: Is It Too Harsh?](/video-transcripts/hypochlorous-acid-on-baby-skin-is-it-too-harsh)
 - [Eczema and Acids: The One That Can Make Dry Skin Worse](/video-transcripts/eczema-and-acids-the-one-that-can-make-dry-skin-worse)
+- [What Hypochlorous Acid Targets Besides the Itch](/video-transcripts/what-hypochlorous-acid-targets-besides-the-itch)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

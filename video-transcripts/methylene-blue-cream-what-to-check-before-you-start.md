@@ -26,6 +26,7 @@ Tenth, stop if you use it outside the set limits. Stop, too, if no medical pro o
 
 <!-- video-kit-text:start -->
 - [Methylene Blue on Skin: Warning Signs to Watch For](/video-transcripts/methylene-blue-on-skin-warning-signs-to-watch-for)
+- [Skin Less Firm? What Methylene Blue May Do](/video-transcripts/skin-less-firm-what-methylene-blue-may-do)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

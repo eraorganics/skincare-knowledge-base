@@ -29,6 +29,7 @@ So what do you need to do before you mix? That is the next video from Era Organi
 <!-- video-kit-text:start -->
 - [No Hypochlorous Acid or Sink? When Hand Gel Fits](/video-transcripts/no-hypochlorous-acid-or-sink-when-hand-gel-fits)
 - [Out of Hypochlorous Acid? What to Mix for Clean Hands](/video-transcripts/out-of-hypochlorous-acid-what-to-mix-for-clean-hands)
+- [No Hypochlorous Acid? What Can Help Hand Gel Dry Skin Less](/video-transcripts/no-hypochlorous-acid-what-can-help-hand-gel-dry-skin-less)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

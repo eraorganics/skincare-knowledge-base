@@ -27,6 +27,7 @@ It has no alcohol and no fragrance. So what can you add to make hand gel kinder 
 <!-- video-kit-text:start -->
 - [No Hypochlorous Acid? The Alcohol Label to Check](/video-transcripts/no-hypochlorous-acid-the-alcohol-label-to-check)
 - [No Hypochlorous Acid or Sink? When Hand Gel Fits](/video-transcripts/no-hypochlorous-acid-or-sink-when-hand-gel-fits)
+- [No Hypochlorous Acid? What Can Help Hand Gel Dry Skin Less](/video-transcripts/no-hypochlorous-acid-what-can-help-hand-gel-dry-skin-less)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

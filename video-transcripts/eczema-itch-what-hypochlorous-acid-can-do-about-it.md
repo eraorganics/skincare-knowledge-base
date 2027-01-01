@@ -39,6 +39,7 @@ So where does hypochlorous acid go in your routine, and how often? That is the n
 - [Hypochlorous Acid on Baby Skin: Is It Too Harsh?](/video-transcripts/hypochlorous-acid-on-baby-skin-is-it-too-harsh)
 - [Eczema and Acids: The One That Can Make Dry Skin Worse](/video-transcripts/eczema-and-acids-the-one-that-can-make-dry-skin-worse)
 - [Hypochlorous Acid for Eczema: Why Put Acid on Raw Skin?](/video-transcripts/hypochlorous-acid-for-eczema-why-put-acid-on-raw-skin)
+- [What Hypochlorous Acid Targets Besides the Itch](/video-transcripts/what-hypochlorous-acid-targets-besides-the-itch)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

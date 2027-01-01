@@ -36,6 +36,12 @@ See a doctor if it gets severe or infected. For itchy skin, Era Organics makes S
 But which rash signs mean it is time to call the doctor? That is the next video from Era Organics.
 <!-- video-kit-text:end -->
 
+## Other videos from the same article
+
+<!-- video-kit-text:start -->
+- [Baby Rash Signs You Should Never Wait Out at Home](/video-transcripts/baby-rash-signs-you-should-never-wait-out-at-home)
+<!-- video-kit-text:end -->
+
 ## Disclaimer
 
 This video and its transcript are for educational purposes only and are not medical advice.

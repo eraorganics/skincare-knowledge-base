@@ -29,6 +29,7 @@ That is the next video from Era Organics.
 - [Hypochlorous Acid Goes On Before This, Not After](/video-transcripts/hypochlorous-acid-goes-on-before-this-not-after)
 - [Eczema and Acids: The One That Can Make Dry Skin Worse](/video-transcripts/eczema-and-acids-the-one-that-can-make-dry-skin-worse)
 - [Hypochlorous Acid for Eczema: Why Put Acid on Raw Skin?](/video-transcripts/hypochlorous-acid-for-eczema-why-put-acid-on-raw-skin)
+- [What Hypochlorous Acid Targets Besides the Itch](/video-transcripts/what-hypochlorous-acid-targets-besides-the-itch)
 <!-- video-kit-text:end -->
 
 ## Disclaimer

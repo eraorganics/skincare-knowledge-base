@@ -222,6 +222,7 @@ Source article: [Hypochlorous Acid for Eczema](https://www.eraorganics.com/blogs
 - [Hypochlorous Acid on Baby Skin: Is It Too Harsh?](/video-transcripts/hypochlorous-acid-on-baby-skin-is-it-too-harsh) — question video, 1:07 <!-- yt:QAsHzhDfPK8 kind:mid -->
 - [Eczema and Acids: The One That Can Make Dry Skin Worse](/video-transcripts/eczema-and-acids-the-one-that-can-make-dry-skin-worse) — question video, 1:14 <!-- yt:IDGSh1FWWwI kind:mid -->
 - [Hypochlorous Acid for Eczema: Why Put Acid on Raw Skin?](/video-transcripts/hypochlorous-acid-for-eczema-why-put-acid-on-raw-skin) — full video, 7:44 <!-- yt:FFgwHYnny-M kind:long -->
+- [What Hypochlorous Acid Targets Besides the Itch](/video-transcripts/what-hypochlorous-acid-targets-besides-the-itch) — question video, 1:50 <!-- yt:6ZV7xKsX-bc kind:mid -->
 
 ## From the article: Homemade hand sanitizer recipe
 
@@ -230,6 +231,7 @@ Source article: [Homemade hand sanitizer recipe](https://www.eraorganics.com/blo
 - [No Hypochlorous Acid? The Alcohol Label to Check](/video-transcripts/no-hypochlorous-acid-the-alcohol-label-to-check) — question video, 1:18 <!-- yt:jUtF4H3E9ss kind:mid -->
 - [No Hypochlorous Acid or Sink? When Hand Gel Fits](/video-transcripts/no-hypochlorous-acid-or-sink-when-hand-gel-fits) — question video, 1:06 <!-- yt:JCPiPIt1H20 kind:mid -->
 - [Out of Hypochlorous Acid? What to Mix for Clean Hands](/video-transcripts/out-of-hypochlorous-acid-what-to-mix-for-clean-hands) — question video, 1:15 <!-- yt:-XEvsnamrxU kind:mid -->
+- [No Hypochlorous Acid? What Can Help Hand Gel Dry Skin Less](/video-transcripts/no-hypochlorous-acid-what-can-help-hand-gel-dry-skin-less) — question video, 1:47 <!-- yt:_XrCZjOrp-8 kind:mid -->
 
 ## From the article: Methylene Blue for Skin
 
@@ -237,9 +239,17 @@ Source article: [Methylene Blue for Skin](https://www.eraorganics.com/blogs/beau
 
 - [Methylene Blue on Skin: Warning Signs to Watch For](/video-transcripts/methylene-blue-on-skin-warning-signs-to-watch-for) — question video, 1:31 <!-- yt:okrrmOR_owg kind:mid -->
 - [Methylene Blue Cream: What to Check Before You Start](/video-transcripts/methylene-blue-cream-what-to-check-before-you-start) — question video, 1:10 <!-- yt:t11X6e9UG-w kind:mid -->
+- [Skin Less Firm? What Methylene Blue May Do](/video-transcripts/skin-less-firm-what-methylene-blue-may-do) — question video, 1:38 <!-- yt:JoRJIs5wN2I kind:mid -->
 
 ## From the article: Baby Rash: Types, Causes, Treatments, and Prevention
 
 Source article: [Baby Rash: Types, Causes, Treatments, and Prevention](https://www.eraorganics.com/blogs/beauty-guide/baby-skin-condition-baby-rash)
 
 - [Baby Eczema or Just Drool? The Clue on Baby's Face](/video-transcripts/baby-eczema-or-just-drool-the-clue-on-baby-s-face) — question video, 2:20 <!-- yt:W_kup1CWLNU kind:mid -->
+- [Baby Rash Signs You Should Never Wait Out at Home](/video-transcripts/baby-rash-signs-you-should-never-wait-out-at-home) — question video, 1:47 <!-- yt:tu678BPFMPA kind:mid -->
+
+## From the article: Best Skin Care Routine for Oily Skin: Steps and Benefits
+
+Source article: [Best Skin Care Routine for Oily Skin: Steps and Benefits](https://www.eraorganics.com/blogs/beauty-guide/skin-care-oily)
+
+- [Oily Skin Routine: Which of 6 Steps Do You Skip?](/video-transcripts/oily-skin-routine-which-of-6-steps-do-you-skip) — question video, 2:33 <!-- yt:_0YSrm0s0iE kind:mid -->

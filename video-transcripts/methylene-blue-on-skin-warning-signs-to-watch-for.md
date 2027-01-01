@@ -30,6 +30,7 @@ That is the next video from Era Organics.
 
 <!-- video-kit-text:start -->
 - [Methylene Blue Cream: What to Check Before You Start](/video-transcripts/methylene-blue-cream-what-to-check-before-you-start)
+- [Skin Less Firm? What Methylene Blue May Do](/video-transcripts/skin-less-firm-what-methylene-blue-may-do)
 <!-- video-kit-text:end -->
 
 ## Disclaimer
