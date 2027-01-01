@@ -15,12 +15,12 @@ Both creams list calendula, shea, coconut and glycerin, but past those four the 
 | Fragrance-free label | Fragrance-free | Not shown on its product page |
 | Paraben-free label | Paraben-free | Not shown on its product page |
 
-*Boiron ingredient list as of 2026-10-11.*
+*Boiron ingredient list as of 2026-12-30.*
 
 ## Key differences
 
 ### Era starts with aloe and adds a deep list of nourishing ingredients
-Era's first ingredient is Aloe Barbadensis Leaf Juice, and its formula also includes olive oil, cocoa seed butter, goji berry extract, oat kernel flour, rose distillate, sodium hyaluronate, panthenol and squalane. None of these appear on Boiron's ingredient list. Ingredients like sodium hyaluronate and panthenol may help skin feel hydrated and soft, which fits Era's stated benefits: instant hydration, soothing irritation and protecting delicate skin.
+Era's first ingredient is Aloe Barbadensis Leaf Juice, and its formula also includes olive oil, cocoa seed butter, goji berry extract, oat kernel flour, rose distillate, sodium hyaluronate, panthenol and squalane. None of these appear on Boiron's ingredient list. Ingredients like sodium hyaluronate and panthenol may help skin feel hydrated and soft.
 
 ### Ingredients each formula lists that the other doesn't
 Era also lists MSM, zinc oxide, rosemary leaf oil and Cannabis Sativa Seed Oil, which Boiron's list does not include. Boiron lists Arachidyl Alcohol, Xanthan Gum, Docosanol, Arachidyl Glucoside, Limosilactobacillus Fermentum and Water, none of which appear on Era's list.
@@ -45,7 +45,7 @@ Era holds Cruelty-Free status and is made in the USA, in an FDA-registered, cGMP
 ## Which one should you choose?
 
 - **For sensitive, dry, red or irritated skin:** Era Organics Calendula Cream is made for exactly these skin types. It moisturizes, soothes and helps protect delicate skin.
-- **For babies and the whole family:** Era describes its cream as safe for babies and all ages, with a suggested minimum age of 0.
+- **For babies and the whole family:** Era describes it as a calendula cream the whole family can enjoy, gentle enough for little ones.
 - **If you want a fragrance-free, paraben-free label:** Era is verified fragrance-free and paraben-free, along with ten other free-from points.
 - **If cruelty-free and made in the USA matter to you:** Era holds Cruelty-Free status and is made in the USA.
 - **If you want to try it without risk:** Era offers a 60-day return window with a full refund.
