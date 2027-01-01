@@ -17,7 +17,7 @@ These two creams are built in very different ways. Era Organics Oasis Dry Skin C
 | Other listed ingredients | Gluconolactone & Sodium Benzoate, Glyceryl Stearate SE, Stearic Acid, Ceteareth-25, Propanediol, Sodium PCA, Tapioca Starch, Titanium Dioxide, Sodium Hydroxide | Cetyl Alcohol, Ceteareth-20, Potassium Phosphate, Behentrimonium Methosulfate, Sodium Lauroyl Lactylate, Dipotassium Phosphate, Xanthan Gum |
 | Fragrance | Fragrance-free (no added fragrance; a light natural scent from jasmine oil and plant butters fades as it absorbs) | Its product page shows "fragrance-free" |
 
-*CeraVe ingredient list as of 2026-12-04, from [the CeraVe product page](https://www.cerave.com/skincare/moisturizers/moisturizing-cream).*
+*CeraVe ingredient list as of 2026-12-29, from [the CeraVe product page](https://www.cerave.com/skincare/moisturizers/moisturizing-cream).*
 
 ## Key differences
 
@@ -25,7 +25,7 @@ These two creams are built in very different ways. Era Organics Oasis Dry Skin C
 Era's first ingredient is organic aloe vera juice. CeraVe's list starts with Aqua / Water / Eau.
 
 ### New Zealand manuka honey and 16 skin superfoods
-Era packs 16 skin superfoods into one jar, including UMF-rated manuka honey from New Zealand, aloe vera, avocado oil, jojoba oil and olive oil. Era describes these as giving skin the vitamins, minerals, amino acids and enzymes it needs to look replenished. Manuka honey, aloe vera, oat, MSM and cehami do not appear on CeraVe's ingredient list. CeraVe's highlight ingredients are different: Ceramide NP, Ceramide AP, Ceramide EOP, Cholesterol and Phytosphingosine, none of which is on Era's list.
+Era packs 16 skin superfoods into one jar, including UMF-rated manuka honey from New Zealand, aloe vera, avocado oil, jojoba oil and olive oil. Era describes these as giving skin the vitamins, minerals, amino acids and enzymes it needs to look replenished. Manuka honey, aloe vera, oat, MSM and cehami do not appear on CeraVe's ingredient list.
 
 ### Plant butters and oils, no petrolatum or silicone
 Era softens and seals with organic shea butter and cocoa seed butter, plus jojoba, avocado, olive and hemp seed oils. Plant butters and oils like these can soften rough patches and help hold moisture in. Era is silicone-free and mineral-oil-free, and it melts into a matte finish with no greasy residue. CeraVe's list includes Petrolatum and Dimethicone, and neither appears on Era's list.
