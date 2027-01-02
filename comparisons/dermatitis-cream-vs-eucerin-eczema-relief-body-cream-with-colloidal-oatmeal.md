@@ -18,7 +18,7 @@ Both creams are steroid-free, fragrance-free and paraben-free, and both are buil
 | Fragrance | Fragrance-free | "fragrance free" (their product page) |
 | Water | Aqua, Aloe Barbadensis Leaf Juice | Water |
 
-*Eucerin ingredient list as of 2026-12-03, from [the Eucerin drug label on DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9895f3c3-b00b-462c-ace0-696d688e2e04).*
+*Eucerin ingredient list as of 2026-12-28, from [the Eucerin drug label on DailyMed](https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9895f3c3-b00b-462c-ace0-696d688e2e04).*
 
 ## Key differences
 
@@ -65,7 +65,7 @@ Eucerin's product page also calls Eucerin the "best selling eczema relief brand*
 - **You avoid mineral oil or PEGs:** Choose Era. It is mineral-oil-free and PEG-free.
 - **You want a cream for your face as well as your body:** Era's listing says it is light, non-greasy, and made for the face, hands and body.
 - **You shop cruelty-free and made in the USA:** Era is Cruelty-Free, Made in the United States, and made in small batches by a family-owned, independent company.
-- **You specifically want a formula with Ceramide 3, or one the National Eczema Association has accepted:** Eucerin's product page lists both.
+- You want a cream the National Eczema Association has accepted: Eucerin's product page says it is "accepted by the national eczema association (nea)".
 
 Era Organics Honey & Oats Manuka Honey Eczema Cream is an OTC skin protectant that temporarily protects and helps relieve minor skin irritation and itching due to eczema and rashes. Its 1% colloidal oatmeal is surrounded by UMF-rated manuka honey from New Zealand, aloe, hyaluronic acid, shea and cocoa butter. It is steroid-free, fragrance-free and free of parabens, mineral oil, PEGs, silicones and synthetic dyes. It is Cruelty-Free, Made in the United States, and made in small batches by a family-owned, independent company. For itchy, irritated, eczema-prone skin, it is a cream you can read label by label and trust.
 
